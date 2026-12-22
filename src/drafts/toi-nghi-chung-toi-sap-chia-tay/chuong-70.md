@@ -1,9 +1,10 @@
 ---
 layout: ../../../layouts/Layout.astro
-title: "Chương 67"
+title: "Chương 70"
 truyen_id: "tnctsct"
-chuong: 67
+chuong: 70
 date: "2026-05-18"
+draft: true
 tags:
   - "tôi nghĩ chúng tôi sắp chia tay"
   - "đam mỹ"

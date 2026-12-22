@@ -1,9 +1,10 @@
 ---
 layout: ../../../layouts/Layout.astro
-title: "Chương 65"
+title: "Chương 62"
 truyen_id: "tnctsct"
-chuong: 65
+chuong: 62
 date: "2026-05-18"
+draft: true
 tags:
   - "tôi nghĩ chúng tôi sắp chia tay"
   - "đam mỹ"

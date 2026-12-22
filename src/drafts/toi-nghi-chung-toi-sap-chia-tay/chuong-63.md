@@ -1,9 +1,10 @@
 ---
 layout: ../../../layouts/Layout.astro
-title: "Chương 72"
+title: "Chương 63"
 truyen_id: "tnctsct"
-chuong: 72
+chuong: 63
 date: "2026-05-18"
+draft: true
 tags:
   - "tôi nghĩ chúng tôi sắp chia tay"
   - "đam mỹ"

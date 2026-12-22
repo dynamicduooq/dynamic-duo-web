@@ -1,9 +1,10 @@
 ---
 layout: ../../../layouts/Layout.astro
-title: "Chương 64"
+title: "Chương 71"
 truyen_id: "tnctsct"
-chuong: 64
+chuong: 71
 date: "2026-05-18"
+draft: true
 tags:
   - "tôi nghĩ chúng tôi sắp chia tay"
   - "đam mỹ"

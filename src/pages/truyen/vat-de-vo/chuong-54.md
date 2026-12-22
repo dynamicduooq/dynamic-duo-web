@@ -76,9 +76,9 @@ Những lá bài dường như có sinh mệnh trên đầu ngón tay cậu ta, 
 
 "Giỏi quá!" Colin trầm trồ khen ngợi, còn vỗ tay mấy cái.
 
-"Chưa hết đâu." Enguo nhếch mép cười, thò tay vào mũ mò mẫm, rồi rút từ trong đó ra một bông hồng đỏ thắm, giơ đến trước mặt Lạc Hải, chạm thẳng vào ánh mắt lạnh lẽo như vũng nước đọng của anh.
+"Chưa hết đâu." Enogue nhếch mép cười, thò tay vào mũ mò mẫm, rồi rút từ trong đó ra một bông hồng đỏ thắm, giơ đến trước mặt Lạc Hải, chạm thẳng vào ánh mắt lạnh lẽo như vũng nước đọng của anh.
 
-"Tặng ngài đấy, thần tượng." Enguo nói với vẻ vô cùng trang trọng.
+"Tặng ngài đấy, thần tượng." Enogue nói với vẻ vô cùng trang trọng.
 
 Đương nhiên Lạc Hải không nhận, anh có thể nhịn không ném bông hoa đó xuống đất rồi giẫm cho mấy cái đã là dùng hết khuôn phép của cả đời rồi.
 

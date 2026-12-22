@@ -18,7 +18,7 @@ Sau khi trộm thuốc ức chế và đánh bom Cục Cảnh sát, Hội Cánh 
 
 Ban đầu Cục trưởng và Viện trưởng còn muốn bưng bít chuyện Hội Cánh Ánh Sáng trộm thuốc, nhưng chưa qua mấy ngày, các phương tiện truyền thông đã nhận được thông tin từ một "nhân vật giấu tên" gửi đến. Người này không những trình bày chi tiết cách Hội Cánh Ánh Sáng giăng bẫy xoay Viện kiểm sát và cảnh sát như chong chóng, mà còn công khai cả tên gọi và công dụng của loại thuốc bị mất cắp.
 
--- Loại thuốc này gọi là thuốc ức chế, là một loại thuốc có thể ức chế phản ứng phát tình của Omega. Không chỉ vậy, nếu pha trộn thêm các thành phần khác vào, còn có thể thay đổi mùi Oheromone của Omega, khiến họ tỏa ra mùi hệt như Beta bình thường, thậm chí là Alpha.
+-- Loại thuốc này gọi là thuốc ức chế, là một loại thuốc có thể ức chế phản ứng phát tình của Omega. Không chỉ vậy, nếu pha trộn thêm các thành phần khác vào, còn có thể thay đổi mùi pheromone của Omega, khiến họ tỏa ra mùi hệt như Beta bình thường, thậm chí là Alpha.
 
 Chưa hết, người thạo tin này còn vạch trần cái gọi là "vẫn đang trong giai đoạn nghiên cứu" của thuốc ức chế vốn chỉ là lời nói dối từ phía chính quyền. Loại thuốc này đã được nghiên cứu thành công từ hơn mười năm trước, và đã đủ tiêu chuẩn để tung ra thị trường từ lâu.
 
@@ -124,7 +124,7 @@ Hơi thở nóng rực phả lên vị trí sát gáy Lạc Hải, khiến anh k
 
 Doyle nói xong câu đó, lập tức đứng thẳng người lên như chưa từng có chuyện gì xảy ra, đưa tay ra hiệu về phía sau: "Tan họp."
 
--
+***
 
 Kể từ chuyện hôm đó, đã mấy ngày nay Lạc Hải không về căn hộ.
 

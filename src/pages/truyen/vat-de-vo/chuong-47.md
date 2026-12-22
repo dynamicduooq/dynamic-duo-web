@@ -90,7 +90,7 @@ Sắc mặt Lạc Hải âm trầm đến cùng cực, anh cúp điện thoại,
 
 "Fanny, rút hết người về đi, chúng ta bị lừa rồi."
 
--
+***
 
 Năm cứ điểm, tám mục tiêu ám sát, hóa ra tất cả chỉ là mồi nhử.
 

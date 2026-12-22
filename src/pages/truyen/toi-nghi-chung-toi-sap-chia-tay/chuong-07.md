@@ -105,6 +105,6 @@ Thứ tôi muốn, em đã cho tôi. Em chẳng làm gì sai cả.
 
 Thấy chưa, chính là như thế, chỉ cần tôi nắm, em cũng sẽ không từ chối.
 
-Hồi mới ở bên nhau, có lần tôi vô tình nghe em nói chuyện điện thoại với một cô bạn gái, hình như bên kia hỏi gì đó kiểu như “Cuối cùng đã chịu ở bên cậu ta rồi à?“, vợ tôi nói: “Như nhau cả thôi, dù ở bên ai thì cũng vậy. Thà chọn người tốt với mình hơn chút.”
+Hồi mới ở bên nhau, có lần tôi vô tình nghe em nói chuyện điện thoại với một cô bạn gái, hình như bên kia hỏi gì đó kiểu như “Cuối cùng đã chịu ở bên cậu ta rồi à?”, vợ tôi nói: “Như nhau cả thôi, dù ở bên ai thì cũng vậy. Thà chọn người tốt với mình hơn chút.”
 
 Tôi từng thấy may mắn, rằng tôi là “người tốt hơn” ấy, nhưng giờ thì tôi không dám nói vậy nữa.

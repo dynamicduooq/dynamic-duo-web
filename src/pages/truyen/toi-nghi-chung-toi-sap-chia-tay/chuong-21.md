@@ -79,6 +79,6 @@ Nhưng biết em chưa say, tôi cũng yên tâm. Em không phải loại ngư�
 
 Tôi nói: “Được, sau này không trông nữa, em phải chăm sóc bản thân cho tốt.”
 
-Em không nói gì, tôi cũng không nói thêm nữa, rồi em cúp máy
+Em không nói gì, tôi cũng không nói thêm nữa, rồi em cúp máy.
 
 Đúng là không nên trông nữa, đây cũng là điều tôi cần thời gian để quen.

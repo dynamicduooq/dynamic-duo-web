@@ -48,7 +48,7 @@ Trong đôi mắt ấy có nụ cười, còn có một thứ gì đó mà Lạc
 
 -- Tôi biết vết thương cậu phải mang, thấu hiểu nỗi đau cậu trải qua. Chúng ta không cần phải đối đầu, không cần phải giấu giếm, không cần phải oán hận. Bởi vì chúng ta giống nhau, đều là những Omega nhỏ bé và bất lực, cũng là những con người bằng xương bằng thịt.
 
--
+***
 
 Bữa cơm này Lạc Hải ăn rất nhiều.
 

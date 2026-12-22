@@ -36,7 +36,7 @@ Văn phòng của Doyle nằm ở vị trí dễ thấy nhất trên cả tầng
 
 Bất cứ ai chỉ cần bước lên tầng ba, chắc chắn sẽ nhìn thấy ngay cánh cửa gỗ tự nhiên rộng lớn và bề thế nhất, phía trên cánh cửa được viết tên Collet Doyle bằng chữ mạ vàng nổi bật.
 
-Mặc dù bản thân ông ta thường xuyên không có ở văn phòng, nhưng dù là bể cá trên bàn làm việc hay chậu cây trên bệ cửa sổ đều có người chuyên môn chăm sóc, lúc nào cũng giữ được vẻ tràn đầy sống sống.
+Mặc dù bản thân ông ta thường xuyên không có ở văn phòng, nhưng dù là bể cá trên bàn làm việc hay chậu cây trên bệ cửa sổ đều có người chuyên môn chăm sóc, lúc nào cũng giữ được vẻ tràn đầy sức sống.
 
 Khi Lạc Hải bước vào, Doyle đang cúi người tỉa tót những chiếc lá của một chậu hoa bên bệ cửa sổ, nghe thấy tiếng bước chân, ông ta cười híp mắt quay người lại: "Ngồi đi."
 

@@ -47,7 +47,7 @@ Giờ nghĩ lại, cái gì mà chủ nghĩa cấm dục chứ, cậu ta nghi ng
 
 Khương Tầm đầy đủ lý lẽ và chứng cứ, lẩm bẩm tự đưa ra kết luận với mình -- vì vậy lần đầu Lâm Hướng Bắc gặp cậu ta đã xin bao nuôi, chắc hẳn là vì không chịu nổi cô đơn mà muốn đi ngoại tình!
 
-Trương Tiểu Mẫn không nghe rõ những gì cậu ta lẩm bẩm sau đó, nhưng vẫn thấy khâm phục cậu ta hết sức. Dù sao cô cũng chưa chưa từng thấy người nào ngây thơ trong tình trường đến thế, yêu đương với ai cũng có thể tự vui tự buồn tự diễn một vở hài tình ái trẻ con, khiến người ta dở khóc dở cười.
+Trương Tiểu Mẫn không nghe rõ những gì cậu ta lẩm bẩm sau đó, nhưng vẫn thấy khâm phục cậu ta hết sức. Dù sao cô cũng chưa từng thấy người nào ngây thơ trong tình trường đến thế, yêu đương với ai cũng có thể tự vui tự buồn tự diễn một vở hài tình ái trẻ con, khiến người ta dở khóc dở cười.
 
 “Có phải người đó không?” Thái Bác Minh hào hứng huých Trương Tiểu Mẫn đang ngẩn ngơ, đồng thời hỏi Hạ Tranh.
 
@@ -77,7 +77,7 @@ Câu này chứa hai tin tức quá tải, Lâm Hướng Bắc không kịp tiê
 
 Chu Trác có trí nhớ tốt, hôm đó dù trời mưa, tầm nhìn mờ tối, nhưng Lâm Hướng Bắc thực sự quá dễ nhận ra.
 
-Hơn nữa, anh ấy đã nghe Hạ Tranh kể hai người từng có xích mích từ thời nhỏ, còn nói với Hạ Tranh câu “Vậy thì không sao, đừng chấp nhặt với loại người đó“, một câu nói mang chút kỳ thị ngầm, nên ấn tượng càng sâu đậm hơn. Bây giờ khi Lâm Hướng Bắc đứng trước mặt, anh ấy không giấu được ngạc nhiên.
+Hơn nữa, anh ấy đã nghe Hạ Tranh kể hai người từng có xích mích từ thời nhỏ, còn nói với Hạ Tranh câu “Vậy thì không sao, đừng chấp nhặt với loại người đó”, một câu nói mang chút kỳ thị ngầm, nên ấn tượng càng sâu đậm hơn. Bây giờ khi Lâm Hướng Bắc đứng trước mặt, anh ấy không giấu được ngạc nhiên.
 
 Kẻ thù từng bất hòa mà còn có thể hẹn hò, phải yêu nhiều đến mức nào đây?
 

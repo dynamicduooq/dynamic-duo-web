@@ -42,7 +42,7 @@ Gò má Lạc Hải nóng bừng, vừa định rụt tay lại đã bị Eugene
 
 Eugene như một thợ săn lão luyện, dễ dàng bắt lấy đôi môi người yêu, trao đổi một nụ hôn sâu thẳm ngọt ngào. Ánh nắng hồng ban mai rải trên vai hai người, khiến cả không khí trong phòng ngủ cũng mang theo mùi vị mờ ám.
 
--
+***
 
 [02. Đồ nướng]
 
@@ -96,7 +96,7 @@ Chưa đợi Colin nói xong, Fanny đã cắt ngang: "Ôi, thế thì phí lắ
 
 Nói đoạn, cô lại gần dùng miệng cắn một miếng thịt, nhai nhai rồi nở nụ cười rạng rỡ: "Tôi thấy ngon mà."
 
--
+***
 
 [03. Trò chơi]
 
@@ -174,7 +174,7 @@ Lạc Hải ngẩn người: "Nhưng đó chẳng phải chính là lần đầu
 
 "Ừm, đúng thế." Eugene cười đáp.
 
--
+***
 
 [04. Lễ Tình nhân]
 

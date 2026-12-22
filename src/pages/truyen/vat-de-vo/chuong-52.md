@@ -52,7 +52,7 @@ Những ký tự mật mã tương ứng với từng nốt nhạc từ từ gh�
 
 -- Tôi nhớ cậu, Lạc Hải.
 
--
+***
 
 Cuối cùng Lạc Hải vẫn không báo tin này cho bất kỳ ai.
 

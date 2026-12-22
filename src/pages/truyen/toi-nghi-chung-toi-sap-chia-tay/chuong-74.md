@@ -24,7 +24,7 @@ Em thở dài thườn thượt, ném cuốn sổ cho tôi, bảo: “Thôi, nă
 
 Tôi bật cười, chợt hiểu ra tại sao cuốn sổ này lại được giấu kín trong tủ sách nhà tôi.
 
-Tôi nói: “Sinh nhật anh còn mấy tháng nữa mà.
+Tôi nói: “Sinh nhật anh còn mấy tháng nữa mà.”
 
 Em bảo: “Phải đấy, anh vội vàng thế làm gì?”
 

@@ -52,7 +52,7 @@ Quả cầu này Frock không đỡ được, vì Barney đánh lệch hướng,
 
 Frock vừa chơi cầu lông xong người đầy mồ hôi, mùi pheromone Alpha nồng nặc xộc thẳng vào mũi Lạc Hải. Anh nhíu mày ho vài tiếng, mặt không đổi sắc kéo giãn khoảng cách với Frock.
 
--
+***
 
 Suốt cả ngày hôm đó, Lạc Hải bận rộn rà soát các tổ chức ngầm và phần tử khủng bố ở Nantes, danh sách của Frock đã giúp ích cho anh rất nhiều, ít nhất cũng chứng minh được thông tin Eugene cung cấp không phải là nói dối.
 

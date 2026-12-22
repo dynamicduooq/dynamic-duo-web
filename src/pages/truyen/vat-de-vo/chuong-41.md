@@ -72,7 +72,7 @@ Chỉ có ông chủ quán cà phê vẫn thong thả lau chiếc cốc vừa r�
 
 Ông chủ khẽ thở dài: "Ông ấy mở tiệm cạnh tôi mười mấy năm rồi, thật đáng tiếc."
 
--
+***
 
 Hành động diễn ra suôn sẻ hơn dự đoán của Lạc Hải, tổng cộng 14 Omega thuộc Hội Cánh Ánh Sáng đều sa lưới trong đợt đột kích này.
 

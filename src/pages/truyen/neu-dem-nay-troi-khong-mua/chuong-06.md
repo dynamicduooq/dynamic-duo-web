@@ -31,7 +31,7 @@ Hạ Tranh không khỏi nhíu mày, môi mím lại, lộ ra chút không hài 
 
 Sao không rút ra chút bài học nào cả? Hạ Tranh cảm thấy hơi thất vọng vì Lâm Hướng Bắc vẫn lạc lối không quay đầu.
 
-Anh nhớ đến câu nói vô tình của Chu Trác “Đừng chấp nhặt với loại người đó“, tự vấn lòng mình, chẳng lẽ chỉ vì chút không cam lòng mà lại muốn dính líu đến Lâm Hướng Bắc lần nữa sao?
+Anh nhớ đến câu nói vô tình của Chu Trác “Đừng chấp nhặt với loại người đó”, tự vấn lòng mình, chẳng lẽ chỉ vì chút không cam lòng mà lại muốn dính líu đến Lâm Hướng Bắc lần nữa sao?
 
 Anh không biết, nhưng hiện tại, anh còn có công việc quan trọng hơn cần xử lý trước.
 

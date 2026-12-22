@@ -26,7 +26,7 @@ Lạc Hải lặng lẽ đứng tại chỗ một lúc, mới với tay bật đ
 
 Anh đang nghĩ gì thế này.
 
--
+***
 
 Đêm rất tĩnh lặng, ánh trăng rất đẹp, chính là ngày trăng tròn và sáng nhất trong tháng.
 

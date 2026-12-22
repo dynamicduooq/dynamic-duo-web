@@ -56,7 +56,7 @@ Bắt lại tên thủ lĩnh do chính tay mình thả đi sao?
 
 Anh không biết.
 
--
+***
 
 Khi bước ra khỏi tòa nhà Viện kiểm sát, trời đã nhá nhem tối.
 

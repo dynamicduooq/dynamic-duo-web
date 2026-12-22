@@ -116,7 +116,7 @@ Một dòng cảm xúc phức tạp cuộn trào trong lồng ngực anh, pha l�
 
 Eugene mỉm cười, ánh mắt đầy ẩn ý dõi theo bóng lưng Lạc Hải khuất sau cánh cửa phòng ngủ, cánh cửa đó đóng sầm lại một cách không thương tiếc trước mắt hắn.
 
--
+***
 
 "Tiến triển thế nào rồi?" Lạc Hải ngồi xuống mép giường, hỏi thẳng.
 

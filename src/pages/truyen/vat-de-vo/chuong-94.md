@@ -24,7 +24,7 @@ Tên trợ lý không rõ thực hư bị mệnh lệnh này làm cho giật mì
 
 Bước chân Doyle khựng lại một tích tắc, khóe mắt liếc nhìn Lạc Hải: "Nhà tù Omega."
 
--
+***
 
 Khi một người toàn thân nồng nặc mùi pheromone Alpha bị ném vào trong lồng giam chật chội, tất cả các Omega đang bị giam giữ đều giật mình hoảng hốt.
 
@@ -52,7 +52,7 @@ Omega vốn đã quen luồn cúi trước Alpha này thoáng chốc không bi�
 
 Lạc Hải ngồi trên mặt đất, liếc nhìn Tiểu Đào, nở một nụ cười rất nhẹ: "Giới tính chỉ là hoàn cảnh, trong một thế giới như thế này, ai cũng có thể trở thành một Omega tiếp theo."
 
--
+***
 
 Eugene lao đến nhanh hơn Lạc Hải tưởng tượng. Anh ở trong phòng giam chưa đầy một tiếng đồng hồ, đã nghe thấy bên ngoài cửa vọng lại một tiếng động lớn, tiếng quát tháo ngăn cản của cai ngục chỉ hai giây sau đã im bặt. Eugene dẫn đầu xông vào, theo sát phía sau là Fanny và Colin.
 

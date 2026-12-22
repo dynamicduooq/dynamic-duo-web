@@ -40,7 +40,7 @@ Hơn nữa, anh trước giờ luôn ra khỏi nhà vào giờ cố định, t�
 
 Nhưng khi thìa sắp múc vào cơm, Lạc Hải do dự một chút, cuối cùng vẫn vào bếp lấy một cái bát, chia một nửa chỗ cơm ra bát, dùng màng bọc thực phẩm bọc kín phần còn lại trong đĩa, rồi mới bắt đầu ăn.
 
--
+***
 
 Mấy ngày nay nhiệt độ giảm rất nhanh, mùa thu đột ngột ập vào thành phố, gió lạnh buổi sớm vô tình luồn vào cổ áo người đi đường, ai nấy đều vội vàng quấn chặt áo khoác, rảo bước nhanh hơn.
 
@@ -128,7 +128,7 @@ Lạc Hải chỉ muốn kéo ngay số của hắn vào danh sách đen, nhưng
 
 Anh nhẫn nhịn mãi, vừa định ném điện thoại vào ngăn kéo cho khuất mắt thì cửa sổ văn phòng phát ra một tiếng động nhỏ, anh vô thức ngẩng đầu lên, rồi cứng đờ người tại chỗ.
 
--
+***
 
 Eugene cầm điện thoại đợi một lúc lâu cũng không thấy Lạc Hải trả lời, thở dài đầy tiếc nuối, lại cầm cuốn sách lên, dời mắt nhìn ra ngoài cửa sổ.
 

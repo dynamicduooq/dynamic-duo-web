@@ -138,7 +138,7 @@ Việc Eugene bắt cóc anh, rõ ràng là sự khiêu khích đối với Vi�
 
 Cho nên không ai cảm thấy có gì bất thường, không ai suy nghĩ xem đằng sau hành động của Eugene còn có mục đích gì khác, giống như việc không một ai còn nhớ, trước khi Eugene nổ súng, họng súng trong tay Lạc Hải rốt cuộc có chĩa vào tên phạm nhân trước mặt anh hay không.
 
--
+***
 
 Lạc Hải không biết mình ngất đi từ lúc nào.
 

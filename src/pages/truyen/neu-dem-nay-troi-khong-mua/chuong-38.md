@@ -67,7 +67,7 @@ Cắt mực thành hình bông hoa, kết hợp với đậu Hà Lan giòn ngọ
 
 Trong chảo chống dính là những con tôm sú dài bằng bàn tay được rang muối, từng con đỏ au bóc vỏ, lộ ra phần thịt chắc màu cam xen trắng, bày ra đĩa trên bàn.
 
-Còn có thêm một một đĩa rau cải xào đơn giản, đủ món mặn chay, tiêu chuẩn ba món một canh.
+Còn có thêm một đĩa rau cải xào đơn giản, đủ món mặn chay, tiêu chuẩn ba món một canh.
 
 Lâm Hướng Bắc ngồi trên ghế sofa, nhìn bóng dáng bận rộn trong bếp, có một cảm giác vừa khó xử vừa thoải mái của một kẻ ham ăn lười làm.
 
@@ -99,7 +99,7 @@ Mắt Hạ Tranh hơi nheo lại: “Bớt nói quá đi.” Nhưng rõ ràng ng
 
 Lâm Hướng Bắc ngoan ngoãn gắp một miếng rau cải nhai nhai.
 
-Hạ Tranh chưa bao giờ biết mình có sở thích thích nhìn người khác ăn, thấy cậu nhai phồng cả má, lại gắp cho cậu một cọng nữa, cậu bèn cho vào miệng nhai nhai.
+Hạ Tranh chưa bao giờ biết mình có sở thích nhìn người khác ăn, thấy cậu nhai phồng cả má, lại gắp cho cậu một cọng nữa, cậu bèn cho vào miệng nhai nhai.
 
 Như một loài động vật gặm nhấm ngờ nghệch nào đó, chắc chắn không phải chuột, có lẽ là con sóc tuyết đáng yêu nhất trong họ nhà sóc lông xù.
 

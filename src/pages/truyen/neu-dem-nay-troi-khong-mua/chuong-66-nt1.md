@@ -127,7 +127,7 @@ Hạ Tranh ừ một tiếng.
 
 Lâm Hướng Bắc đi ra khỏi đầu ngõ, lại quay đầu cười với Hạ Tranh một cái. Anh chỉ lặng lẽ nhìn theo cậu đi xa.
 
-Vì lần kết giao này, hôm sau hai người lại chạm mặt ở hành lang trường học, Lâm Hướng Bắc chủ động chào hỏi đối phương. Hạ Tranh hơi kinh ngạc, dù sao, hiện tại Lâm Hướng Bắc đã sớm vứt bỏ danh hiệu “rùa xanh nhỏ“, không cần thiết phải dây dưa với kẻ mang tiếng xấu là “sát thủ nhí” như anh.
+Vì lần kết giao này, hôm sau hai người lại chạm mặt ở hành lang trường học, Lâm Hướng Bắc chủ động chào hỏi đối phương. Hạ Tranh hơi kinh ngạc, dù sao, hiện tại Lâm Hướng Bắc đã sớm vứt bỏ danh hiệu “rùa xanh nhỏ”, không cần thiết phải dây dưa với kẻ mang tiếng xấu là “sát thủ nhí” như anh.
 
 Nhưng Lâm Hướng Bắc quả thật đã đi tới, cười vui vẻ khoác vai anh.
 

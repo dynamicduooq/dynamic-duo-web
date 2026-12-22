@@ -82,7 +82,7 @@ Lạc Hải thở hắt ra một hơi, giận dữ trừng mắt nhìn Eugene, b
 
 "Không vừa lòng, sẽ không bao giờ vừa lòng, cho đến ngày tôi có thể chữa lành vết thương cho cậu..."
 
--
+***
 
 Khi Eugene đèo Lạc Hải về đến cửa nhà hàng Cánh Ánh Sáng, đêm đã khuya lắm rồi.
 

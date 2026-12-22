@@ -112,7 +112,7 @@ Một giây trước khi Lạc Hải bước ra khỏi cửa, Eugene bỗng lên
 
 Đáp lại lời hắn, chỉ có tiếng đóng cửa rầm một cái đầy giận dữ của Lạc Hải.
 
--
+***
 
 Cuộc giao dịch cuối cùng tan rã trong không vui, và tin tức hữu dụng nhất moi được từ miệng Eugene chỉ có mỗi vụ bãi công ngồi ở xưởng may.
 

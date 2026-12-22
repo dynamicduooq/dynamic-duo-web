@@ -74,7 +74,7 @@ Cùng lúc đó, đồ ăn họ gọi cũng lần lượt được mang lên.
 
 Lạc Hải sa sầm mặt mày, dùng sống dao ăn gõ mạnh một cái lên mu bàn tay Eugene.
 
--
+***
 
 Buổi tối, khi Lạc Hải về đến căn hộ, Eugene đang tắm trong phòng tắm.
 

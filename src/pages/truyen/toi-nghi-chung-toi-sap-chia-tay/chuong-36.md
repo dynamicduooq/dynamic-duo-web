@@ -25,24 +25,9 @@ Tôi luôn nói yêu em, nhưng trên thế giới này ngoài tôi ra, có lẽ
 
 Hôm qua lén đăng nhập tài khoản âm nhạc của em, thấy mấy ngày nay em đã nghe bài “Đáng tiếc em là chòm sao Bảo Bình”* 126 lần.
 
-*Chú thích*
-*(*) "Đáng tiếc em là chòm sao Bảo Bình” (Dương Thiên Hoa) ra mắt năm 2002:*
+(\*) “Đáng tiếc em là chòm sao Bảo Bình” (Dương Thiên Hoa) ra mắt năm 2002:
 
- 
- 
- 
- ▶
- 
- 
- 
- 
- 
-可惜我是水瓶座 - 楊千嬅
- 
- 
- Nhấn để nghe trên Spotify...
- 
- 
+[▶ Nghe trên Spotify: 可惜我是水瓶座 - 楊千嬅](https://open.spotify.com/track/5Nam7cZvnUoM43UQFL4qmK)
 
 *Một đoạn lời bài hát*:
 
@@ -136,19 +121,6 @@ Không muốn nắm tay nữa, thì nên buông tay, để tình yêu học đư
 
 Chúng ta thường cố gắng yêu, nhưng mỗi lúc lại càng trở nên cô đơn thêm, những giấc mơ đã cùng nhau chung giấc cuối cùng vẫn chỉ là cơn mộng mị. Chúng ta thường chịu đựng muôn vàn khổ đau vì một người, mà mãi vẫn không hiểu được hạnh phúc thực sự là gì.*
 
-*Chú thích*
-*(*) Trích từ bài hát Hạnh phúc chính là (Lưu Nhược Anh), ra mắt năm 2013.*
+(\*) Trích từ bài hát Hạnh phúc chính là (Lưu Nhược Anh), ra mắt năm 2013.
 
- 
- 
- 
- ▶
- 
- 
- 
- 
- 
-幸福就是 - 劉若英
- 
- 
- Nhấn để nghe trên Spotify...
+[▶ Nghe trên Spotify: 幸福就是 - 劉若英](https://open.spotify.com/track/0QCLuygr7APeOfXdr07eZx)

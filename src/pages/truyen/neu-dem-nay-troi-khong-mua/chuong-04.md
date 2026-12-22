@@ -37,7 +37,7 @@ Lâm Hướng Bắc bắt đầu căm hận người mẹ đã bỏ đi, hận n
 
 Trường học chỉ mang đến cho cậu những ký ức tồi tệ, miễn cưỡng lên cấp ba, cậu bắt đầu chán học, trốn học, cả ngày ngồi lì trong tiệm net ngầm chuyên đón tiếp trẻ vị thành niên.
 
-Lúc đó, dù phim “Người Trong Giang Hồ“\* đã chiếu được vài năm, nhưng làn sóng nghĩa khí giang hồ vẫn lan tỏa khắp khu vực gần cảng, ở huyện nhỏ nơi luật pháp chưa phổ cập sâu rộng lại càng phổ biến hơn, những hiện tượng như chia bè kéo phái, thiếu niên bất lương đánh nhau gây rối, băng nhóm đua xe đi cướp vàng, vũ trường và KTV rao bán đồ phi pháp dù đã bị cấm nhưng vẫn xuất hiện không ngừng.
+Lúc đó, dù phim “Người Trong Giang Hồ”\* đã chiếu được vài năm, nhưng làn sóng nghĩa khí giang hồ vẫn lan tỏa khắp khu vực gần cảng, ở huyện nhỏ nơi luật pháp chưa phổ cập sâu rộng lại càng phổ biến hơn, những hiện tượng như chia bè kéo phái, thiếu niên bất lương đánh nhau gây rối, băng nhóm đua xe đi cướp vàng, vũ trường và KTV rao bán đồ phi pháp dù đã bị cấm nhưng vẫn xuất hiện không ngừng.
 
 _Chú thích_
 

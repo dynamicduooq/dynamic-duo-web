@@ -63,7 +63,7 @@ Cuối cùng cậu cũng khó khăn mở lời, giọng rất nhẹ, nhưng khô
 
 Cẩn thận đến mức không dùng hai từ “chia tay”.
 
-Hạ Tranh kiên nhẫn chờ đợi để nghe một câu như vậy, lông mày nhíu chặt, khẽ nâng cằm lên, thở ra nặng nề, nhắm mắt lại. Biểu cảm của anh nằm giữa sự thất vọng tột độ và “quả nhiên là thế“, khi mở mắt ra, ánh mắt sắc bén bắn thẳng vào gương mặt hơi tái nhợt của Lâm Hướng Bắc.
+Hạ Tranh kiên nhẫn chờ đợi để nghe một câu như vậy, lông mày nhíu chặt, khẽ nâng cằm lên, thở ra nặng nề, nhắm mắt lại. Biểu cảm của anh nằm giữa sự thất vọng tột độ và “quả nhiên là thế”, khi mở mắt ra, ánh mắt sắc bén bắn thẳng vào gương mặt hơi tái nhợt của Lâm Hướng Bắc.
 
 Anh gần như lạnh lùng cười giễu: “Vậy bữa tối hôm nay là bữa tiệc chia tay à?”
 

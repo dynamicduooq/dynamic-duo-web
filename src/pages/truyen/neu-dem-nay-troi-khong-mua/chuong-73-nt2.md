@@ -59,7 +59,7 @@ Lại nhìn Hạ Tranh, ngâm mình trong nước rửa bát bẩn thỉu, một
 
 Những lời mắng chửi của Chung Trạch Nhuệ lập tức nghẹn lại trong cổ họng, cuối cùng chỉ hừ lạnh một câu “Tao xem chúng mày kiên trì được đến bao giờ” rồi nghênh ngang bỏ đi.
 
-Trần Thu Bình mềm lòng, giấu chồng đi gặp Lâm Hướng Bắc, nhét cho đứa nhỏ mấy trăm đồng: “Anh trai em chỉ khẩu xà tâm phât thôi, biết em ở bên ngoài sống không tốt là lo lắng đến mức cả đêm không ngủ được.”
+Trần Thu Bình mềm lòng, giấu chồng đi gặp Lâm Hướng Bắc, nhét cho đứa nhỏ mấy trăm đồng: “Anh trai em chỉ khẩu xà tâm phật thôi, biết em ở bên ngoài sống không tốt là lo lắng đến mức cả đêm không ngủ được.”
 
 Lâm Hướng Bắc chớp mắt, khóe mắt đỏ lên. Trần Thu Bình kiên quyết nhét tiền vào lòng bàn tay cậu.
 

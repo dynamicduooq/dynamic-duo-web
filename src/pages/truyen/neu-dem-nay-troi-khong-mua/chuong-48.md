@@ -105,7 +105,7 @@ Anh ta vốn đã cảm thấy có lỗi, đương nhiên không do dự lựa c
 
 Đến khi Lâm Hướng Bắc biết chuyện này, Chung Trạch Nhuệ đã nằm trong bệnh viện, và cái chân đó cũng đã tàn phế.
 
-“Làm đại ca, nếu không bảo vệ được anh em, thì làm làm khỉ gì nữa!” Chung Trạch Nhuệ nói, nước mắt giàn giụa: “Tiểu Bắc, anh không thể làm cậu thất vọng nữa…”
+“Làm đại ca, nếu không bảo vệ được anh em, thì làm khỉ gì nữa!” Chung Trạch Nhuệ nói, nước mắt giàn giụa: “Tiểu Bắc, anh không thể làm cậu thất vọng nữa…”
 
 Lâm Hướng Bắc gục trên giường bệnh, ngước lên với đôi mắt đỏ ngầu, khàn giọng nói: “Anh Trạch Nhuệ, là em làm.”
 
@@ -127,7 +127,7 @@ Lâm Hướng Bắc nhìn theo tiếng nói, một người phụ nữ mặc vá
 
 “Thu Bình, em nhìn kỹ xem đây là ai!”
 
-Trần Thu Bình đến gần nhìn rõ mặt Lâm Hướng Bắc, hơi há hốc miệng: “Tiểu Bắc!“, nhanh chóng đến gần hơn, giọng to hơn: “Thật sự là Tiểu Bắc này!”
+Trần Thu Bình đến gần nhìn rõ mặt Lâm Hướng Bắc, hơi há hốc miệng: “Tiểu Bắc!”, nhanh chóng đến gần hơn, giọng to hơn: “Thật sự là Tiểu Bắc này!”
 
 “Chị Thu Bình, là em đây.” Lâm Hướng Bắc đứng dậy, cười toe: “Lâu rồi không gặp.”
 

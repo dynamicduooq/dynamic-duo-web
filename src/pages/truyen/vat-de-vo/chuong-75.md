@@ -68,7 +68,7 @@ Lạc Hải im lặng một lúc rồi mới lên tiếng: "Cậu chính là d�
 
 "Không có đâu." Eugene chớp chớp mắt, không biết xấu hổ nói: "Còn dựa vào khuôn mặt đẹp như hoa này của tôi nữa."
 
--
+***
 
 Cuộc sống của Lạc Hải ở Lassay bỗng trở nên vô cùng yên ổn, lâu dần, nó lại khiến anh sinh ra một cảm giác chia cắt không chân thực.
 

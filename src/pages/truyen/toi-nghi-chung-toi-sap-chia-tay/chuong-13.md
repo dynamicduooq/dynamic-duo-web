@@ -69,7 +69,7 @@ Tôi vẫn luôn cảm thấy mình rất mâu thuẫn. Ở bên nhau mệt đ�
 
 Mấy năm nay tôi cứ như một người treo trên vách đá, liều mạng bám vào mép đá không buông tay, rất mệt, nhưng không dám buông. Buông tay là giải thoát, cũng là chết.
 
-Vừa nãy em hỏi tôi: “Anh muốn chia tay phải không?“, lúc đó tôi thật sự không biết trả lời thế nào.
+Vừa nãy em hỏi tôi: “Anh muốn chia tay phải không?”, lúc đó tôi thật sự không biết trả lời thế nào.
 
 Muốn, hay không muốn.
 

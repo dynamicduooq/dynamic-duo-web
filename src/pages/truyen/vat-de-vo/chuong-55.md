@@ -122,7 +122,7 @@ Eugene không nói gì, chỉ nhìn anh, nở một nụ cười nhàn nhạt, k
 
 Lạc Hải không hiểu sao lại bị nụ cười này làm cho đau nhói, lập tức sa sầm mặt mày, rảo bước nhanh về phía trước, đóng sập cửa phòng làm việc lại ngay trước mặt Eugene.
 
--
+***
 
 Mãi cho đến tối mịt lúc tan làm, Eugene cũng không đến quấy rầy anh nữa.
 

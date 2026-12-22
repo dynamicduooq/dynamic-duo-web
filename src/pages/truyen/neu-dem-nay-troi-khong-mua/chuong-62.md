@@ -113,7 +113,7 @@ Lâm Hướng Bắc dành toàn thời gian để chuẩn bị cho kì thi, có 
 
 Mỗi ngày báo thức đều reo lúc tám giờ, ăn bữa sáng do Hạ Tranh chạy bộ mang về, học bài, thuộc bài, làm bài tập dưới sự giám sát của Hạ Tranh, hễ cứ lơ đãng là bị bắt quả tang ngay. Nghỉ trưa ôm nhau ngủ một tiếng, buổi tối kiểm tra kết quả học tập trong ngày, cuộc sống hàng ngày còn đều đặn có nguyên tắc hơn cả học sinh cấp ba.
 
-Hạ Tranh là một giáo viên nghiêm khắc nhưng lại đặc biệt khoan dung với Lâm Hướng Bắc, mặc dù vậy, thực tế chứng minh “tình yêu thầy trò” cũng là không nên. Có vài lần Lâm Hướng Bắc làm sai bài tập, vừa thấy Hạ Tranh nhíu mày đã không tự chủ được mà hoảng hốt, sợ nghe mấy lời như “không phải đã dạy bài này rồi sao?” hay “hôm nay mới học thuộc xong mà?“.
+Hạ Tranh là một giáo viên nghiêm khắc nhưng lại đặc biệt khoan dung với Lâm Hướng Bắc, mặc dù vậy, thực tế chứng minh “tình yêu thầy trò” cũng là không nên. Có vài lần Lâm Hướng Bắc làm sai bài tập, vừa thấy Hạ Tranh nhíu mày đã không tự chủ được mà hoảng hốt, sợ nghe mấy lời như “không phải đã dạy bài này rồi sao?” hay “hôm nay mới học thuộc xong mà?”.
 
 Chưa đợi Hạ Tranh mở miệng nói lời nào, Lâm Hướng Bắc đã chắp tay xin tha: “Đừng mắng, đừng mắng, thầy Hạ, em sẽ sửa ngay!”
 

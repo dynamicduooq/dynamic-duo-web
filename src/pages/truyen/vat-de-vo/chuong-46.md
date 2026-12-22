@@ -62,7 +62,7 @@ Nhưng cơ thể anh lại tự ý phản bội lý trí, một chữ cũng khô
 
 "Nếu không bận, thì đi dạo cùng tôi một lát đi. Được không?" Eugene nở một nụ cười dịu dàng.
 
--
+***
 
 Gió bên ngoài không biết đã ngừng thổi từ lúc nào, hoàng hôn buông xuống, mặt trăng nhô lên, ánh đèn neon và đèn đường chiếu sáng cả thành phố.
 
@@ -138,7 +138,7 @@ Bất kể là chủ đề bọn họ đang nói chuyện, hay là cái trò l�
 
 Eugene vẫn đang cười, bước chân nhẹ nhàng, vẻ mặt thoải mái, cứ như thể mọi cuộc tranh cãi và đối đầu chưa từng xảy ra, cứ như thể hắn và Lạc Hải vẫn là hai thiếu niên mười mấy tuổi năm nào, sẽ cùng ngồi dưới ánh trăng nói chuyện trên trời dưới biển, rồi cười ôm chầm lấy nhau trên bãi cỏ.
 
--
+***
 
 Tối hôm đó, Lạc Hải vẫn không ở lại căn hộ.
 

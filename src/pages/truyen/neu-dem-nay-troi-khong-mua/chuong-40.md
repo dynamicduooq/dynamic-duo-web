@@ -163,7 +163,7 @@ Hạ Tranh nhìn Khương Tầm một cái, để tránh rắc rối không cầ
 
 Khương Tầm chạy nhỏ theo sau, anh quay người lại, biểu cảm hơi lạnh lùng, nụ cười của Khương Tầm lập tức biến mất đầy tủi thân.
 
-Luật sư Cam là bạn l âu nămcủa sư phụ Hạ Tranh, năm đó anh vào Quân Bình cũng do luật sư Cam giới thiệu, nên khi luật sư Cam bảo anh hướng dẫn Khương Tầm thực tập, anh không từ chối được, đành nhận.
+Luật sư Cam là bạn lâu năm của sư phụ Hạ Tranh, năm đó anh vào Quân Bình cũng do luật sư Cam giới thiệu, nên khi luật sư Cam bảo anh hướng dẫn Khương Tầm thực tập, anh không từ chối được, đành nhận.
 
 Nếu giữa hai người không có khả năng nào, thì việc còn vương vấn là hành động rất vô trách nhiệm và hạ thấp giá trị bản thân, có những lời anh phải nói rõ trước.
 

@@ -46,7 +46,7 @@ Lạc Hải nhắm mắt lại, chỉ tận hưởng sự thuần khiết trong 
 
 Màn đêm cuối cùng rồi sẽ trở về với sự tĩnh lặng, thù hận cuối cùng rồi sẽ chia rẽ con người. Nhưng trước khi sự tàn khốc tất yếu ấy giáng xuống, có lẽ vẫn còn một chút thời gian, để tất cả mọi người cùng thưởng thức chung một giai điệu.
 
--
+***
 
 Ba ngày sau, toàn bộ thành phố Nantes bước vào tình trạng thiết quân luật toàn diện.
 
@@ -114,7 +114,7 @@ Cứ luôn cảm thấy hôm nay trên người Eugene tỏa ra một cảm giá
 
 Lạc Hải cứ nhìn chằm chằm theo bóng lưng hắn cho đến khi khuất hẳn, từ đầu đến cuối vẫn thấy hắn chưa nói thật.
 
--
+***
 
 Cùng với đợt không khí lạnh tràn về, Nantes đón một mùa đông lạnh nhất trong vòng một thế kỷ qua.
 

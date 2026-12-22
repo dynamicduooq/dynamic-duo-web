@@ -132,7 +132,7 @@ Bỏ lại câu nói này, Lạc Hải nhảy xuống khỏi cây, bước chân
 
 Ánh mắt Eugene từ đầu đến cuối không hề rời khỏi bóng lưng Lạc Hải, ánh tà dương hắt lên đôi chân thon dài của anh, bóng râm che khuất khuôn mặt, khiến anh nhìn từ xa giống như một u hồn cô độc.
 
--
+***
 
 Đêm nay không ai nói với ai câu nào.
 
@@ -148,7 +148,7 @@ Lạc Hải lặng lẽ đứng trước cửa một lúc, tiếng đàn không 
 
 Anh buông tay xuống.
 
--
+***
 
 Đêm đó trời đổ mưa, đến tận rạng sáng hôm sau vẫn chưa tạnh.
 

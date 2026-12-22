@@ -21,7 +21,7 @@ Trong mơ có vài cảnh là thật, có vài cảnh chưa từng xảy ra. Lú
 
 Trong trí nhớ của tôi, hồi cấp ba không có ai thực sự đánh em, em cũng chưa từng khóc ở trường. Trong mơ có một cảnh em chảy máu đầu, đám đông giải tán, em ôm cánh tay ngồi xổm trên đất trông rất đau, tôi đến đỡ em, nhưng vừa chạm vào thì áo đồng phục của em thấm ra một vết máu, chạm đến đâu thấm đến đó, em vừa khóc vừa hét lên đau quá xin tôi đừng chạm vào, tôi cũng khóc, tôi nói sẽ đưa em đi bệnh viện, em cứ nói đừng chạm vào... rồi em trở nên trong suốt dần biến mất, tôi có giữ thế nào cũng không giữ được, sau đó tôi giật mình tỉnh giấc.
 
-Hút thuốc xong, mở điện thoại xem tường WeChat, hôm nay vợ vẫn ở Chiang Mai mua sắm, dòng trạng thái viết “Tiểu Lưu hèn mọn kiếm chút lộ phí về nhà“, hỏi trong danh sách có ai cần mua hộ không, quan hệ tốt giảm 20%, đẹp trai thì miễn phí.
+Hút thuốc xong, mở điện thoại xem tường WeChat, hôm nay vợ vẫn ở Chiang Mai mua sắm, dòng trạng thái viết “Tiểu Lưu hèn mọn kiếm chút lộ phí về nhà”, hỏi trong danh sách có ai cần mua hộ không, quan hệ tốt giảm 20%, đẹp trai thì miễn phí.
 
 Dù trong ảnh em chỉ lộ ra một tay đẩy xe hàng, nhưng đã khiến tôi yên tâm hơn nhiều.
 

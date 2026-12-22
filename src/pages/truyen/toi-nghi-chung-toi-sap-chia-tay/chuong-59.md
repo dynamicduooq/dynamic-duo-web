@@ -115,24 +115,9 @@ Không nỡ nhìn người đau, dù đã mệt nhoài vì được yêu
 
 Người tôi yêu lại trở thành người chẳng thể yêu, chẳng thể yêu, làm sao nói ra rằng em đã yêu anh rồi.”
 
-*Chú thích*
-*(*) Bài “Tiếp theo sẽ ra sao” (接下來如何) - Hello Nico.*
+(\*) Bài “Tiếp theo sẽ ra sao” (接下來如何) - Hello Nico.
 
- 
- 
- 
- ▶
- 
- 
- 
- 
- 
-接下來如何 - Hello Nico
- 
- 
- Nhấn để nghe trên Spotify...
- 
- 
+[▶ Nghe trên Spotify: 接下來如何 - Hello Nico](https://open.spotify.com/track/1jYrNFdVxk2rOArZxFEBl8)
 
 Tôi nói: “Ồ, bài mới à, trước đây chưa nghe em hát.”
 

@@ -51,7 +51,7 @@ Lâm Hướng Bắc run tay, tàn thuốc lả tả rơi xuống đất, nhưng 
 
 Hạ Tranh khóa chặt tay phải cậu, nhanh chóng giật lấy điếu thuốc đã gần tàn, quay người dụi tắt trong bồn rửa vuông, sau đó mở vòi nước lớn nhất để xả trôi tàn thuốc, rồi đầy căm tức ném mẩu thuốc vào thùng rác.
 
-Lâm Hướng Bắc nhìn loạt động tác trôi chảy của anh, ngượng ngùng cúi xuống nhặt mấy đầu lọc thuốc dưới sàn, vừa đứng dậy đã bị đẩy vào phòng tắm kính dạng vách ngăn.Hạ Tranh chụp lấy vòi sen, không báo trước mà nhắm thẳng vào Lâm Hướng Bắc.
+Lâm Hướng Bắc nhìn loạt động tác trôi chảy của anh, ngượng ngùng cúi xuống nhặt mấy đầu lọc thuốc dưới sàn, vừa đứng dậy đã bị đẩy vào phòng tắm kính dạng vách ngăn. Hạ Tranh chụp lấy vòi sen, không báo trước mà nhắm thẳng vào Lâm Hướng Bắc.
 
 Nước lạnh dội ướt sũng người Lâm Hướng Bắc.
 

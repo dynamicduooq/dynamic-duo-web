@@ -50,7 +50,7 @@ Ngay khi sắp bước đến cửa, bước chân ông ta bỗng khựng lại,
 
 Lạc Hải chỉ kịp gật đầu, Doyle đã sải bước dài rời khỏi văn phòng, để lại anh một mình đứng đó, thậm chí cửa cũng chẳng thèm đóng.
 
--
+***
 
 Lời của Doyle giống như một câu ban ân hơn là một lời quan tâm, dường như nếu Lạc Hải không thể làm ông ta hài lòng, ông ta sẽ không cung cấp thứ thuốc liên quan đến tính mạng kia cho anh nữa.
 
@@ -82,7 +82,7 @@ Ngón tay Lạc Hải khựng lại: "Không phải chuẩn bị riêng vì trư
 
 "Cái này thì không." Bác sĩ Ian xoa cằm nhớ lại: "Viện kiểm sát đã thu mua loại thuốc này từ rất lâu rồi, chỉ là không mấy người biết thôi. Cậu chắc cũng được coi là tình cờ được hưởng ké đấy."
 
--
+***
 
 Bầu trời hôm nay rất trong xanh, ráng chiều rực rỡ dâng lên phía chân trời, nhuộm đỏ quá nửa một góc trời.
 

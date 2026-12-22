@@ -57,7 +57,7 @@ Lâm Hướng Bắc nói: “Em đến thăm bạn, từng kể với anh rồi,
 
 Hạ Tranh ngước mắt lên: “Tôi không hút thuốc.” Ngập ngừng một chút, ánh mắt vô tình lướt qua bàn tay đang đặt trên vai Lâm Hướng Bắc: “Tôi ở đây đang rất bận, hai người về ăn đi.”
 
-Lâm Hướng Bắc bước đi, liên tục ngoái đầu đầu lại, muốn nói lại thôi.
+Lâm Hướng Bắc bước đi, liên tục ngoái đầu lại, muốn nói lại thôi.
 
 Khi món nướng được mang lên, cậu tiện miệng hỏi: “Quán các anh thuê người thì bao nhiêu một giờ?” Cậu ngậm đũa bổ sung: “Kiểu rửa bát ở phía sau ấy.”
 

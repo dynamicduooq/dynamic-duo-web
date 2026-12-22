@@ -103,7 +103,7 @@ Mỗi người chọn mỗi con đường khác nhau, có lẽ từ năm cậu 1
 
 Tình trạng của Lâm Hướng Bắc quá tệ, hoàn toàn không trụ nổi công việc, cậu xin nghỉ với quản lý, đối phương nói tối nay Hoàng Kính Nam sẽ đến.
 
-Đó gần như là một ám chỉ rõ ràng - mỗi lần Hoàng Kính Nam ghé qua, Lâm Hướng Bắc đều sẽ có thêm một khoản hoa hồng từ rượu, tất nhiên, vì cậu quá “giữ kẽ“, ông chủ Colin nói vậy, nên không kiếm được nhiều tiền.
+Đó gần như là một ám chỉ rõ ràng - mỗi lần Hoàng Kính Nam ghé qua, Lâm Hướng Bắc đều sẽ có thêm một khoản hoa hồng từ rượu, tất nhiên, vì cậu quá “giữ kẽ”, ông chủ Colin nói vậy, nên không kiếm được nhiều tiền.
 
 Nghĩ đến khoản thiếu hụt bảy ngàn đó, Lâm Hướng Bắc cắn răng rời giường.
 
@@ -151,7 +151,7 @@ Nói rồi nhanh chóng áp sát và hôn lên má cậu một cái, Lâm Hướ
 
 Rượu được mang lên, Hoàng Kính Nam rót một ly nhỏ cầm trong tay, ghé vào tai cậu, ngón tay chỉ một ghế dài: “Như thế kia, đút cho tôi uống, hoa hồng chai rượu này sẽ tính vào thành tích của cậu.”
 
-Lâm Hướng Bắc nhìn theo hướng gã ta chỉ, trong ánh đèn đổi màu, ghế dài gần đó có một đám người đang vây quanh hò hét, hai thanh niên đang miệng miệng đối miệng uống rượu, lưỡi táo bạo quấn lấy nhau giữa không trung.
+Lâm Hướng Bắc nhìn theo hướng gã ta chỉ, trong ánh đèn đổi màu, ghế dài gần đó có một đám người đang vây quanh hò hét, hai thanh niên đang miệng đối miệng uống rượu, lưỡi táo bạo quấn lấy nhau giữa không trung.
 
 Hình ảnh đó như một cây kim đâm vào mắt Lâm Hướng Bắc, khuôn mặt vốn đã trắng bệch nhanh chóng mất hết màu máu, hoàn toàn là một phản ứng bản năng, cậu đột nhiên đứng bật dậy, hành động quá nhanh quá mạnh, khuỷu tay vô tình huých vào Hoàng Kính Nam một cái.
 

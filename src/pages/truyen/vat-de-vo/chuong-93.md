@@ -60,7 +60,7 @@ Colin không nói rõ được lý do, nhưng khi Lạc Hải thốt ra sáu ch�
 
 Khi dòng rượu cay nồng chảy rát cổ họng, mặt trăng ngoài cửa sổ vừa vặn bị một đám mây đen che khuất. Những tiếng cười đùa bên mâm rượu không thể xuyên thủng màn đêm sâu thẳm, chỉ có cơn gió lạnh lướt qua thành phố hoang vắng.
 
--
+***
 
 Lạc Hải bị gọi đến văn phòng Doyle vào lúc hơn tám giờ sáng ngày hôm sau.
 

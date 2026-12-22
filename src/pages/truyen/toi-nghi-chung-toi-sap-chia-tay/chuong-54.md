@@ -67,8 +67,7 @@ Tôi nói: “Thôi đi, nếu em chỉ có một hai thứ không thích, anh c
 
 Em đuối lý, không nói lại được, bắt đầu kiếm chuyện, trừng mắt, chống nạnh nói: “Anh có tư cách nói em không? Xem lúc anh uống thuốc kìa, cứ làm như một viên VC bạc kiều* có thể giết anh luôn ấy, anh mới là trẻ con, anh… anh chọc em tức chết!”
 
-*Chú thích*
-*(*) VC Bạc Kiều (维C银翘片) là một loại thuốc Đông y Trung Quốc, thường được sử dụng để điều trị các triệu chứng cảm lạnh, cảm cúm.*
+(\*) VC Bạc Kiều (维C银翘片) là một loại thuốc Đông y Trung Quốc, thường được sử dụng để điều trị các triệu chứng cảm lạnh, cảm cúm.
 
 Tôi không thèm để ý, nói: “Tùy em, chết thì anh cúng, nhưng trước khi chết, em phải ăn hết những thứ đã nhặt ra, không thì chết cũng đừng hòng chết.”
 
@@ -84,8 +83,7 @@ Nghe cậu ta nói, tôi đột nhiên cảm thấy hình như đúng là như v
 
 Tôi lại nhớ đến tám, chín năm trước, khi Kim Tiền Báo* còn khá tốt, có lần tôi đưa em đi ăn, lúc đó em biểu hiện không tệ, ăn khá nhiều, ngoài dự đoán của tôi. Thời ấy, hai đứa còn chưa ở bên nhau, tôi trêu em: “Em ăn thế này, ai nuôi nổi.”
 
-*Chú thích*
-*(*) Tên chuỗi nhà hàng buffet Trung Quốc từng thịnh hành, sau đó đã suy giảm danh tiếng và đóng cửa nhiều chi nhánh.*
+(\*) Tên chuỗi nhà hàng buffet Trung Quốc từng thịnh hành, sau đó đã suy giảm danh tiếng và đóng cửa nhiều chi nhánh.
 
 Lúc đó em đang gặm chân cua, nói: “Tôi ăn rất ít, dễ nuôi lắm.”
 

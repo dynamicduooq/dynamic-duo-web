@@ -58,7 +58,7 @@ Eugene từ từ nới lỏng sự kìm kẹp đối với Lạc Hải, lúc nà
 
 "Chính là thế này, cưng à." Eugene thì thầm: "Đừng chống cự, cậu cần cái này. Chỉ có tôi mới cho cậu được, chỉ có tôi mới có thể cứu rỗi cậu."
 
--
+***
 
 Lạc Hải không nhớ nổi tối hôm đó bọn họ đã làm bao nhiêu lần.
 
@@ -86,7 +86,7 @@ Eugene bật cười, nhổ một bãi nước bọt lẫn máu xuống sàn, r�
 
 Sau đó hắn cúi đầu, mang theo khoang miệng đầy mùi máu tanh nồng hôn xuống.
 
--
+***
 
 Một đêm điên cuồng, giống đánh lộn hơn là ân ái.
 
@@ -126,7 +126,7 @@ Hắn tặc lưỡi một cái, ngoáy ngoáy lỗ tai.
 
 Có phải hắn hơi quá đáng rồi không nhỉ?
 
--
+***
 
 Hôm nay khi Colin bước vào văn phòng của Lạc Hải, cậu ta rất vui mừng phát hiện mùi bạc hà gay mũi trong phòng đã giảm đi nhiều, thay vào đó là một mùi hương nhẹ nhàng, thanh mát hơn.
 

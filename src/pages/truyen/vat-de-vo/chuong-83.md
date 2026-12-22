@@ -62,7 +62,7 @@ Cậu ta vừa ngoẹo cổ, vừa chậc lưỡi một cái: "Mặc dù biết 
 
 Nói xong, Tiểu La quay đầu tìm kiếm sự đồng tình từ Eugene, lại thấy kẻ kia đang chống cằm, mắt không chớp nhìn chằm chằm vào màn hình tivi, bất động cứ như một bức tượng điêu khắc.
 
-"Này." Tiểu La huơ huơ tay trước mặt hắn: "Đại ca, làm gì thế? Mì của anh sắp trương trương lên rồi kìa!"
+"Này." Tiểu La huơ huơ tay trước mặt hắn: "Đại ca, làm gì thế? Mì của anh sắp trương lên rồi kìa!"
 
 Dù vậy, Eugene vẫn không có ý định nhúc nhích, vẫn nhìn chằm chằm vào màn hình, hồi lâu mới thở dài cất tiếng: "Đẹp trai quá."
 

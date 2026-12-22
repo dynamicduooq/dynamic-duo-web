@@ -4,7 +4,7 @@ import * as fb from './firebase.js';
 import { store } from './store.js';
 import { setDirty } from './router.js';
 
-const TABS = { 'binh-luan': '💬 Bình luận', 'danh-gia': '⭐ Đánh giá', 'tuong-chung': '🌊 Tường chung', 'hom-thu': '✉️ Hòm thư', 'bang-tin': '📌 Bảng tin' };
+const TABS = { 'binh-luan': '💬 Bình luận', 'danh-gia': '⭐ Đánh giá', 'tuong-chung': '🌊 Tường chung', 'hom-thu': '✉️ Hòm thư', 'luot-tim': '❤️ Lượt tim', 'bang-tin': '📌 Bảng tin' };
 const PAGE = 50;
 
 export async function social(el, tab = 'binh-luan') {
@@ -26,6 +26,7 @@ export async function social(el, tab = 'binh-luan') {
     mount(body, html`<p class="loading">Đang tải…</p>`);
     if (tab === 'hom-thu') await inbox(body);
     else if (tab === 'bang-tin') await notices(body);
+    else if (tab === 'luot-tim') await likes(body);
     else await feed(body, tab);
   } catch (e) { if (body.isConnected) fail(e); }
 }
@@ -38,7 +39,7 @@ async function feed(body, tab) {
   const seenKey = `dd_seen:${tab}`, seen = Number(localStorage.getItem(seenKey)) || 0;
   localStorage.setItem(seenKey, Date.now());
   let limit = PAGE;
-  mount(body, html`<div class="row filters"><input class="search" type="search" placeholder="🔍 Tìm nội dung hoặc tên…" aria-label="Tìm">
+  mount(body, html`${fb.oldRules && html`<p class="note">Firebase vẫn đang dùng quy tắc cũ, ai cũng có thể xóa bình luận. Hãy dán quy tắc mới ở <a href="#/cai-dat">Cài đặt → Quy tắc Firebase</a>.</p>`}<div class="row filters"><input class="search" type="search" placeholder="🔍 Tìm nội dung hoặc tên…" aria-label="Tìm">
       ${tab !== 'tuong-chung' && html`<select name="story" aria-label="Lọc theo truyện"><option value="">Tất cả truyện</option>${store.stories.map((s) => html`<option value="${s.slug}">${s.title}</option>`)}</select>`}
       ${canReply && html`<label class="check"><input type="checkbox" name="wait"> Chưa trả lời</label>`}<button class="btn" data-reload>↻ Tải lại</button></div>
     ${tab === 'tuong-chung' && html`<form class="card row post"><input name="text" placeholder="Đăng lời nhắn lên tường chung với tên ${fb.ADMIN_NAME}…" aria-label="Lời nhắn" required><button class="btn primary">Gửi</button></form>`}
@@ -95,9 +96,10 @@ async function inbox(body) {
   if (!body.isConnected) return;
   const draw = () => {
     const t = threads.find((x) => x.token === open);
-    mount(body, threads.length ? html`<div class="inbox ${t ? 'open' : ''}"><div class="card list threads">${threads.map((x) => html`<button class="thread ${x.token === open ? 'on' : ''}" data-t="${x.token}"><b>${x.name}</b>${x.waiting && html` <span class="tag draft">chờ trả lời</span>`}<time>${fmtTime(x.last.ts)}</time><span>${x.last.text}</span></button>`)}</div>
+    mount(body, threads.length ? html`<div class="inbox ${t ? 'open' : ''}"><div class="card list threads">${threads.map((x) => html`<button class="thread ${x.token === open ? 'on' : ''}" data-t="${x.token}"><b>${x.name}</b>${x.waiting && html` <span class="tag draft">chờ trả lời</span>`}${x.old && html` <span class="tag">thư cũ</span>`}<time>${fmtTime(x.last.ts)}</time><span>${x.last.text}</span></button>`)}</div>
       <div class="card chat">${t ? html`<header class="row"><button class="btn sm backbtn">←</button><b class="grow">${t.name}</b><button class="link bad" data-delall>Xóa cả cuộc trò chuyện</button></header>
         <div class="bubbles">${t.list.map((m) => html`<div class="bubble ${m.isAdmin ? 'me' : ''}"><p class="pre">${m.text}</p>${m.oldReply && html`<p class="pre dim">↳ Trả lời cũ (độc giả không thấy): ${m.oldReply}</p>`}<small>${fmtTime(m.ts)} · <button class="link" data-del="${m.path}">xóa</button></small></div>`)}</div>
+        ${t.old && html`<p class="note">Thư này được gửi trước khi hộp thư đổi sang mã bí mật. Khi quy tắc Firebase mới đã bật, độc giả không mở lại được thư cũ nên có thể không thấy câu trả lời.</p>`}
         <form class="row"><input name="text" placeholder="Trả lời ${t.name}…" aria-label="Trả lời" autocomplete="off" required><button class="btn primary">Gửi</button></form>` : html`<p class="empty">Chọn một cuộc trò chuyện để đọc và trả lời.</p>`}</div></div>`
       : html`<p class="empty">Hòm thư trống 𓆝</p>`);
     const b = $('.bubbles', body); if (b) b.scrollTop = b.scrollHeight;
@@ -113,9 +115,19 @@ async function inbox(body) {
   on(body, 'submit', 'form', (e, f) => {
     e.preventDefault();
     const text = f.elements.text.value.trim(); if (!text) return;
-    busy($('button', f), '…', async () => { await fb.pushAt(`private_messages/${open}`, fb.adminMessage(text, { token: open })); await again(); toast('Đã gửi.'); });
+    busy($('button', f), '…', async () => { await fb.pushAt(`private_messages/${open}`, fb.adminMessage(text)); await again(); toast('Đã gửi.'); });
   });
   draw();
+}
+
+async function likes(body) {
+  const list = await fb.loadLikes();
+  if (!body.isConnected) return;
+  const by = new Map();
+  for (const x of list) by.set(x.story, (by.get(x.story) || 0) + x.n);
+  mount(body, list.length ? html`<div class="stats">${[...by].sort((a, b) => b[1] - a[1]).map(([s, n]) => html`<div class="card"><b>${n}</b><span>${s}</span></div>`)}</div>
+    <h2>Chương được thả tim nhiều nhất</h2><div class="card list">${list.slice(0, 30).map((x) => html`<a class="prog" href="${x.url}" target="_blank" rel="noopener"><span>${x.story} · ${x.chapter}</span><progress max="${list[0].n}" value="${x.n}"></progress><small>${x.n} ❤️</small></a>`)}</div>`
+    : html`<p class="empty">Chưa có lượt tim nào 𓆝</p>`);
 }
 
 async function notices(body) {

@@ -3,8 +3,9 @@ import { $, $$, confirmBox, html, mount, toast } from './util.js';
 import * as gh from './github.js';
 import { refresh } from './store.js';
 import { setDirty, start } from './router.js';
-import { chapterList, dashboard, stories, storyForm } from './view-stories.js';
+import { chapterList, checkStory, dashboard, stories, storyForm } from './view-stories.js';
 import { editor } from './view-editor.js';
+import { bulkEditor } from './view-bulk.js';
 import { importer } from './view-import.js';
 import { settings, tags } from './view-tools.js';
 import { social } from './view-social.js';
@@ -47,7 +48,7 @@ function shell(name) {
     scrollTo(0, 0);
     try {
       if (a === 'truyen') {
-        if (!b) stories(el); else if (b === '+moi') storyForm(el); else if (c === 'thong-tin') storyForm(el, b); else if (c === 'soan') await editor(el, b, d); else await chapterList(el, b);
+        if (!b) stories(el); else if (b === '+moi') storyForm(el); else if (c === 'thong-tin') storyForm(el, b); else if (c === 'soan') await editor(el, b, d); else if (c === 'nhieu') await bulkEditor(el, b, d); else if (c === 'kiem-tra') await checkStory(el, b); else await chapterList(el, b);
       } else if (a === 'nhap') importer(el, b);
       else if (a === 'tuong-tac') await social(el, b);
       else if (a === 'tag') await tags(el);

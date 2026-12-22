@@ -650,9 +650,9 @@ const recentChaps = storiesData
 
             <div class="chat-feed-container" id="msgPrivateFeedSidebar"></div>
             <div class="chat-form-modern">
-               <input class="cfm-name" id="msgPrivNameSidebar" placeholder="Tên (tùy chọn)..." />
+               <input class="cfm-name" id="msgPrivNameSidebar" maxlength="80" placeholder="Tên (tùy chọn)..." />
                <div class="cfm-bottom">
-                   <textarea class="cfm-text" id="msgPrivTextSidebar" placeholder="Nhắn gì đó..." rows="1"></textarea>
+                   <textarea class="cfm-text" id="msgPrivTextSidebar" maxlength="5000" placeholder="Nhắn gì đó..." rows="1"></textarea>
                    <button class="cfm-send" id="msgPrivSendSidebar">➤</button>
                </div>
             </div>
@@ -668,7 +668,7 @@ const recentChaps = storiesData
                 <div class="chat-feed-container" id="msgAdminFeedSidebar" style="max-height: 200px;"></div>
                 <div class="chat-form-modern">
                    <div class="cfm-bottom">
-                       <textarea class="cfm-text" id="msgAdminReplyTextSidebar" placeholder="Trả lời người này..." rows="1"></textarea>
+                       <textarea class="cfm-text" id="msgAdminReplyTextSidebar" maxlength="5000" placeholder="Trả lời người này..." rows="1"></textarea>
                        <button class="cfm-send" id="msgAdminReplySendSidebar">➤</button>
                    </div>
                 </div>
@@ -692,9 +692,9 @@ const recentChaps = storiesData
                   <div class="msg-public-empty">Chưa có lời nhắn nào 𓆝</div>
         </div>
         <div class="chat-form-modern">
-           <input class="cfm-name" id="msgPublicName" placeholder="Tên (tùy chọn)..." />
+           <input class="cfm-name" id="msgPublicName" maxlength="80" placeholder="Tên (tùy chọn)..." />
            <div class="cfm-bottom">
-               <textarea class="cfm-text" id="msgPublicText" placeholder="Để lại lời nhắn..." rows="1"></textarea>
+               <textarea class="cfm-text" id="msgPublicText" maxlength="5000" placeholder="Để lại lời nhắn..." rows="1"></textarea>
                <button class="cfm-send" id="msgPublicSend">➤</button>
            </div>
         </div>
@@ -822,7 +822,7 @@ const recentChaps = storiesData
    3. GIAO DIỆN CHAT BUBBLE & FIREBASE LOGIC
    ══════════════════════════════════════════ */
 (function setupMessagingSystem() {
-  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   function timeAgo(ts){
     if(!ts) return ''; const d = Date.now() - ts;
     if(d < 60000) return 'vừa xong';
@@ -830,13 +830,6 @@ const recentChaps = storiesData
     if(d < 86400000) return Math.floor(d/3600000)+' giờ trước';
     return Math.floor(d/86400000)+' ngày trước';
   }
-  function getMsgToken(){
-    let t = localStorage.getItem('dd_token');
-    if(!t){ t = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('dd_token', t); }
-    return t;
-  }
-
-  const myToken = getMsgToken();
   const ADMIN_NAME = 'dynamic duo 𓆝';
 
   function setupTabs(containerId, dataAttr) {
@@ -859,25 +852,15 @@ const recentChaps = storiesData
   function initFirebaseLogic() {
     const fb = window.__ddFirebase; if(!fb || !fb.db) return;
     
-    function autoCleanupPublic(data) {
-        if(!data) return;
-        const keys = Object.keys(data);
-        if(keys.length > 150) {
-            const sortedKeys = keys.sort((a,b) => data[a].ts - data[b].ts);
-            const keysToDelete = sortedKeys.slice(0, keys.length - 150);
-            keysToDelete.forEach(k => fb.remove(fb.ref(fb.db, `public_messages/${k}`)));
-        }
-    }
-
-    const renderChatFeed = (messages, currentToken, isAdminUser) => {
+    const renderChatFeed = (messages, box, isAdminUser) => {
         if(!messages || messages.length === 0) return '<div class="msg-public-empty">Hãy bắt đầu trò chuyện 𓆝</div>';
         return messages.map(m => {
-            const isSentByAdmin = m.isAdmin; 
-            const isMyMsg = isAdminUser ? isSentByAdmin : (m.token === currentToken && !isSentByAdmin);
+            const isSentByAdmin = m.isAdmin === true;
+            const isMyMsg = isAdminUser ? isSentByAdmin : !isSentByAdmin;
             
             const wrapClass = isMyMsg ? 'user' : 'admin';
             const nameLabel = isSentByAdmin ? '🐋 Admin' : (esc(m.name) || 'Khách');
-            const canDel = window.__ddIsAdmin || (m.token === currentToken && !isSentByAdmin);
+            const canDel = window.__ddIsAdmin || !isSentByAdmin;
 
             return `
             <div class="chat-bubble-wrap ${wrapClass}">
@@ -885,7 +868,7 @@ const recentChaps = storiesData
                 <div class="chat-meta">
                    ${!isMyMsg ? `<span>${nameLabel}</span> • ` : ''}
                    <span>${timeAgo(m.ts)}</span>
-                   ${canDel ? `<button class="chat-del-btn" data-id="${m.id}" data-token="${m.token}">✕</button>` : ''}
+                   ${canDel ? `<button class="chat-del-btn" data-path="${esc(m.box || box)}/${esc(m.id)}">✕</button>` : ''}
                 </div>
             </div>`;
         }).join('');
@@ -959,58 +942,65 @@ const recentChaps = storiesData
     });
 
     // 3. PUBLIC FEED LOGIC (Tường chung)
-    fb.onValue(fb.ref(fb.db, 'public_messages'), snap => {
-      const data = snap.val();
-      autoCleanupPublic(data); 
+    // Chỉ tải tin mới nhất, bấm nút ở đầu khung mới tải tin cũ hơn. Tin cũ không bị xóa.
+    let wall = [], wallMore = false, wallSize = 30, stopWall = () => {};
+    const listenWall = () => { stopWall(); stopWall = fb.latest('public_messages', wallSize, (list, more) => { wall = list.reverse(); wallMore = more; drawWall(); }); };
+    const drawWall = () => {
       const renderPublic = (containerId) => {
         const el = document.getElementById(containerId);
         if(!el) return;
-        if(!data) { el.innerHTML = '<div class="msg-public-empty">Chưa có tin nhắn 𓆝</div>'; return; }
-        const items = Object.entries(data).map(([id,v])=>({id,...v})).sort((a,b)=>a.ts-b.ts);
-        
-        el.innerHTML = items.map(m => {
-          const isMine = m.token === myToken && !m.isAdmin;
-          const canDel = window.__ddIsAdmin || isMine;
+        if(!wall.length) { el.innerHTML = '<div class="msg-public-empty">Chưa có tin nhắn 𓆝</div>'; return; }
+        const older = wallSize > 30, fromEnd = el.scrollHeight - el.scrollTop;
+        el.innerHTML = (wallMore ? '<button type="button" class="cmt-more">Xem tin cũ hơn ▴</button>' : '') + wall.map(m => {
+          const canDel = window.__ddIsAdmin || fb.mine(m);
           return `
-            <div style="background: ${m.isAdmin?'rgba(14,165,233,0.1)':'var(--sky-pale)'}; padding: 8px 10px; border-radius: 10px; font-size: .7rem; border: 1px solid rgba(186,230,253,.4); margin-bottom: 6px;">
+            <div style="background: ${m.isAdmin === true?'rgba(14,165,233,0.1)':'var(--sky-pale)'}; padding: 8px 10px; border-radius: 10px; font-size: .7rem; border: 1px solid rgba(186,230,253,.4); margin-bottom: 6px;">
                 <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-                    <strong style="color:var(--sky-dark)">${m.isAdmin?'🐋 ':''}${esc(m.name||'Khách')}</strong>
+                    <strong style="color:var(--sky-dark)">${m.isAdmin === true?'🐋 ':''}${esc(m.name||'Khách')}</strong>
                     <span style="color:var(--text-dim); font-size:.6rem">${timeAgo(m.ts)}</span>
                 </div>
                 <div style="color:var(--text-main); word-break:break-word; line-height:1.4">${esc(m.text)}</div>
-                ${canDel ? `<button class="chat-del-btn" style="margin-top:4px" data-id="${m.id}" data-type="public">✕ Xóa</button>` : ''}
+                ${canDel ? `<button class="chat-del-btn" style="margin-top:4px" data-id="${esc(m.id)}">✕ Xóa</button>` : ''}
             </div>
           `;
         }).join('');
-        el.scrollTop = el.scrollHeight;
+        el.scrollTop = older ? el.scrollHeight - fromEnd : el.scrollHeight;
+        el.querySelector('.cmt-more')?.addEventListener('click', () => { wallSize += 30; listenWall(); });
 
         el.querySelectorAll('.chat-del-btn').forEach(b => b.addEventListener('click', () => {
-          if(confirm('Xóa tin nhắn này?')) fb.remove(fb.ref(fb.db, 'public_messages/' + b.dataset.id));
+          if(confirm('Xóa tin nhắn này?')) fb.remove(fb.ref(fb.db, 'public_messages/' + b.dataset.id)).catch(e => alert(fb.explain(e)));
         }));
       };
-      renderPublic('msgPublicFeed'); 
-    });
+      renderPublic('msgPublicFeed');
+    };
+    listenWall();
+    window.addEventListener('dd-auth-change', drawWall);
 
     // 4. PRIVATE MESSAGING LOGIC
-    fb.onValue(fb.ref(fb.db, `private_messages/${myToken}`), snap => {
-        if(window.__ddIsAdmin) return;
-        const data = snap.val();
-        const items = data ? Object.entries(data).map(([id,v])=>({id,...v, token: myToken})).sort((a,b)=>a.ts-b.ts) : [];
-        const html = renderChatFeed(items, myToken, false);
-        
+    // Thư mới nằm ở hộp thư có mã bí mật. Thư gửi trước đây nằm ở mã cũ, đọc được tới khi quy tắc Firebase mới khóa lại.
+    const boxes = { [fb.inbox()]: {} };
+    const oldToken = localStorage.getItem('dd_token');
+    if (oldToken) boxes[`private_messages/${oldToken}`] = {};
+    const drawInbox = () => {
         const el = document.getElementById('msgPrivateFeedSidebar');
-        if(el) {
-            el.innerHTML = html;
-            el.scrollTop = el.scrollHeight; 
-            el.querySelectorAll('.chat-del-btn').forEach(b => b.addEventListener('click', () => {
-                if(confirm('Xóa tin nhắn này?')) fb.remove(fb.ref(fb.db, `private_messages/${myToken}/${b.dataset.id}`));
-            }));
-        }
-    });
+        if(!el || window.__ddIsAdmin) return;
+        const items = Object.entries(boxes).flatMap(([box, data]) => Object.entries(data).map(([id, v]) => ({ ...v, id, box }))).sort((a,b)=>a.ts-b.ts);
+        el.innerHTML = renderChatFeed(items, '', false);
+        el.scrollTop = el.scrollHeight;
+    };
+    for (const box in boxes) fb.onValue(fb.ref(fb.db, box), snap => { boxes[box] = snap.val() || {}; drawInbox(); }, () => { boxes[box] = {}; drawInbox(); });
+
+    const deleteMessage = e => {
+        const b = e.target.closest('.chat-del-btn[data-path]');
+        if(b && confirm('Xóa tin nhắn này?')) fb.remove(fb.ref(fb.db, b.dataset.path)).catch(err => alert(fb.explain(err)));
+    };
+    document.getElementById('msgPrivateFeedSidebar')?.addEventListener('click', deleteMessage);
+    document.getElementById('msgAdminFeedSidebar')?.addEventListener('click', deleteMessage);
 
     // 5. ADMIN LISTENER
-    fb.onValue(fb.ref(fb.db, 'private_messages'), snap => {
-        if(!window.__ddIsAdmin) return;
+    // Chỉ admin mới được đọc tất cả thư, nên đợi đăng nhập xong mới mở kết nối.
+    let adminOn = false;
+    const listenAdmin = () => { if(!window.__ddIsAdmin || adminOn) return; adminOn = true; fb.onValue(fb.ref(fb.db, 'private_messages'), snap => {
         const fullData = snap.val() || {};
         
         const userListItems = Object.keys(fullData).map(token => {
@@ -1020,7 +1010,7 @@ const recentChaps = storiesData
         }).sort((a,b) => b.lastMsg.ts - a.lastMsg.ts); 
 
         const listHtml = userListItems.map(u => `
-            <div class="admin-user-card" data-token="${u.token}">
+            <div class="admin-user-card" data-token="${esc(u.token)}">
                 <div>
                     <div class="auc-name">${esc(u.lastMsg.name) || 'Khách ẩn danh'}</div>
                     <div class="auc-meta" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px;">${esc(u.lastMsg.text)}</div>
@@ -1047,18 +1037,17 @@ const recentChaps = storiesData
             if(!activeAdminChatToken) return;
             const msgsData = fullData[activeAdminChatToken] || {};
             const items = Object.entries(msgsData).map(([id,v])=>({id,...v, token: activeAdminChatToken})).sort((a,b)=>a.ts-b.ts);
-            const chatHtml = renderChatFeed(items, activeAdminChatToken, true);
+            const chatHtml = renderChatFeed(items, `private_messages/${activeAdminChatToken}`, true);
 
             const msgFeed = document.getElementById('msgAdminFeedSidebar');
             if(msgFeed) {
                 msgFeed.innerHTML = chatHtml;
                 msgFeed.scrollTop = msgFeed.scrollHeight;
-                msgFeed.querySelectorAll('.chat-del-btn').forEach(b => b.addEventListener('click', () => {
-                    if(confirm('Xóa tin nhắn này?')) fb.remove(fb.ref(fb.db, `private_messages/${b.dataset.token}/${b.dataset.id}`));
-                }));
             }
         }
-    });
+    }); };
+    listenAdmin();
+    window.addEventListener('dd-auth-change', listenAdmin);
 
     function openAdminChatView() {
         document.getElementById('msgAdminUserListSidebar').style.display = 'none';
@@ -1074,7 +1063,7 @@ const recentChaps = storiesData
     document.getElementById('msgAdminBackSidebar')?.addEventListener('click', closeAdminChatView);
 
     // ── SEND LOGIC TỐI ƯU ──
-    const handleSend = async (btnId, nameId, textId, targetPathResolver, isAdminMode = false) => {
+    const handleSend = (btnId, nameId, textId, targetPathResolver) => {
       const btn = document.getElementById(btnId);
       if(!btn) return;
       btn.addEventListener('click', async (e) => {
@@ -1084,23 +1073,21 @@ const recentChaps = storiesData
         if(!text) return;
         
         tgt.disabled = true;
-        const name = window.__ddIsAdmin ? ADMIN_NAME : (document.getElementById(nameId)?.value.trim() || 'Khách');
-        const tokenToSave = isAdminMode ? activeAdminChatToken : myToken;
-        const payload = { name, text, ts: Date.now(), token: tokenToSave, isAdmin: !!window.__ddIsAdmin };
+        const name = document.getElementById(nameId)?.value.trim();
         
         try {
           const path = typeof targetPathResolver === 'function' ? targetPathResolver() : targetPathResolver;
           if(!path) throw new Error('Không xác định được luồng tin nhắn');
-          await fb.push(fb.ref(fb.db, path), payload);
+          await fb.post(path, { name, text });
           textInp.value = '';
-        } catch(e) { alert("Lỗi: " + e.message); }
+        } catch(e) { alert(fb.explain(e)); }
         finally { tgt.disabled = false; }
       });
     };
 
     handleSend('msgPublicSend', 'msgPublicName', 'msgPublicText', 'public_messages');
-    handleSend('msgPrivSendSidebar', 'msgPrivNameSidebar', 'msgPrivTextSidebar', () => `private_messages/${myToken}`);
-    handleSend('msgAdminReplySendSidebar', null, 'msgAdminReplyTextSidebar', () => activeAdminChatToken ? `private_messages/${activeAdminChatToken}` : null, true);
+    handleSend('msgPrivSendSidebar', 'msgPrivNameSidebar', 'msgPrivTextSidebar', () => fb.inbox());
+    handleSend('msgAdminReplySendSidebar', null, 'msgAdminReplyTextSidebar', () => activeAdminChatToken ? `private_messages/${activeAdminChatToken}` : null);
 
     window.addEventListener('dd-auth-change', syncAdminUI);
     syncAdminUI();

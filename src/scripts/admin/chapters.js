@@ -77,6 +77,55 @@ export function withHeading(title, body) {
   return /^#{1,6}\s/.test(first) || matchHeading(first) ? body.trim() : `## ${title}\n\n${body.trim()}`;
 }
 
+// Khung chọn chương, trình phát nhạc… bị dính theo khi sao chép từ WordPress.
+const MENU = /Chọn chương\s*▾/;
+const JUNK = /^\s*(?:⚓.*|▶|Nhấn để nghe trên Spotify.*|<a\s[^>]*wordpress\.com[^\n]*|<\/a>)\s*$/;
+export function removeJunk(body) {
+  const menu = MENU.test(body);
+  const out = body.split('\n').filter((l) => !JUNK.test(l) && !(menu && /^\s*Chương\s+\d{1,3}\s*$/.test(l)));
+  return out.join('\n').replace(/\n(?:[ \t]*\n){2,}/g, '\n\n').trim();
+}
+
+const plain = (body) => body.split('\n').filter((l) => !matchHeading(l)).join(' ').replace(/[\s*_#>\\]+/g, ' ').trim();
+/** Tìm lỗi thường gặp trong một truyện. Trả về [{ chapter, problems: [chuỗi] }], chỉ gồm chương có vấn đề. */
+export function checkChapters(list) {
+  const seen = new Map();
+  for (const c of list) { const k = plain(removeJunk(c.body)); if (k.length > 200) seen.set(k, [...(seen.get(k) || []), c]); }
+  return list.map((c) => {
+    const problems = [], b = c.body;
+    const words = plain(b).split(' ').filter(Boolean).length;
+    const head = matchHeading(b.trim().split('\n')[0] || ''), name = matchHeading(c.title);
+    if (MENU.test(b) || b.split('\n').some((l) => JUNK.test(l))) problems.push('Còn sót menu hoặc khung nhạc của WordPress');
+    if (head?.num != null && head.num !== c.num) problems.push(`Tiêu đề trong bài ghi Chương ${head.num}, nhưng đây là chương ${c.num}`);
+    if (name?.num != null && name.num !== c.num) problems.push(`Tên chương ghi Chương ${name.num}, nhưng số chương là ${c.num}`);
+    const twins = (seen.get(plain(removeJunk(b))) || []).filter((x) => x !== c);
+    if (twins.length) problems.push(`Nội dung giống hệt chương ${twins.slice(0, 5).map((x) => x.num).join(', ')}${twins.length > 5 ? '…' : ''}`);
+    if (words < 100) problems.push(`Rất ngắn, chỉ ${words} từ`);
+    const odd = b.split(/\n\s*\n/).filter((p) => (p.replace(/\\./g, '').match(/\*\*/g) || []).length % 2).length;
+    if (odd) problems.push(`${odd} đoạn có dấu ** bị lẻ, chữ đậm có thể hiện sai`);
+    if ((b.match(/<div\b/gi) || []).length !== (b.match(/<\/div>/gi) || []).length) problems.push('Thẻ <div> mở và đóng không khớp');
+    if (b.includes('\uFFFD')) problems.push('Có chữ bị lỗi mã (�)');
+    return { chapter: c, problems };
+  }).filter((x) => x.problems.length);
+}
+
+// "60-71, 74" <-> [60, …, 71, 74]
+export function parseRange(text) {
+  const out = new Set();
+  for (const part of String(text).replace(/\s*[-–]\s*/g, '-').split(/[,;\s]+/)) {
+    const m = /^(\d+)(?:-(\d+))?$/.exec(part);
+    if (!m) continue;
+    const a = Number(m[1]), z = Math.min(Number(m[2] || a), a + 999);
+    for (let i = Math.min(a, z); i <= Math.max(a, z); i++) out.add(i);
+  }
+  return [...out].sort((a, b) => a - b);
+}
+export function formatRange(nums) {
+  const s = [...new Set(nums)].sort((a, b) => a - b), out = [];
+  for (let i = 0; i < s.length; i++) { let j = i; while (s[j + 1] === s[j] + 1) j++; out.push(j > i ? `${s[i]}-${s[j]}` : `${s[i]}`); i = j; }
+  return out.join(',');
+}
+
 export const missingNumbers = (nums) => {
   const set = new Set(nums), out = [];
   for (let i = 1; i < Math.max(0, ...nums); i++) if (!set.has(i)) out.push(i);

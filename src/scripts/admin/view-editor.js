@@ -5,13 +5,40 @@ import { chaptersOf, draftPath, findStory, livePath, save } from './store.js';
 import { buildChapter, chapterFile, cleanText, parseChapter, withHeading } from './chapters.js';
 import { ACCEPT, enableRichPaste, fileToMd } from './importers.js';
 import { go, setDirty } from './router.js';
+import { fileAt, history } from './github.js';
+import { convertNotes } from '../reader/notes.js';
 
 const PREVIEW_CSS = `body{font:18px/1.9 Georgia,serif;color:#1e3a5f;margin:0;padding:20px 24px;overflow-wrap:anywhere}h1,h2,h3{text-align:center;color:#0369a1;line-height:1.4}p{text-align:justify;margin:0 0 1.1em}
-blockquote{margin:20px 0;padding:12px 18px;border-left:3px solid #bae6fd;background:#f0f9ff}hr{border:0;text-align:center;margin:32px 0}hr:after{content:"𓆝 𓆟 𓆞 𓆝 𓆟";color:#7dd3fc}img{max-width:100%}`;
+blockquote{margin:20px 0;padding:12px 18px;border-left:3px solid #bae6fd;background:#f0f9ff}hr{border:0;text-align:center;margin:32px 0}hr:after{content:"𓆝 𓆟 𓆞 𓆝 𓆟";color:#7dd3fc}img{max-width:100%}
+.dd-note{margin:14px 0;padding:0 16px;background:#f0f9ff;border-left:3px solid #0ea5e9;font-size:.85em}.dd-note summary{padding:9px 0;cursor:pointer;font-weight:600;color:#0369a1}.dd-note>div{padding:9px 0 12px;border-top:1px dashed #bae6fd;font-style:italic}.dd-ref{border:0;background:none;padding:0 3px;font:inherit;font-weight:700;color:#0284c7}`;
 // sandbox không có quyền chạy mã, nên nội dung dán từ nơi khác không thể đụng tới GitHub token.
 export const previewFrame = html`<iframe class="preview" sandbox="" title="Xem trước"></iframe>`;
 export function setPreview(frame, md) {
-  frame.srcdoc = `<!doctype html><meta charset="utf-8"><style>${PREVIEW_CSS}</style>${marked.parse(md)}`;
+  const { body } = new DOMParser().parseFromString(marked.parse(md), 'text/html');
+  convertNotes(body); // hiện chú thích giống hệt trên web
+  frame.srcdoc = `<!doctype html><meta charset="utf-8"><style>${PREVIEW_CSS}</style>${body.innerHTML}`;
+}
+
+// Xem và lấy lại nội dung của những lần lưu trước.
+async function pastVersions(c, use) {
+  const list = (await history(c.path)).slice(1);
+  if (!list.length) return toast('Chương này chưa có bản cũ nào.', 'info');
+  const d = document.createElement('dialog');
+  d.className = 'modal wide';
+  mount(d, html`<h3>Bản cũ của ${c.title}</h3><label class="field">Chọn lần lưu<select>${list.map((v) => html`<option value="${v.sha}">${new Date(v.date).toLocaleString('vi-VN', { dateStyle: 'short', timeStyle: 'short' })} · ${v.message}</option>`)}</select></label>
+    ${previewFrame}<div class="row end"><button class="btn" data-no>Đóng</button><button class="btn primary" data-yes disabled>Dùng bản này</button></div>`);
+  const sel = $('select', d), yes = $('[data-yes]', d);
+  let old;
+  const show = async () => {
+    const sha = sel.value; yes.disabled = true;
+    try { const v = parseChapter(await fileAt(c.path, sha)); if (sha !== sel.value) return; old = v; setPreview($('iframe', d), old.body); yes.disabled = false; }
+    catch (e) { toast(e.message, 'error'); }
+  };
+  sel.onchange = show;
+  $('[data-no]', d).onclick = () => d.close();
+  yes.onclick = () => { d.close(); use(old); };
+  d.onclose = () => d.remove();
+  document.body.append(d); d.showModal(); show();
 }
 
 let timer;
@@ -49,8 +76,10 @@ export async function editor(el, slug, file) {
         <div class="tools" role="toolbar" aria-label="Định dạng">
           <button type="button" data-f="b" title="In đậm (Ctrl+B)"><b>B</b></button><button type="button" data-f="i" title="In nghiêng (Ctrl+I)"><i>I</i></button><button type="button" data-f="u" title="Gạch chân"><u>U</u></button>
           <button type="button" data-f="center">Căn giữa</button><button type="button" data-f="quote">Trích dẫn</button><button type="button" data-f="hr">Ngắt cảnh 𓆝</button>
+          <button type="button" data-f="note" title="Đặt con trỏ ngay sau chữ cần giải thích rồi bấm">📝 Chú thích</button>
           <button type="button" data-f="clean" title="Bỏ dòng trống thừa, mỗi dòng thành một đoạn">✨ Dọn dòng</button><button type="button" data-f="find">🔍 Tìm và thay</button>
           <label class="file">📄 Lấy từ file<input type="file" accept="${ACCEPT}" hidden></label>
+          ${c && html`<button type="button" data-f="past">🕘 Bản cũ</button>`}
           <span class="grow"></span><button type="button" data-f="view" aria-pressed="false">👁 Xem trước</button>
         </div>
         <div class="find row" hidden><input name="find" placeholder="Tìm…" aria-label="Tìm"><input name="rep" placeholder="Thay bằng…" aria-label="Thay bằng"><button type="button" class="btn sm" data-f="replace">Thay tất cả</button><span class="dim"></span></div>
@@ -104,6 +133,14 @@ export async function editor(el, slug, file) {
     b: () => wrap('**', '**', 'chữ đậm'), i: () => wrap('*', '*', 'chữ nghiêng'), u: () => wrap('<u>', '</u>', 'chữ gạch chân'),
     center: () => wrap('\n<div style="text-align:center">\n\n', '\n\n</div>\n', 'nội dung căn giữa'),
     quote: () => insert(`\n${(ta.value.slice(ta.selectionStart, ta.selectionEnd) || 'Trích dẫn').split('\n').map((l) => `> ${l}`).join('\n')}\n`),
+    note: () => {
+      const at = ta.selectionEnd, hint = 'Nội dung chú thích';
+      const stop = ta.value.indexOf('\n\n', at), end = stop < 0 ? ta.value.length : stop;
+      ta.setSelectionRange(end, end); insert(`\n\nChú thích\n\n(\\*) ${hint}`);
+      ta.setSelectionRange(at, at); insert('\\*');
+      const x = ta.value.indexOf(hint, end); ta.setSelectionRange(x, x + hint.length);
+    },
+    past: (b) => busy(b, 'Đang tải…', () => pastVersions(c, (old) => { f.t.value = String(old.meta.title || f.t.value); setAll(old.body); toast('Đã đưa bản cũ vào ô soạn. Bấm Cập nhật chương để lưu, hoặc Ctrl+Z để quay lại.'); })),
     hr: () => insert('\n\n---\n\n'),
     clean: () => { setAll(cleanText(ta.value)); toast('Đã dọn dòng. Nhấn Ctrl+Z nếu muốn quay lại.'); },
     find: () => { const b = $('.find', el); b.hidden = !b.hidden; if (!b.hidden) f.find.focus(); },

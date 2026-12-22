@@ -47,7 +47,7 @@ Lúc mới ở bên nhau, tôi còn chưa biết anh có tật này, mãi đến
 
 Có một lần, tôi đang ăn cơm với bạn bè bên ngoài, nhận một cuộc gọi của anh, nội dung cuộc gọi làm mọi người ở đó đồng loạt ngây ra.
 
-Lần đó là thế này, anh đi Phúc Kiến bàn công việc, lúc đi đã hơi đau họng, khi đó tôi đã có linh cảm tên khốn này có khi sắp cảm rồi, trước lúc đi, tôi đè anh trên sofa, uy h**p dụ dỗ ép uống hai gói bột cảm, còn đóng gói ít thuốc cảm cho anh mang theo, uống trước, cố gắng diệt virus từ trong trứng nước!
+Lần đó là thế này, anh đi Phúc Kiến bàn công việc, lúc đi đã hơi đau họng, khi đó tôi đã có linh cảm tên khốn này có khi sắp cảm rồi, trước lúc đi, tôi đè anh trên sofa, uy hiếp dụ dỗ ép uống hai gói bột cảm, còn đóng gói ít thuốc cảm cho anh mang theo, uống trước, cố gắng diệt virus từ trong trứng nước!
 
 Thuốc chỉ đóng gói cho mấy ngày, nghĩ anh đi ba ngày là về. Không ngờ đến đó gặp đúng bão đổ bộ, máy bay tàu hỏa đều không đi được, bị kẹt lại một tuần.
 

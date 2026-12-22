@@ -106,7 +106,7 @@ Lúc tôi sấy tóc cho em, mẹ kế sợ em uống nhiều, dạ dày khó ch
 
 Sau đó nằm trên giường, tôi hỏi em tối nay nói gì với bố tôi.
 
-Em l**m môi, rất không đứng đắn nói: "Ôi, sao anh ghen cả với bố anh vậy...."
+Em liếm môi, rất không đứng đắn nói: "Ôi, sao anh ghen cả với bố anh vậy...."
 
 Tôi nói em lại thích ăn đòn rồi phải không.
 

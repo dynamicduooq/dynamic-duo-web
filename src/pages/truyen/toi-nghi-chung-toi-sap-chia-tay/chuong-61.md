@@ -32,7 +32,7 @@ Nhưng hôm đó, tôi đột nhiên phát hiện mình rất khó chấp nhận
 
 Lúc tôi múc cháo ra, vợ vẫn đang ngủ, tôi nghĩ hay là nhân lúc này qua đó một chuyến, tiện lấy yến sào về, đợi em tỉnh, hầm một bát bồi bổ. Lúc đi, sợ em tỉnh dậy không thấy tôi, tôi còn cố tình để lại một tờ giấy trên bàn ăn, nói tôi ra ngoài một lát sẽ về ngay, bảo em tỉnh dậy tự uống cháo.
 
-Buổi trưa em đã không ăn được mấy miếng cơm, còn nôn ra hết. Không phải tôi sợ em đói, chủ yếu là sợ lát nữa em tỉnh dậy, trong dạ dày không có gì, nôn khan rất khó chịu. Em hễ sốt là không muốn ăn gì, chỉ một chút cháo này, còn phải cạy miệng, uy h**p dụ dỗ mới đút vào được.
+Buổi trưa em đã không ăn được mấy miếng cơm, còn nôn ra hết. Không phải tôi sợ em đói, chủ yếu là sợ lát nữa em tỉnh dậy, trong dạ dày không có gì, nôn khan rất khó chịu. Em hễ sốt là không muốn ăn gì, chỉ một chút cháo này, còn phải cạy miệng, uy hiếp dụ dỗ mới đút vào được.
 
 Lúc ra khỏi nhà là hơn hai giờ chiều, vốn nghĩ tránh giờ cao điểm, có thể về trước khi em tỉnh, kết quả vì chút việc ở nhà bố tôi kéo dài thêm một lúc, về thì gặp tắc đường, cuối cùng đến nhà đã bảy, tám giờ tối. Vào nhà, trời đã tối, trong nhà không bật đèn, tôi còn tưởng em đã ăn xong lại nằm xuống ngủ tiếp. Kết quả, vừa bật đèn, thấy cháo trên bàn ăn vẫn y nguyên như lúc tôi đi, nói không tức giận là giả. Đang định vào phòng ngủ lôi tên nhóc đó ra dạy dỗ, cúi đầu đột nhiên thấy tờ giấy tôi để lại không biết đã rơi xuống đất từ lúc nào, tôi lập tức có dự cảm không lành.
 

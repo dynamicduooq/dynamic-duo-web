@@ -28,22 +28,6 @@ Hôm qua lén đăng nhập tài khoản âm nhạc của em, thấy mấy ngày
 *Chú thích*
 *(*) "Đáng tiếc em là chòm sao Bảo Bình” (Dương Thiên Hoa) ra mắt năm 2002:*
 
- 
- 
- 
- ▶
- 
- 
- 
- 
- 
-可惜我是水瓶座 - 楊千嬅
- 
- 
- Nhấn để nghe trên Spotify...
- 
- 
-
 *Một đoạn lời bài hát*:
 
 *Hoá ra anh yêu thương em nhiều thế,*

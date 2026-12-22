@@ -41,9 +41,9 @@ Hồi nhỏ, tôi không biết những người ăn mặc lòe loẹt ấy là 
 
 Mãi sau này tôi mới biết, họ muốn trở thành mẹ kế của tôi.
 
-Biết họ có quan hệ bất thường với bố tôi là một chuyện, nhưng tận mắt chứng kiến lại là chuyện khác. Năm lớp 10, tôi trốn học về nhà để xem World Cup. Vừa bước lên lầu, tôi thấy cửa phòng ngủ của bố mở toang, trên giường là hai cơ thể tr*n tr**ng.
+Biết họ có quan hệ bất thường với bố tôi là một chuyện, nhưng tận mắt chứng kiến lại là chuyện khác. Năm lớp 10, tôi trốn học về nhà để xem World Cup. Vừa bước lên lầu, tôi thấy cửa phòng ngủ của bố mở toang, trên giường là hai cơ thể trần truồng.
 
-Bố tôi thì vẫn tràn đầy sức sống, còn người nằm dưới ông ấy thì khó mà diễn tả. Nếu không nhìn thấy bộ phận g*** h** ch*n anh ta, tôi chẳng bao giờ nghĩ một người đàn ông cũng có thể nằm dưới một người khác hệt như phụ nữ, mở miệng van nài không còn chút tự trọng nào.
+Bố tôi thì vẫn tràn đầy sức sống, còn người nằm dưới ông ấy thì khó mà diễn tả. Nếu không nhìn thấy bộ phận giữa hai chân anh ta, tôi chẳng bao giờ nghĩ một người đàn ông cũng có thể nằm dưới một người khác hệt như phụ nữ, mở miệng van nài không còn chút tự trọng nào.
 
 Lúc đó, tôi chưa nhận ra mình và bố chẳng khác gì nhau.
 

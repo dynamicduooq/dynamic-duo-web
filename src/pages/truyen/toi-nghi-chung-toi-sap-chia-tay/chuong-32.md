@@ -51,23 +51,7 @@ Video hơn mười giây, quay từ góc nghiêng, một tên ngốc đang ôm �
 
 *Chú thích*
 *(*) Bài hát “Dễ yêu dễ tan” của Trần Thế An, ra mắt năm 2016.*
-
  
- 
- 
- ▶
- 
- 
- 
- 
- 
-好愛好散 - Andrew Tan
- 
- 
- Nhấn để nghe trên Spotify...
- 
- 
-
 Thật sự đã say mèm, không hát đúng nốt nào, vừa hát vừa rưng rưng nước mắt.
 
 Tôi nghe giọng Lão Phú đang nói với em: “Cậu đừng làm loạn nữa, mau xuống khỏi bàn đi.”

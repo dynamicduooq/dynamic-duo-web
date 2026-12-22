@@ -150,13 +150,19 @@ const pageUrl = new URL(currentPath, site).href;
       const ff = localStorage.getItem('dd_ff');
       const fw = localStorage.getItem('dd_fw');
       const lh = localStorage.getItem('dd_lh');
-      const rTheme = localStorage.getItem('dd_read_theme');
       
       if(fz) document.documentElement.style.setProperty('--read-fz', fz + 'px');
       if(ff) document.documentElement.style.setProperty('--read-ff', ff);
       if(fw) document.documentElement.style.setProperty('--read-fw', fw);
       if(lh) document.documentElement.style.setProperty('--read-lh', lh);
-      if(rTheme) document.documentElement.setAttribute('data-read-theme', rTheme);
+
+      // Màu khung đọc được nhớ riêng cho trang sáng và trang tối; trang tối mặc định khung tối.
+      window.ddReadTheme = {
+        key: () => document.documentElement.getAttribute('data-theme') === 'dark' ? 'dd_read_theme_dark' : 'dd_read_theme',
+        get() { return localStorage.getItem(this.key()) || (this.key() === 'dd_read_theme_dark' ? 'dark' : 'light'); },
+        apply() { document.documentElement.setAttribute('data-read-theme', this.get()); },
+      };
+      window.ddReadTheme.apply();
     })();
   </script>
 
@@ -1054,11 +1060,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const icon = isDark ? '☀️' : '🌙';
     document.querySelectorAll('.nav-theme-btn').forEach(el=> el.textContent = icon);
   }
+  function syncReadThemeBtns(){
+    const val = window.ddReadTheme.get();
+    document.querySelectorAll('.theme-btn').forEach(b => b.classList.toggle('active', b.dataset.themeVal === val));
+  }
   const toggleTheme = () => {
     const isDark = root.getAttribute('data-theme') === 'dark';
     root.setAttribute('data-theme', isDark ? '' : 'dark');
     localStorage.setItem('dd-theme', isDark ? 'light' : 'dark');
-    syncThemeBtns();
+    // Vừa bật chế độ tối thì khung đọc luôn tối theo.
+    if (!isDark) localStorage.removeItem('dd_read_theme_dark');
+    window.ddReadTheme.apply();
+    syncThemeBtns(); syncReadThemeBtns();
   };
   themeBtn?.addEventListener('click', toggleTheme); themeBtnMob?.addEventListener('click', toggleTheme);
   syncThemeBtns();
@@ -1169,21 +1182,21 @@ document.addEventListener('DOMContentLoaded', () => {
   }));
 
   popSet?.querySelectorAll('.theme-btn').forEach(fb => fb.addEventListener('click', () => {
-      const th = fb.dataset.themeVal; root.setAttribute('data-read-theme', th); localStorage.setItem('dd_read_theme', th);
-      popSet.querySelectorAll('.theme-btn').forEach(b=>b.classList.remove('active')); fb.classList.add('active');
+      localStorage.setItem(window.ddReadTheme.key(), fb.dataset.themeVal);
+      window.ddReadTheme.apply(); syncReadThemeBtns();
   }));
 
   const syncActiveButton = (selector, key, defaultVal) => {
       const val = localStorage.getItem(key) || defaultVal;
       popSet?.querySelectorAll(selector).forEach(b=>{ 
          b.classList.remove('active'); 
-         if(b.dataset.font === val || b.dataset.fw === val || b.dataset.lh === val || b.dataset.themeVal === val) b.classList.add('active'); 
+         if(b.dataset.font === val || b.dataset.fw === val || b.dataset.lh === val) b.classList.add('active'); 
       });
   };
   syncActiveButton('.ff-btn', 'dd_ff', "'Newsreader', serif");
   syncActiveButton('.fw-btn', 'dd_fw', "400");
   syncActiveButton('.lh-btn', 'dd_lh', "1.9");
-  syncActiveButton('.theme-btn', 'dd_read_theme', "light");
+  syncReadThemeBtns();
 
   function setupDD(btnId, listId){
     const btn=document.getElementById(btnId), list=document.getElementById(listId);

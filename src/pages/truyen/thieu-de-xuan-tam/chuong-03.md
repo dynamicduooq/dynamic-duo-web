@@ -121,7 +121,7 @@ Phổ Dĩnh không ngờ y lại đáp lời như vậy, miệng hùm gan sứa 
 
 “Đều là tấu chương Nội các đã đề xuất ý kiến, Ty Lễ giám đã phê hồng đây. Đều là tố tội ta cả. Phổ đại nhân cứ tự nhiên.” Phó Nguyên Thanh đặt xấp tấu chương trên tay lên long án, chắp tay khom người hành lễ sát đất: “Gió tuyết cùng đến, chư vị đại nhân đi đường cẩn thận.”
 
-*
+***
 
 Một nhóm quan lại cuối cùng cũng đi khuất, rời khỏi điện Dưỡng Tâm qua mấy tòa đại điện, ra đến quảng trường, Phổ Dĩnh mới hỏi Ô Duệ Thành: “Thông Đạt, sao huynh lại cản ta?”
 
@@ -147,7 +147,7 @@ Hắn ta khẽ thở dài: “Thân ở nội đình, đệ ấy chắc chắn c
 
 “Ta cũng muốn tin y lắm, thế nhưng...” Phổ Dĩnh bất đắc dĩ thở dài.
 
-*
+***
 
 Phó Nguyên Thanh đứng trong điện Trung Chính thêm một lúc nữa, Đức Bảo từ hậu điện đi ra, rụt rè gọi: “Lão tổ tông...”
 

@@ -11,6 +11,8 @@ tags:
   - "HE"
 ---
 
+## **Chương** 44
+
 Việc chuyển nhà cho Lâm Học Khôn đã được xếp vào lịch trình.
 
 Lâm Hướng Bắc dành cả buổi sáng để tự đóng gói đồ đạc, nhưng không chuyển hành lý đến nhà Hạ Tranh, nhất là chiếc hộp chứa chiếc khăn quàng đỏ bọc tấm phiếu dự thi.

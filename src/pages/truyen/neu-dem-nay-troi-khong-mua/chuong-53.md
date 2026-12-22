@@ -36,7 +36,7 @@ Nghề luật sư có tính chất rủi ro cao, thỉnh thoảng sẽ lại xu�
 
 Tình cảnh Hạ Tranh phải đối mặt rõ ràng còn nghiêm trọng hơn, nhưng đây đều là những sự thật không thể phủ nhận, việc cấp bách hiện tại chỉ có thể là tìm ra kẻ chủ mưu đứng sau hành động này rồi mới có thể tiến hành bước tiếp theo.
 
-Mấy ngườiTrương Tiếu Mẫn không thể ngờ rằng, hôm nay đang vui vẻ đi ra ngoài chúc mừng Hạ Tranh, tự dưng lại có sấm sét động trời như vậy giáng xuống đầu, mọi người đều cảm thấy hơi buồn bã.
+Mấy người Trương Tiếu Mẫn không thể ngờ rằng, hôm nay đang vui vẻ đi ra ngoài chúc mừng Hạ Tranh, tự dưng lại có sấm sét động trời như vậy giáng xuống đầu, mọi người đều cảm thấy hơi buồn bã.
 
 Chu Trác với tư cách là tiền bối, trịnh trọng vỗ vai anh: “Hạ Tranh, chúng tôi đều biết rõ cậu là người thế nào, chúng ta vừa là đồng nghiệp, vừa là đối tác, lại còn là bạn bè, chuyện này dù thế nào chúng tôi cũng sẽ tìm cách giúp cậu.”
 

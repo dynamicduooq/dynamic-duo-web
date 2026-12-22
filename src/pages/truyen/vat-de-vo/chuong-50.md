@@ -94,7 +94,7 @@ Cục giấy bốc cháy, kéo theo một ngọn lửa bùng lên cao, rực r�
 
 Chẳng bao lâu sau, ngọn lửa yếu dần, tờ giấy cũng biến thành một nhúm tro tàn đen kịt, bay lả tả theo không khí.
 
--
+***
 
 "Hả? Một tuần á?!"
 

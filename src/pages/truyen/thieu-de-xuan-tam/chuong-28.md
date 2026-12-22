@@ -71,7 +71,7 @@ Ngoài việc chuốc thêm phiền não cho hắn thì chẳng ích gì.
 
 Ngay sau đó, Phó Nguyên Thanh bỗng nhớ ra nơi mình đang ở.
 
-“Sao ngươi lại ở đây?” Phó Nguyên Thanh hỏi: “Đây là điện Dưỡng Tâm, cửa cung vừa mới khóa khóa không lâu, ngươi vào bằng cách nào...”
+“Sao ngươi lại ở đây?” Phó Nguyên Thanh hỏi: “Đây là điện Dưỡng Tâm, cửa cung vừa mới khóa không lâu, ngươi vào bằng cách nào...”
 
 “Là Đức Bảo công công lén lút cho ta vào.”
 

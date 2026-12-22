@@ -84,7 +84,7 @@ Vị tân Viện trưởng ép thủ lĩnh Hội Cánh Ánh Sáng vào một gó
 
 "Nói đi, cậu đã dùng thủ đoạn gì mới có thể để tôi lên làm Viện trưởng vậy?" Giữa những nụ hôn, Lạc Hải cắn nhẹ vào tai Eugene: "Tôi không tin chỉ dựa vào cái miệng ba tấc lưỡi của cậu mà có thể khiến đám lão già bảo thủ đó đồng ý để một Omega đảm nhận chức vụ cốt lõi trong hệ thống tư pháp Nantes đâu."
 
-Eugene trầm tiếng bật cười hồi lâu rồi mới đáp lễ lại bằng một dấu hôn trên cổ Lạc Hải: "Cũng không có gì, chẳng qua chỉ tiết lộ một chút về lượng chất nổ dự trữ hiện tại của Hội Cánh Ánh Sáng, và tỷ lệ sử dụng sản phẩm Mạng lưới Manta trong các khu biệt thự của người giàu thôi.”
+Eugene trầm tiếng bật cười hồi lâu rồi mới đáp lễ lại bằng một dấu hôn trên cổ Lạc Hải: "Cũng không có gì, chẳng qua chỉ tiết lộ một chút về lượng chất nổ dự trữ hiện tại của Hội Cánh Ánh Sáng, và tỷ lệ sử dụng sản phẩm Mạng lưới Manta trong các khu biệt thự của người giàu thôi."
 
 Lạc Hải thoạt tiên lộ ánh mắt kinh ngạc, sau đó phì cười: "Đã có ai nói với cậu là cậu giống hệt một tên ác quỷ chưa?"
 

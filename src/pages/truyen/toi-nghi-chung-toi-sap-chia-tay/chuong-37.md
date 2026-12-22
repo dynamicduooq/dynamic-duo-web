@@ -61,7 +61,7 @@ Lão Phú nói: “Cậu sợ gì?”
 
 Tôi nói: “Chiến Dữ Đình.”
 
-Cô ấy cười một cái chẳng đứng đắn chút nào, rồi nói nói: “Sao, anh ta bạo hành gia đình à?”
+Cô ấy cười một cái chẳng đứng đắn chút nào, rồi nói: “Sao, anh ta bạo hành gia đình à?”
 
 Tôi nói: “Mình sợ mình yêu anh ấy, mình sợ mình yêu anh ấy nhiều hơn anh ấy yêu mình.”
 

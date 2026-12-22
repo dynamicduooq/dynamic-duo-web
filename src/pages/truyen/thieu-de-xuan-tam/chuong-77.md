@@ -19,7 +19,7 @@ layout: ../../../layouts/Layout.astro
 
 ## Chương 77: Phiên ngoại - Thần chính là không muốn
 
-“Nó nói nói không muốn!” Triệu Húc lạnh lùng nói.
+“Nó nói không muốn!” Triệu Húc lạnh lùng nói.
 
 Phó Nguyên Thanh bỏ cuốn thoại bản trong tay xuống, chậm rãi ngồi dậy từ trên sập, nhìn Triệu Húc: “Chuyện gì?”
 

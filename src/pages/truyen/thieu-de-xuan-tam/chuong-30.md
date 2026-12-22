@@ -51,7 +51,7 @@ Cậu ta khoanh tay tiếp tục nhìn trời.
 
 Đức Bảo ngẩn ngơ nhìn cậu ta, Phương Kính bèn mỉm cười, chỉ tay lên trời, nói: “Khoảnh trời bốn góc của Tử Cấm Thành này hẹp quá, trong tim ta chỉ chứa được một mình lão tổ tông mà thôi.”
 
-*
+***
 
 Họ đứng cách hậu điện khá xa.
 

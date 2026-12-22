@@ -68,7 +68,7 @@ Anh và Eugene vốn đã là hai đường thẳng không nên cắt nhau, sau 
 
 Vốn phải là như vậy.
 
--
+***
 
 Sau khi trở về căn hộ, Lạc Hải tìm thấy một thiết bị nghe lén nhỏ xíu trong phòng Eugene.
 
@@ -118,7 +118,7 @@ Anh không muốn, cũng không còn cơ hội sống như những Omega bình t
 
 Dù Eugene có ở đây hay không, cũng không thể thay đổi được sự thật hiển nhiên này.
 
--
+***
 
 Hôm nay thời tiết quang đãng, mặc dù nhiệt độ không cao, nhưng có ánh nắng rực rỡ chiếu rọi xuống mặt đất, cho dù vẫn có gió lạnh thổi qua, nhưng cũng đủ khiến tâm trạng con người trở nên vui vẻ hơn.
 

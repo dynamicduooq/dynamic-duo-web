@@ -31,7 +31,7 @@ Phó Nguyên Thanh bước ra khỏi gian nhà chính, nhìn thấy mái hiên c
 
 “Để ta thay y phục cho lão tổ tông.”
 
-*
+***
 
 Thiếu đế tỉnh lại trong cơn đau dữ dội.
 
@@ -109,7 +109,7 @@ Sắc mặt hắn trắng bệch, được Đức Bảo dìu đỡ mà đứng d
 
 Bách Lý Thời thở dài một hơi, cầm lấy hòm thuốc, hành lễ lui xuống.
 
-*
+***
 
 Phó Nguyên Thanh đợi dưới mái hiên chưa được bao lâu, cửa đại điện Trung Chính Nhân Hòa đã mở ra.
 
@@ -125,7 +125,7 @@ Phó Nguyên Thanh im lặng một khắc rồi nói: “Bệ hạ quên rồi, 
 
 Lúc này sắc mặt Thiếu đế vẫn hơi tái nhợt, bèn đeo mặt nạ lên, ngắn gọn nói: “Đi thôi. Trẫm theo người đi Bắc Trấn Phủ ty một chuyến.”
 
-*
+***
 
 Bắc Trấn Phủ ty đèn đuốc sáng trưng, Lại Lập Quần sốt ruột chờ đợi ở trước cửa nha môn, đi qua đi lại mấy vòng, mới nhìn thấy xe ngựa treo đèn cung đình đi tới. Đợi xe ngựa dừng hẳn, Phó Nguyên Thanh cùng Thiếu đế và Tào Bán An xuống xe xong, Lại Lập Quần quỳ một chân trên đất nói: “Lão tổ tông, Tào bỉnh bút, thuộc hạ không xứng với phó thác quan trọng, muôn lần chết cũng khó chối tội.”
 

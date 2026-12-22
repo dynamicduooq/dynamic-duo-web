@@ -58,7 +58,7 @@ Eugene đứng dậy khỏi bãi cỏ, phủi bụi đất trên người: "Về
 
 Lạc Hải nhìn bóng lưng Eugene vài giây, cũng đứng dậy, đi về phía căn hộ.
 
--
+***
 
 Đêm nay Lạc Hải ngủ không hề yên giấc.
 
@@ -102,7 +102,7 @@ Lạc Hải nhìn chằm chằm vào hắn.
 
 Kèm theo tiếng đóng cửa rầm một cái, Eugene bị ném ra khỏi phòng Lạc Hải như một chú cún con lục thùng rác thất bại.
 
--
+***
 
 Mười phút sau, Lạc Hải thay quần áo bước ra khỏi phòng.
 

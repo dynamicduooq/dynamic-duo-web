@@ -25,7 +25,7 @@ Anh cọ em, em cọ anh, mê mẩn kịch liệt, tham lam không dứt.
 
 Ánh trăng rọi qua khe rèm cửa sổ hé mở, lặng lẽ chứng kiến.
 
-Số “6” và số “9" khớp vào nhau hoàn hảo.
+Số “6” và số “9” khớp vào nhau hoàn hảo.
 
 Tách ra, đổi hết tư thế này đến tư thế khác, anh đuổi em, em đuổi anh, cho đến tận khi trời hửng sáng --
 

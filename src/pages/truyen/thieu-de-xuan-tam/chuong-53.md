@@ -91,7 +91,7 @@ Bách Lý Thời nhìn Phó Nguyên Thanh trước mắt, chỉ thấy cổ họ
 
 Lần này, đến lượt Phó Nguyên Thanh lộ vẻ kinh ngạc, y sững sờ nhìn Bách Lý Thời, cuối cùng lại có phần nhẹ nhõm, bỗng bật cười thành tiếng: “Thì ra là vậy, thế thì tốt quá rồi.”
 
-*
+***
 
 Lúc trời nhá nhem tối, Trần Cảnh bước ra khỏi Nội Thư phòng giữa một đám hài đồng, hắn ngẩng đầu nhìn lên, Phó Nguyên Thanh đang đứng dưới cửa chào của Nội Thư đường, ngẩng đầu nhìn trời.
 
@@ -173,7 +173,7 @@ Y chậm rãi cuộn phần dây đứt lại, xốc lại tinh thần, cười 
 
 “Vâng.” Trần Cảnh nói: “Mọi việc đều nghe theo lão tổ tông.”
 
-*
+***
 
 Hai người vừa xuống xe bước vào tư trạch của Phó Nguyên Thanh, đã cảm nhận được sự khác thường.
 
@@ -221,7 +221,7 @@ Bóng rèm lụa lay động.
 
 Một đêm không ngủ.
 
-*
+***
 
 Lúc tỉnh dậy lần nữa, bên cạnh đã chẳng thấy người đâu, chỉ còn lại một chiếc gối lún xuống.
 
@@ -237,7 +237,7 @@ Trần Cảnh quay trở lại Thính Đào cư, trên án thư trong sảnh ch�
 
 Trải rộng, nét chữ tiểu khải thanh tú của Phó Nguyên Thanh hiện lên.
 
-*
+***
 
 Ngày đầu gặp chàng, đúng lúc trời đông giá rét, gió tuyết tháng mười hai. Chốn triều đường gặp bước cản trở, tuổi thọ chẳng còn bao lâu. Kẻ sắp chết đuối chỉ cầu mong một cọng rơm tìm chút an ủi, còn chuyện tương lai ra sao, lúc ấy ta chưa từng nghĩ tới.
 
@@ -257,7 +257,7 @@ Chỉ đành tự hứa kiếp sau.
 
 Ngoài ra, bản thân từ lúc vào cung, không còn tiền riêng trong người, nhiều năm qua chỉ dành dụm được năm trăm lạng bạc trắng, coi như đổi lấy lời hứa về cỗ quan tài năm xưa. Của cải mọn, mong chàng vui lòng nhận cho.
 
-*
+***
 
 Ngoài ra, trong phong thư còn có một tờ ngân phiếu.
 

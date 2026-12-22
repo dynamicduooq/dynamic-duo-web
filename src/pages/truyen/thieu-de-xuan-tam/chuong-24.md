@@ -59,7 +59,7 @@ Dương Lăng Tuyết cười ha hả: “Quả là một đứa trẻ tài gi�
 
 Nhà họ Dương cũng là thế gia, có một vài tin tức có thể biết trước được đôi chút.
 
-Tuy lúc tuyên đọc thánh chỉ vẫn bị chấn động vì mấy chữ “Đại đô đốc Binh mã thiên hạ“, nhưng cũng không đến mức quá cường điệu.
+Tuy lúc tuyên đọc thánh chỉ vẫn bị chấn động vì mấy chữ “Đại đô đốc Binh mã thiên hạ”, nhưng cũng không đến mức quá cường điệu.
 
 Dương Lăng Tuyết tạ ân đứng dậy, nhận lấy thánh chỉ, cung kính đặt lên hương án thờ phụng.
 
@@ -127,7 +127,7 @@ Những tháng ngày thiếu niên, không có gò bó, chỉ có niềm vui.
 
 Cho dù có thua, thì cùng lắm ngày hôm sau lại bắt đầu lại từ đầu thôi.
 
-*
+***
 
 Tạc dạ ba thanh, tẩy ngạn cốt như sương.
 
@@ -139,7 +139,7 @@ Thiếu niên nuôi chí bắt tướng giặc, lấy đầu vương, quét chi�
 
 Thế nhưng cuối cùng, anh hùng thiên cổ có làm nên cơ sự gì... Cũng đều cuốn theo chiều gió mất rồi.
 
-*
+***
 
 Đợi đến lúc lão tổ tông tỉnh lại khỏi hồi ức, trên sân diễn võ đã phân thắng bại.
 
@@ -217,7 +217,7 @@ Nói xong câu này, xe ngựa của Phó chưởng ấn cũng rời khỏi ph�
 
 Khuất dần vào trong mảng ánh sáng chạng vạng phía tây.
 
-*
+***
 
 Khi xe vào đến hoàng thành, tâm trạng Phó Nguyên Thanh vẫn không được tốt cho lắm, y uể oải tựa vào sập, ngẩn ngơ xuất thần.
 

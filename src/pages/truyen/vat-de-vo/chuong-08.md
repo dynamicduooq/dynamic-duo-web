@@ -44,7 +44,7 @@ Sau dấu ngã còn kèm theo một cái icon trái tim màu đỏ chót.
 
 Lạc Hải bấm tắt màn hình cái rụp: "Tin rác."
 
--
+***
 
 Sau khi Eugene bị bắt và các thành viên Hội Cánh Ánh Sáng có ý định cướp ngục cũng sa lưới, số lượng tội phạm liên quan đến Omega giảm xuống rõ rệt.
 
@@ -158,7 +158,7 @@ Eugene cười nuốt thức ăn trong miệng xuống, một lúc sau lại tr�
 
 "Câm mồm ăn cơm." Lạc Hải nói ngắn gọn dứt khoát.
 
--
+***
 
 Nhìn chung, bữa cơm này kết thúc trong sóng yên biển lặng.
 

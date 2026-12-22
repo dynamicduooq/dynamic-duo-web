@@ -52,7 +52,7 @@ Eugene thực sự không hiểu nổi khiếu hài hước của Lạc Hải.
 
 Có lúc chỉ một câu đùa nho nhỏ cũng khiến mặt anh nhăn nhó lại như chú mèo cau có, nhưng nhiều khi anh lại rất thoải mái tiếp nhận mấy trò đùa địa ngục kiểu này.
 
--
+***
 
 Khu quần áo rất rộng, bao trọn hai tầng trung tâm thương mại, may mà tầm nhìn cũng đủ thoáng đãng, không có quá nhiều không gian để ẩn nấp.
 

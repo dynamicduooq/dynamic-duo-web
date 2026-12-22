@@ -53,7 +53,7 @@ Thái giám nọ vội vàng cảm kích nói: “Tạ ơn lão tổ tông! Tạ
 
 Phó Nguyên Thanh mỉm cười: “Biết chữ ắt biết sỉ nhục mà hướng thiện, đọc sách ắt mang lòng thiên hạ, đối với trong cung mà nói là chuyện tốt, không cần cảm tạ ta.”
 
-*
+***
 
 Cuối cùng đám trẻ con tan học cũng tản đi như chim muông dưới chân tường hoàng thành, có đứa thì chạy ra đồng cỏ, ao Thái Dịch, núi Vạn Tuế và những góc hẻo lánh khác để nô đùa, có đứa đã lớn bắt đầu phải làm việc, cũng mau chóng quay về các giám để làm việc.
 
@@ -93,7 +93,7 @@ Mỗi người đều có kiếp nạn riêng.
 
 Có những rào cản chỉ có thể tự mình vượt qua, người ngoài cũng chẳng thể giúp được gì.
 
-*
+***
 
 Phó Nguyên Thanh tìm thấy Trần Cảnh ở bờ sông gần nhà kính trồng hoa.
 

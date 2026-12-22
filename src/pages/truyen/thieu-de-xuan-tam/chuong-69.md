@@ -45,7 +45,7 @@ Phó Nguyên Thanh hai tay dâng chiếc hộp gỗ sơn mài trong ngực lên.
 
 “Không biết đại nhân, liệu có còn lòng vì chính nghĩa, muốn đánh thêm một trận nữa không?” Phó Nguyên Thanh hỏi.
 
-*
+***
 
 Canh Hôn Hiểu dẫn đầu Lục Khoa lang và gần trăm quan viên trong triều dâng tấu tố tội Nội các Thủ phụ, Công bộ Thượng thư Ô Lư Khâu, Nội các Các thần, Hộ bộ Thượng thư Ô Duệ Thành, Hình bộ Thượng thư Nghiêm Cát Phàm aamm mưu hạ độc Tiên đế, hòng duy trì quyền lực triều chính, kết bè kết phái trong đương triều, cấu kết với nhau làm việc xấu, tham ô quốc khố khổng lồ, chiếm đoạt ruộng đất của dân cùng hàng chục tội lớn khác.
 
@@ -57,7 +57,7 @@ Gia tộc họ Ô từng một thời vinh quang tột độ, phút chốc đã 
 
 Phu tử Ô Lư Khâu mang gông vào ngục, lại càng liên lụy đến đông đảo quan viên của hai kinh mười ba tỉnh, triều đình gió cuộn mây vần, bỗng chốc làm lòng người hoảng sợ bất an.
 
-*
+***
 
 Ngày mười ba tháng sáu, tiết Đại Thử.
 

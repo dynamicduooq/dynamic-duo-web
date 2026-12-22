@@ -137,7 +137,7 @@ Hạ Tranh im lặng không đáp, quay lại lấy ba lô của mình.
 
 Lâm Hướng Bắc bám theo, trời đang mưa, không khí ẩm lạnh, khiến hơi thở phả vào gáy Hạ Tranh càng thêm ấm nóng, như nụ hôn ẩm ướt cách một khoảng không: “Cảm ơn anh chuyện ban nãy nhé, thật sự không ngờ anh đánh nhau giỏi thế, chắc trước đây bị vây đánh nhiều nên luyện được nhỉ?”
 
-Không cần tự giới thiệu, họ hiểu rõ hoàn cảnh của nhau, một kẻ là “rùa xanh nhỏ“, một kẻ là “sát thủ nhí“, trong tuổi dậy thì ác ý trắng trợn không che đậy, ai cũng có thể đến giẫm đạp một chân.
+Không cần tự giới thiệu, họ hiểu rõ hoàn cảnh của nhau, một kẻ là “rùa xanh nhỏ”, một kẻ là “sát thủ nhí”, trong tuổi dậy thì ác ý trắng trợn không che đậy, ai cũng có thể đến giẫm đạp một chân.
 
 Lâm Hướng Bắc cảm thấy có chút đồng bệnh tương liên cùng chí hướng.
 

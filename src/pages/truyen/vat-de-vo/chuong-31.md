@@ -58,7 +58,7 @@ Nói xong câu này, Lạc Hải chậm rãi thở hắt ra một hơi từ lồ
 
 "Cái đuôi cáo của Otis cuối cùng cũng lòi ra rồi, tiếp theo để xem rốt cuộc cậu ta muốn giở trò quỷ gì."
 
--
+***
 
 Sau khi cúp điện thoại của Colin, Lạc Hải nghe thấy cửa ra vào vang lên một tiếng động, tiếp đó là tiếng thay giày và cất đồ đạc.
 
@@ -78,7 +78,7 @@ Anh ngẩng đầu nhìn tờ lịch treo trên tường phòng, một ngày nà
 
 Khoảng cách đến ngày thi hành án tử hình của Eugene Otis, chỉ còn lại mười lăm ngày.
 
--
+***
 
 Sáng sớm hôm sau, việc Lạc Hải phong tỏa sào huyệt của Eugene, đồng thời tịch thu một lượng lớn vũ khí và thuốc nổ đã lan truyền khắp Viện kiểm sát.
 

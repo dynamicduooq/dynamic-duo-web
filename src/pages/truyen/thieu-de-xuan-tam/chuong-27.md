@@ -31,7 +31,7 @@ Ai nhìn vào mà chẳng khen một câu mẹ hiền con thảo.
 
 Thế nhưng những chuyện ẩn tình trong đó, hai người tôn quý nhất thiên hạ này đều tự hiểu rõ trong lòng, cứ thế mà cho qua.
 
-*
+***
 
 Cuối cùng các đại đương cũng dập đầu thỉnh an xong xuôi.
 
@@ -111,7 +111,7 @@ Phó Nguyên Thanh nhìn vẻ tùy hứng của Hoàng đế, gần như bất �
 
 “Được rồi. Tào Bán An ngươi tự về đi.” Thiếu đế ném chiếc khăn vào thau nước, đứng dậy: “Đức Bảo, ban ghế ngồi cho a phụ. Sau đó sai người của Thái y viện qua đây, xem lại vai cho lão tổ tông các ngươi.”
 
-*
+***
 
 Người của Thái y viện đến khám vai, lại kê thêm thuốc hoạt huyết hóa tan bầm.
 
@@ -183,7 +183,7 @@ Nghĩ lại... Trần Cảnh cũng là như vậy.
 
 Đức Bảo lại thắp thêm nhang an thần, lúc này Phó Nguyên Thanh mới có thể yên tâm nằm ngủ.
 
-*
+***
 
 Đến giờ Tý, cánh cửa lớn của điện phụ khẽ mở ra một khe hở.
 

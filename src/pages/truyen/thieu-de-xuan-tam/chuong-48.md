@@ -51,7 +51,7 @@ Phó Nguyên Thanh xoay người nằm lên giường, tựa lưng vào chiếc 
 
 Y không biết đang suy nghĩ điều gì, một lúc sau, nhắm mắt ngủ thiếp đi.
 
-*
+***
 
 Lúc y tỉnh lại, sắc trời đã hửng sáng.
 
@@ -141,7 +141,7 @@ Lão tổ tông đã mềm mại như nước, chỉ biết xuôi theo những l
 
 Hai người quấn quýt lấy nhau, tựa sát vào nhau như đôi thiên nga giao cổ, tình ý nồng đậm, không thể chia lìa.
 
-*
+***
 
 Khi trời sáng hẳn, Phó Nguyên Thanh tỉnh lại từ giấc mộng ngọt ngào, chỉ cảm thấy cả người chẳng còn chút sức lực nào, eo cũng như thể không còn là của mình nữa. Trần Cảnh dường như chưa ngủ, ôm lấy y hỏi: “Lão tổ tông tỉnh rồi sao?”
 

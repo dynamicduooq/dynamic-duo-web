@@ -43,7 +43,7 @@ Bật mí một chút chuyện đen tối của Lão Chiến. Những năm qua, 
 
 Lúc mới ở bên nhau, tôi còn chưa biết anh có tật này, mãi đến một năm bị cảm biến thành viêm phổi mới phát hiện. Thế là sau này, mỗi lần anh ốm, hai đứa lại phải diễn một màn “Vô Gian Đạo”*.
 
-(*) Chỉ tầng thứ 08 của Địa Ngục - Địa ngục Vô Gian, đồng thời cũng là tên một bộ phim hình sự đấu trí.
+(\*) Chỉ tầng thứ 08 của Địa Ngục - Địa ngục Vô Gian, đồng thời cũng là tên một bộ phim hình sự đấu trí.
 
 Có một lần, tôi đang ăn cơm với bạn bè bên ngoài, nhận một cuộc gọi của anh, nội dung cuộc gọi làm mọi người ở đó đồng loạt ngây ra.
 
@@ -93,7 +93,7 @@ Mấy ngày nay tôi đã xem tận mấy bộ phim dở, đa phần là hài nh
 
 Nếu Lão Chiến biết tôi xem cái này mà khóc, chắc sẽ cười tôi ghê lắm.
 
-Nhưng khóc ra thoải mái hơn nhiều, khóc xong, tôi bắt đầu buông thả nghe tình ca cũ. Nghe “Giả vờ“, nghe “Thỏa hiệp”, nghe Thái Y Lâm, nghe Dương Thiên Hoa. Nghe xong, tôi còn phải xem lại phim cũ để thanh lọc mắt.
+Nhưng khóc ra thoải mái hơn nhiều, khóc xong, tôi bắt đầu buông thả nghe tình ca cũ. Nghe “Giả vờ”, nghe “Thỏa hiệp”, nghe Thái Y Lâm, nghe Dương Thiên Hoa. Nghe xong, tôi còn phải xem lại phim cũ để thanh lọc mắt.
 
 Lão Chiến luôn chê tôi nghe tình ca khổ sở là làm màu. Tôi không so đo với anh, vì anh không hiểu nghệ thuật. Hơn nữa, không phải từ đầu tôi đã nghe tình ca khổ sở, tôi cũng từng là một thanh niên vui vẻ suốt nhiều năm. Chỉ là sau khi gặp anh, những khúc hát trước đây nghe thấy hoang mang, những bài thơ thuở đó chẳng đọc nổi, những câu thiền ngữ nhẩm mãi vẫn không vào, qua một đêm tôi đều hiểu hết.
 

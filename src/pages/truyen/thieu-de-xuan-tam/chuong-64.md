@@ -79,7 +79,7 @@ Nói xong câu này, hắn ta lên kiệu ra khỏi cửa rời đi, đợi ki�
 
 “Vâng, phụ thân.”
 
-*
+***
 
 Trạch đệ riêng của Phó Nguyên Thanh bên ngoài chỉ có một thái giám chưởng gia canh giữ, sau giờ Ngọ vừa uống xong bát trà, ông ta đang nằm ngoài hiên chuẩn bị chợp mắt một lát, bỗng đón lấy tiếng đập cửa dồn dập.
 
@@ -105,13 +105,13 @@ Một vò đã bóc niêm phong, uống được một nửa, lại được ni�
 
 Vò còn lại bám đầy bụi xám, lớp niêm phong vẫn nguyên chưa hề sứt mẻ.
 
-Ngô Thanh Dật ước lượng một chút, ôm hai vò rượu ra ngoài, lại đợi thêm một lúc, đám người đi ra, trên tay gượng gạo cầm theo vài món đồ đồ nhỏ quý giá.
+Ngô Thanh Dật ước lượng một chút, ôm hai vò rượu ra ngoài, lại đợi thêm một lúc, đám người đi ra, trên tay gượng gạo cầm theo vài món đồ nhỏ quý giá.
 
 “Thu quân. Về Hình bộ.” Ngô Thanh Dật nói.
 
 Một đám người đen kịt lại rời đi, trên đường đi có sai nha còn cằn nhằn: “Chẳng phải là tên gian hoạn một tay che trời trong triều sao? Còn tưởng là vớ được món béo bở, nhà chỉ có bốn bức tường, chỉ toàn là sách, tấu chương, giấy mực... Quá thê thảm rồi.”
 
-*
+***
 
 Hình bộ xét nhà chỉ mất chưa đầy nửa canh giờ, mật báo của Đông xưởng đã được đưa đến tay Phương Kính, cậu ta đứng ở cửa Tôn Nghĩa bóc ra xem vài dòng, vẻ mặt đã trở nên nghiêm trọng, vội vã đi vào cửa Tôn Nghĩa tiến vào cửa Dưỡng Tâm, vòng qua bức bình phong.
 
@@ -145,7 +145,7 @@ Nghiêm Cát Phàm đương nhiên nhìn thấy sắc mặt của Phương Kính
 
 Nghiêm Cát Phàm nở nụ cười bình thản, lại cất cao giọng: “Thần Hình bộ Thượng thư Nghiêm Cát Phàm, có việc gấp cầu kiến bệ hạ!”
 
-*
+***
 
 Bên trong Đông Noãn các lúc này đang tụ tập bốn vị các thần, lại có Phó Nguyên Thanh ngồi trên ghế đẩu trước long án ghi chép.
 

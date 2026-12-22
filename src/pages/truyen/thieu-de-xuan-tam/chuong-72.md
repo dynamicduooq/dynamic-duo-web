@@ -95,7 +95,7 @@ Tựa như một giấc mộng đau thương đầy sóng gió thăng trầm c�
 
 Tỉnh mộng rồi, những điều đáng sợ đó cũng đều bị vứt hết ra sau đầu.
 
-*
+***
 
 Một đoàn người từ bến đò Thông Châu lên thuyền đi dọc kênh đào, lại chuyển sang đường bộ, đi gấp gáp mấy ngày, đến cảng Ninh Ba.
 
@@ -127,7 +127,7 @@ Phó Nguyên Thanh nghiêng đầu nhìn hắn.
 
 Triệu Húc bật cười, hôn lên má y một cái: “Vâng... Lão tổ tông.”
 
-*
+***
 
 Giữa bầu trời trong xanh hải âu lượn vòng.
 

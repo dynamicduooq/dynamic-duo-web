@@ -103,7 +103,7 @@ Mà lúc này, y lại đang hoan ái cùng người ngay tại cùng một ch�
 
 Gia giáo nhà họ Phó cực kỳ nghiêm khắc, từ nhỏ y đã coi chuyện này là ranh giới đạo đức cốt yếu của con người. Quân tử nên khắc kỷ thủ lễ, không nên chìm đắm trong những chuyện tình ái mê loạn.
 
-Chỉ là nay đã không còn nhà họ Phó, y cũng chẳng được coi là “quân tử“, cho nên cũng không cần khắc kỷ, càng không cần thủ lễ nữa.
+Chỉ là nay đã không còn nhà họ Phó, y cũng chẳng được coi là “quân tử”, cho nên cũng không cần khắc kỷ, càng không cần thủ lễ nữa.
 
 “Dùng sức chút nữa.” Hốc mắt y đỏ hoe ngoái lại nhìn Trần Cảnh, giọng khàn khàn ra lệnh: “Sâu chút nữa.”
 
@@ -151,7 +151,7 @@ Nhưng chính sự bình thản như thế này, mới lại càng trở nên tr
 
 Phó Nguyên Thanh bỗng chốc không biết nên nói gì thêm, đành quay mặt đi nhìn những bông hoa mai trên cành cây. Những nụ hoa sáng sớm còn đang e ấp chớm nở nay đã nhú nhụy, càng nở rộ mãnh liệt hơn.
 
-*
+***
 
 Đêm qua lão tổ tông còn chưa thấy vấn đề gì, sáng nay sau khi kết thúc lần này, chỉ thấy eo mỏi lưng đau.
 
@@ -177,7 +177,7 @@ Phó Nguyên Thanh nói: “Nói nhiều lại thành ra giả tạo. Ngươi đ
 
 “Được.” Trần Cảnh đứng dậy, cung kính cụp mắt, chắp tay khom người nói: “Ta muốn bức tranh cảnh tuyết Thính Đào đang treo ngoài chính đường kia.”
 
-*
+***
 
 Phương Kính nhận được tin cấp báo do Ngụy Phi Long mang tới, vội vã đẩy cửa bước vào Thính Đào cư, đúng lúc nhìn thấy Trần Cảnh từ trong noãn các đi ra.
 

@@ -66,7 +66,7 @@ Sếp của cậu ta thực sự là vì đại cục nên mới phủ quyết �
 
 Colin đành tạm thời nén lại nỗi bất an đang dâng lên trong lòng, gật đầu, nhanh chóng rời đi.
 
--
+***
 
 Suốt cả một ngày, Lạc Hải bận rộn đến mức gần như không có thời gian uống nước. Lúc ra khỏi đồn cảnh sát, đã là hơn bảy giờ tối.
 

@@ -65,7 +65,7 @@ Chung Trạch Nhuệ kéo dài giọng: “Đùa cậu thôi, có tí thuốc l�
 
 Anh ta liếc nhìn đồng phục học sinh của Lâm Hướng Bắc: “Bộ đồ này của cậu không tệ, công an sẽ không để ý đâu.”
 
-Lâm Hướng Bắc gãi đầu cười, đi theo đối phương vào văn phòng, hôm đó lấy tổng cộng ba mươi gói thuốc lá đủ mọi nhãn hiệu, nhân lúc đêm tối đến khu vực đông người ở huyện, gặp ai cũng hỏi “Mua thuốc không?“, ngờ đâu thật sự bán được hơn chục bao, là một khởi đầu tốt.
+Lâm Hướng Bắc gãi đầu cười, đi theo đối phương vào văn phòng, hôm đó lấy tổng cộng ba mươi gói thuốc lá đủ mọi nhãn hiệu, nhân lúc đêm tối đến khu vực đông người ở huyện, gặp ai cũng hỏi “Mua thuốc không?”, ngờ đâu thật sự bán được hơn chục bao, là một khởi đầu tốt.
 
 Trong lúc đó, Hạ Tranh gọi điện hỏi cậu đang ở đâu.
 

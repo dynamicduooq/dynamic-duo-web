@@ -58,7 +58,7 @@ Hương hoa hòa quyện với hương trà, còn có một mùi rượu Gin tho
 
 "Cảm ơn." Lạc Hải khẽ nói: "Tôi rất thích."
 
--
+***
 
 Khoảng hai tiếng sau, cảnh sát hình sự và người của Viện kiểm sát đã đến nơi, dưới sự chỉ huy của Lạc Hải tiến hành lục soát từng món, kiểm kê mọi thứ trong căn nhà.
 

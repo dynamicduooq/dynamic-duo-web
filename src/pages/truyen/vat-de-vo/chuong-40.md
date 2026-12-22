@@ -32,7 +32,7 @@ Lạc Hải mặc bộ vest vừa mua hôm qua, chiếc khuy măng sét màu xan
 
 Cửa ra vào vang lên một tiếng cạch nhẹ, bỏ lại phía sau sự tĩnh lặng, bóng tối và con Alpaca cô độc.
 
--
+***
 
 Quảng trường Nantes sáng nay chẳng khác gì ngày thường.
 

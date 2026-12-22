@@ -187,7 +187,7 @@ Chú thích:
 
 [1] Khanh: tác giả đổi xưng hô, từ khanh là xưng hô thân thiết giữa vợ chồng. Ngoài ra, những sự thay đổi xưng hô trong chương này cũng giữ theo nguyên tác.
 
-[2] Trích bài thơ “Vĩnh ngộ lạc - Nguyên tiêu (永遇乐·落日熔金) của nữ thi sĩ Lý Thanh Chiếu.
+[2] Trích bài thơ “Vĩnh ngộ lạc - Nguyên tiêu” (永遇乐·落日熔金) của nữ thi sĩ Lý Thanh Chiếu.
 
 Nguyên văn:
 

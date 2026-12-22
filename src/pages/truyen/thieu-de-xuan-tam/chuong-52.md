@@ -33,7 +33,7 @@ Lời lẽ ngày càng gay gắt, từ ngữ ngày càng rõ ràng, cuối cùng
 
 Kẻ này không trừ, khó dẹp yên oán hận trời đất.
 
-Trong vòng hai ba ngày, chỉ sợ điềm báo Huỳnh Hoặc nhập Đẩu biến mất mất, tấu chương ùn ùn đổ về điện Dưỡng Tâm như nước biển dâng. Hoàng đế cuối cùng không thể ngồi yên làm ngơ được nữa. Bèn triệu kiến chư vị quan viên tại cung Càn Thanh.
+Trong vòng hai ba ngày, chỉ sợ điềm báo Huỳnh Hoặc nhập Đẩu biến mất, tấu chương ùn ùn đổ về điện Dưỡng Tâm như nước biển dâng. Hoàng đế cuối cùng không thể ngồi yên làm ngơ được nữa. Bèn triệu kiến chư vị quan viên tại cung Càn Thanh.
 
 “Hoàng thượng đã hạ chiếu tự trách rồi.” Tào Bán An tan ca xong, cười nói với Phó Nguyên Thanh trong nha môn Ty Lễ giám: “Nói là muôn phương có tội, tội ở thân trẫm. Đang chuẩn bị đến Thái Miếu trai giới mười ngày để cầu xin trời xanh nguôi giận đấy.” [1]
 

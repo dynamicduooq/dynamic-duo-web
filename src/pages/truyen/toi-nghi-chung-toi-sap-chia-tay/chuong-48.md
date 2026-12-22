@@ -45,8 +45,7 @@ Tôi ở Thái Lan bốn ngày, đến ngày thứ năm thì lặng lẽ về B�
 
 Khoảnh khắc ấy, một mặt tôi cảm thấy như mình đang đứng giữa đồng cỏ xanh mướt nghiến răng tức giận*, mặt khác lại phải thừa nhận rằng họ quá hợp nhau.
 
-*Chú thích*
-*(*) Ý chỉ bị phản bội.*
+(\*) Ý chỉ bị phản bội.
 
 Tôi đã tưởng tượng ra cảnh tượng đó không biết bao nhiêu lần. Nếu chúng tôi có một đứa con, khi ba người cùng đi siêu thị chắc cũng sẽ giống thế này -- mỗi người nắm một tay đứa nhỏ, anh bên trái, tôi bên phải. Tôi đã nghĩ về nó bao lâu nay, nhưng sao giờ đây người đứng bên anh lại không phải là tôi?
 

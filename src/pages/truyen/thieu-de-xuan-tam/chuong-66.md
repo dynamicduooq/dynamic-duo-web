@@ -125,11 +125,11 @@ Triệu Húc trầm ngâm thở dài: “Ta có thể ban thánh chỉ cho ngư�
 
 “Tạ ơn bệ hạ.”
 
-*
+***
 
 Trong thư phòng nhà họ Ô vang lên những tiếng đập phá loảng xoảng.
 
-Ô Lư Khâu đẩy cửa bước vào, đã thấy sách vở, đồ sứ, bàn ghế nằm lăn lóc khắp sàn nhà, tất thảy đều bị lật tung đập vỡ. Ô Duệ Thành tức giận đến mức thở dốc dồn dập, buông lời nguyền rủa: “Cái đồ ngu xuẩn Nghiêm Cát Phàm! Cả Dụ Hoài Mộ nữa, cái thứ vô dụng làm việc chẳng ra hồn! Bày bố ta khổ tâm gầy dựngbao lâu nay, thế mà lại bị bọn chúng lãng phí sạch!”
+Ô Lư Khâu đẩy cửa bước vào, đã thấy sách vở, đồ sứ, bàn ghế nằm lăn lóc khắp sàn nhà, tất thảy đều bị lật tung đập vỡ. Ô Duệ Thành tức giận đến mức thở dốc dồn dập, buông lời nguyền rủa: “Cái đồ ngu xuẩn Nghiêm Cát Phàm! Cả Dụ Hoài Mộ nữa, cái thứ vô dụng làm việc chẳng ra hồn! Bày bố ta khổ tâm gầy dựng bao lâu nay, thế mà lại bị bọn chúng lãng phí sạch!”
 
 Ô Lư Khâu chậm rãi đưa mắt quét qua đống đồ đạc trong phòng, nói với hắn ta: “Con ta chớ vội. Nay Lưu Cửu vẫn chưa hoàn toàn khai nhận, Nghiêm Cát Phàm vẫn còn cơ hội, hắn đang ngày đêm thẩm vấn Tào Bán An nghiêm ngặt, chỉ cần cạy được miệng Tào Bán An, khai ra chuyện này có liên quan đến Phó Nguyên Thanh, Dụ Hoài Mộ và Đặng Huyên sẽ lại khuấy đảo sóng gió ở cửa Hội Cực, dẫu có là Hoàng đế, cũng không thể không khuất phục trước sức ép của triều thần mà giết chết Phó Nguyên Thanh.”
 
@@ -147,7 +147,7 @@ Hắn ta đi đi lại lại trong phòng: “Người này đã sớm cáo lão
 
 “Phụ thân, mau phái tư binh đến đạo quán Triều Thiên! Phải nhanh hơn Phó Nguyên Thanh một bước --” Hắn ta tiến lên hai bước, nắm lấy tay Ô Lư Khâu, giọng lạnh lẽo âm u: “Giết Lý Tài Lương để diệt khẩu, tiêu hủy bất kỳ vật chứng khả nghi nào!”
 
-*
+***
 
 Triệu Húc tiễn Phó Nguyên Thanh rời thành dưới cửa Huyền Vũ.
 
@@ -167,7 +167,7 @@ Nói xong câu này y bật cười.
 
 Giờ phút này, hông y đeo thanh kiếm Xuy Mai, cưỡi trên con ngựa trắng, giữa năm tháng trôi qua, bỗng hiện toát lên vài phần dáng vẻ Phó nhị công tử năm nào.
 
-*
+***
 
 Y giật mạnh dây cương, ngựa hí vang, đội ngựa phía sau cũng đồng thanh hưởng ứng, sau đó như một mũi tên lao ra khỏi cửa Huyền Vũ, hướng thẳng tới đạo quán Triều Thiên trên núi Hương Sơn.
 
@@ -185,7 +185,7 @@ Dương Lăng Tuyết cười nói: “Bệ hạ thánh minh, thần đã ngứa
 
 Dưới lệnh điều động của hắn, cửa Huyền Vũ từ từ khép chặt cánh cửa lớn.
 
-Không riêng gì cửa Huyền Vũ, lúc này, chín cửa thành trong hoàng thành gồm: cửa Triều Dương, cửa Sùng Văn, cửa Chính Dương, cửa Tuyên Vũ, cửa Phụ Thành, cửa Đức Thắng, cửa An Định, cửa Đông Trực, cửa Tây Trực đều đang dần khép lại, ngay cả tầng lớp quan lại quyền quý cũng không thể chạy thoát. Còn bên trong Tử Cấm Thành, từ cửa Thừa Thiên, đến cửa cửa Đoan Môn, cửa Ngọ Môn, cửa Tây Hoa, cửa Đông Hoa thảy đều đóng kín.
+Không riêng gì cửa Huyền Vũ, lúc này, chín cửa thành trong hoàng thành gồm: cửa Triều Dương, cửa Sùng Văn, cửa Chính Dương, cửa Tuyên Vũ, cửa Phụ Thành, cửa Đức Thắng, cửa An Định, cửa Đông Trực, cửa Tây Trực đều đang dần khép lại, ngay cả tầng lớp quan lại quyền quý cũng không thể chạy thoát. Còn bên trong Tử Cấm Thành, từ cửa Thừa Thiên, đến cửa Đoan Môn, cửa Ngọ Môn, cửa Tây Hoa, cửa Đông Hoa thảy đều đóng kín.
 
 Giam lỏng bá quan đang quỳ trên quảng trường cửa Hoàng Cực, khóc lóc gào thét về phía cửa Hội Cực ở bên trong.
 

@@ -149,7 +149,7 @@ Hắn nói xong lời này, không còn ai dám khuyên can nữa, ngay cả Ph�
 
 Thiếu đế phất tay ra lệnh: “Khiêng kiệu vào điện cho trẫm.”
 
-*
+***
 
 Thế là đoạn đường ngắn ngủi chỉ vỏn vẹn vài trượng, lại phải dùng đến kiệu lớn của thiên tử.
 

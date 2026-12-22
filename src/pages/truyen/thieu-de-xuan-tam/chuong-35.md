@@ -103,7 +103,7 @@ Thiếu đế liếc nhìn canh giờ, hỏi Đức Bảo: “Nội Thư đườ
 
 Thiếu đế thở dài một tiếng: “Việc đó cứ quyết như vậy, chư vị lui xuống cả đi. Trẫm mệt rồi.”
 
-*
+***
 
 Mấy người im lặng rời đi, đợi đến khi ra khỏi cửa Đoan Môn, bên ngoài đã có kiệu của các nhà chờ sẵn, chư vị đại thần chào hỏi nhau vài câu rồi ai đi đường nấy. Hai cỗ kiệu của nhà họ Ô trước sau nối tiếp nhau đi về phía ngoài cung, đi được một đoạn, lại tiến lên đi sóng đôi.
 
@@ -133,7 +133,7 @@ Nghĩ đến đây, tiếng ho của Ô các lão lại to hơn một chút: “
 
 Lần này, trong kiệu của Ô Duệ Thành tĩnh lặng, không còn ai đáp lời nữa.
 
-*
+***
 
 Thiếu đế cuối cùng cũng xử lý xong một đống người và việc, đang định đi thay y phục, lại nghe Đức Bảo vào báo: “Chủ tử, Phổ đại nhân đang đợi ngoài điện Dưỡng Tâm để tạ ơn.”
 
@@ -241,7 +241,7 @@ Tào Bán An cúi đầu: “Vâng.”
 
 Phổ Dĩnh còn muốn nói gì thêm, nhưng lại chẳng biết phải nói gì nữa, đành thở dài một tiếng, lao mình vào màn mưa đen kịt mù mịt không lối thoát.
 
-*
+***
 
 “Ca, chúng ta đừng đi học nữa.” Dương Lăng Tuyết nói với y: “Lát nữa phu tử giảng bài xong ra ngoài, chúng ta chuồn đến Thập Sát Hải câu cá đi.”
 
@@ -279,7 +279,7 @@ Mười ba năm qua, dù là trong mơ, y cũng chưa từng được ngắm nh�
 
 “Nguyên Thanh, vi sư vừa giảng nội dung gì, con thử nói lại xem.” Phổ phu tử hỏi y.
 
-Phó Nguyên Thanh cúi xuống nhìn cuốn sách trên bàn học của mình, là một quyển “Dương Minh niên phổ“, bèn thưa: “Phu tử vừa giảng về cuộc đời sự nghiệp của Dương Minh tiên sinh.”
+Phó Nguyên Thanh cúi xuống nhìn cuốn sách trên bàn học của mình, là một quyển “Dương Minh niên phổ”, bèn thưa: “Phu tử vừa giảng về cuộc đời sự nghiệp của Dương Minh tiên sinh.”
 
 “Ừm...” Phổ phu tử gật đầu, lại hỏi: “Ta đã giảng đến đoạn nào rồi, con hãy đọc lên cho các đồng môn cùng nghe.”
 

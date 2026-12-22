@@ -86,7 +86,7 @@ Trong lúc các cảnh sát chạy về phía cô, Fanny lại thấy Lạc Hả
 
 Nhưng cô không nhận được lời hồi đáp của người đàn ông, bóng lưng Lạc Hải chẳng mấy chốc đã biến mất giữa con phố đông nghịt người.
 
--
+***
 
 Có kịp không?
 

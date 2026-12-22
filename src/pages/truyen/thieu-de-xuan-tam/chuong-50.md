@@ -69,7 +69,7 @@ Thế nhưng Triệu Húc lại ôm chặt lấy cổ y không buông, trong cơ
 
 “Quảng Ninh Vệ không tính là xa. Sẽ có cơ hội thôi.” Y nửa là an ủi nửa là qua loa cho qua chuyện.
 
-*
+***
 
 “Quảng Ninh Vệ cách Tử Cấm Thành không tính là xa, nhưng thoáng cái đã gần mười năm trôi qua, ta vẫn chưa đợi được cái cơ hội mà a phụ nói.” Thiếu đế ngước nhìn bầu trời, nhàn nhạt nói.
 

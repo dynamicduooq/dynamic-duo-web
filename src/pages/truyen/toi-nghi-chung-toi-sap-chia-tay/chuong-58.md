@@ -23,8 +23,7 @@ Trước vợ tôi, tôi từng có hai bạn gái, đều lớn tuổi hơn tô
 
 Vợ hỏi tôi có phải có phức cảm mẹ* không, tôi nói nếu tôi có phức cảm mẹ thì sao có thể thích em được.
 
-Chú thích
-(*) Phức cảm mẹ (恋母) là tập hợp những nút thắt tâm lý bắt nguồn từ mối quan hệ với người mẹ, đóng vai trò như một “bản đồ” vô hình chi phối sâu sắc cách một cá nhân yêu đương, hành xử và định vị giá trị của chính mình khi trưởng thành.
+(\*) Phức cảm mẹ (恋母) là tập hợp những nút thắt tâm lý bắt nguồn từ mối quan hệ với người mẹ, đóng vai trò như một “bản đồ” vô hình chi phối sâu sắc cách một cá nhân yêu đương, hành xử và định vị giá trị của chính mình khi trưởng thành.
 
 Quay lại chủ đề chính, người ảnh hưởng đến tôi nhiều nhất là người tôi gặp khi mới lên cấp hai, lớn hơn tôi ba tuổi. Năm đó, gia đình chị Diệp gặp biến cố, có thể nói là bốc hơi chỉ sau một đêm. Đối với tôi lúc đó, nhà chị Diệp còn giống một nơi gọi là “nhà” hơn nhà tôi. Và rồi cái “nhà” ấy lại đột nhiên biến mất, tôi là người duy nhất bị bỏ lại.
 
@@ -106,11 +105,10 @@ Trước đây có bạn bè bảo tôi và vợ tôi là những người có b
 
 Hai người quá giống nhau có lẽ chỉ có thể sưởi ấm cho nhau thôi, nếu nói rằng Thượng Đế đã dùng xương sườn của một người để tạo ra một người khác, thì cô ấy chắc chắn không phải là cái xương sườn đó của tôi. Nói ví von, tôi và cô ấy đều là người mất đi xương sườn.
 
-Giờ nghĩ về người nọ, tôi không còn còn chìm đắm trong cảm xúc tiêu cực như hồi bảy tám năm trước nữa, nhưng ít nhiều vẫn ảnh hưởng đến tâm trạng.
+Giờ nghĩ về người nọ, tôi không còn chìm đắm trong cảm xúc tiêu cực như hồi bảy tám năm trước nữa, nhưng ít nhiều vẫn ảnh hưởng đến tâm trạng.
 
 Chỉ là nhớ đến một câu chuyện về sao Diêm Vương, Charon đưa tiễn vong linh cho Pluto*. Đêm nay trời không sao.
 
-*Chú thích*
-*(*) Câu chuyện dựa trên thần thoại Hy Lạp, trong đó Charon là người lái đò trên sông Styx có nhiệm vụ chở linh hồn người chết qua sông để đến vương quốc âm phủ do thần Pluto (Hades) cai quản.*
+(\*) Câu chuyện dựa trên thần thoại Hy Lạp, trong đó Charon là người lái đò trên sông Styx có nhiệm vụ chở linh hồn người chết qua sông để đến vương quốc âm phủ do thần Pluto (Hades) cai quản.
 
 *Theo thiên văn học, Pluto (sao Diêm Vương) là hành tinh cách xa mặt trời nhất, Charon là nơi phát ra nguồn ánh sáng duy nhất cho hành tinh này.*

@@ -134,7 +134,7 @@ Lạc Hải tắt phần mềm giám sát.
 
 Số phận đã sắp đặt đây sẽ là một cuộc chiến giằng co kéo dài. Nhưng không sao, anh có thừa thời gian và kiên nhẫn, có thể từ từ tiêu hao với hắn.
 
--
+***
 
 Chủ nhật, Lạc Hải bị đánh thức bởi một tràng tiếng ồn ầm ĩ.
 

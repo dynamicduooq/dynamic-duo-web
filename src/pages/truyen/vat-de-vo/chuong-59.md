@@ -100,7 +100,7 @@ Mặt Tiểu Đào vẫn dán chặt xuống sàn nhà lạnh lẽo, đến mắ
 
 "Khóa cửa buồng giam lại, đi thôi."
 
--
+***
 
 Lúc quay lại văn phòng thì đã hơn một giờ chiều.
 
@@ -140,7 +140,7 @@ Lạc Hải đứng bật dậy khỏi ghế, ánh mắt nhìn Eugene hừng h�
 
 Thế nhưng anh không có tư cách để nổi giận, cuối cùng, anh chộp lấy tập tài liệu trên bàn, đi thẳng ra khỏi văn phòng.
 
--
+***
 
 Thực tế thì, Eugene nói đúng.
 

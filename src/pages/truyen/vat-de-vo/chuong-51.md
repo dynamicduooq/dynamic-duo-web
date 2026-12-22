@@ -102,7 +102,7 @@ Trên đường phố, mọi thứ vẫn diễn ra như thường lệ, hàng c�
 
 Chẳng có gì cả.
 
--
+***
 
 Lạc Hải không biết tại sao mình lại làm ra chuyện ngu ngốc như vậy, bốc đồng và vô nghĩa, chẳng giống anh chút nào.
 

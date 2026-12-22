@@ -100,7 +100,7 @@ Nhưng Lạc Hải đã quên mất rằng, Doyle luôn có quyền khởi độ
 
 Giống như có một cục bông nhét chặt trong cổ họng Lạc Hải, yết hầu anh trượt lên trượt xuống mấy lần, cuối cùng vẫn quay người lại, gập người cúi chào Doyle một cái thật sâu.
 
--
+***
 
 Enogue không đi làm.
 

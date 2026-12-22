@@ -79,7 +79,7 @@ Trong khoảnh khắc ấy, mọi sự tiết chế của lão tổ tông suýt 
 
 “Thần đi lấy đá chườm ấm.” Y đứng dậy nói, diễn giải trọn vẹn sự tinh tế của bốn chữ “biết tiến biết lùi”.
 
-*
+***
 
 Đá chườm ấm được bọc trong một chiếc túi gấm bằng vải bông, Phó Nguyên Thanh cầm lấy luồn vào trong lớp áo lót của Thiếu đế, xoa bóp trên bụng hắn: “Ở đây sao?”
 

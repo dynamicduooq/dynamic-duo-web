@@ -113,7 +113,7 @@ Mười ngón tay đan chặt.
 
 Cưỡi hạc lên tiên, cùng đến đỉnh cực lạc.
 
-*
+***
 
 Cùng lúc đó, trong điện Dưỡng Tâm chốn Tử Cấm Thành.
 
@@ -151,7 +151,7 @@ Lờ mờ, còn có sao nương theo lấp lánh.
 
 Tào Bán An khẽ mỉm cười, rồi nụ cười lập tức tan đi, hắn ta thấp giọng nói: “Lão tổ tông là trời, có thể che chở cho chúng ta, chúng ta cũng phải che chở cho lão tổ tông. Không thể để ngài ấy trước sau đều là địch được.”
 
-*
+***
 
 Lúc Phó Nguyên Thanh tỉnh lại, trời đã tờ mờ sáng, trên người khô ráo sạch sẽ, khoác một bộ trung y chỉnh tề nằm trên giường. Chắc hẳn là do Trần Cảnh làm.
 
@@ -171,7 +171,7 @@ Theo như lời chẩn đoán của Bách Lý Thời trước đây, nếu khôn
 
 Mỗi một ngày của hiện tại... đều giống như là đang đánh cắp mà có được.
 
-*
+***
 
 Trần Cảnh ho khan thêm vài tiếng giữa khoảng trời tờ mờ sáng, hắn hạ giọng quay đầu nhìn về phía cửa lớn của noãn các.
 
@@ -179,7 +179,7 @@ May quá...
 
 Không ai phát hiện.
 
-*
+***
 
 “Phó Nguyên Thanh quả thực là khinh người quá đáng!” Sầm Tĩnh Dật tức giận ném mạnh bản sao tấu chương trong tay xuống, đứng phắt dậy nói với Ô Lư Khâu: “Các lão, y thận trọng tỉ mỉ, tâm cơ thâm trầm. Phổ Dĩnh vượt mặt Nội các, tự mình dâng tấu xin nghỉ để tang lên Ty Lễ giám! Thánh thượng hết cách đành phải đoạt tình giữ lại, nay thánh chỉ cũng đã truyền xuống rồi! Một kẻ như Phổ Dĩnh thế mà lại có thể vào Các?! Phổ Dĩnh hắn có tài đức gì mà đòi được làm việc chung với chư vị Các thần!”
 

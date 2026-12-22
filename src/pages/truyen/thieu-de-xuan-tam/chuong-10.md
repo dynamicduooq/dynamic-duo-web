@@ -105,7 +105,7 @@ Phương Kính hỏi: “Có thể dùng hình không?”
 
 Phương Kính cười rộ lên: “Tuân lệnh, người cứ yên tâm giao cho nhi tử.”
 
-*
+***
 
 Phó Nguyên Thanh dẫn theo mọi người đi vào chiếu ngục, đi xuống dưới ba tầng, ngục thất tối om được ngăn cách bằng những cánh cửa sắt.
 

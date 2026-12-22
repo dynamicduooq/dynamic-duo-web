@@ -54,7 +54,7 @@ Thùng xe chìm vào im lặng, không ai lên tiếng, chỉ còn lại tiếng
 
 Cảm xúc của Lạc Hải hoàn toàn sụp đổ.
 
-Lý trí của anh dường như đã bị bóc tách khỏi cơ thể, trơ mắt nhìn những cảm xúc bị đè nén, tích tụ suốt bao năm rốt cuộc cũng chọc thủng một lỗ nhỏ trên bức tường sắt của chiếc hộp kín, phun trào ra ngoài như môt dòng suối. Cùng với dòng chảy không ngừng tuôn ra, cái lỗ hổng đó cũng càng ngày càng lớn.
+Lý trí của anh dường như đã bị bóc tách khỏi cơ thể, trơ mắt nhìn những cảm xúc bị đè nén, tích tụ suốt bao năm rốt cuộc cũng chọc thủng một lỗ nhỏ trên bức tường sắt của chiếc hộp kín, phun trào ra ngoài như một dòng suối. Cùng với dòng chảy không ngừng tuôn ra, cái lỗ hổng đó cũng càng ngày càng lớn.
 
 "Lúc tù nhân trong nhà tù Omega bị tàn sát thì cậu ở đâu? Lúc Omega toàn thành phố bị truy quét thì cậu ở đâu? Năm đó lúc Doyle đưa tôi đi thì cậu đang ở đâu? Cậu chỉ biết xuất hiện như một vị anh hùng vào lúc tôi tuyệt vọng và thảm hại nhất, từ trên cao nhìn xuống bảo tôi phải đấu tranh, phải phản kháng, nhưng lúc tôi đấu tranh và phản kháng thì cậu đang ở đâu?"
 
@@ -130,7 +130,7 @@ Tay Eugene siết chặt hơn, đáy mắt bỗng chốc đỏ ngầu. Hắn gi�
 
 Cứ tiếp tục thế này, e là sớm muộn gì cậu ấy cũng sẽ phát điên mất. Lạc Hải nghĩ.
 
-khoái cảm tột đỉnh hòa quyện cùng cơn đau thấu xương, hai mùi hương bài xích lẫn nhau va đập loạn xạ trong không gian chật hẹp của thùng xe, tựa như dã thú bị nhốt trong lồng, cắn xé nhau đến mức mình đầy thương tích.
+Khoái cảm tột đỉnh hòa quyện cùng cơn đau thấu xương, hai mùi hương bài xích lẫn nhau va đập loạn xạ trong không gian chật hẹp của thùng xe, tựa như dã thú bị nhốt trong lồng, cắn xé nhau đến mức mình đầy thương tích.
 
 Không biết đã bao lâu trôi qua, Eugene mới ngẩng đầu lên khỏi người anh, cố gắng điều hòa nhịp thở.
 

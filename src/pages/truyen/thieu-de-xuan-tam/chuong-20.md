@@ -53,7 +53,7 @@ Bên ngoài đã có những thái giám cường tráng thuộc Ty Lễ giám k
 
 Phương Kính đáp một tiếng, hô gọi đoàn người tiến về phía cửa Hoàng Cực, sau cùng, cậu ta còn lẩm bẩm một mình: “Vội cái gì chứ, chính chủ vẫn còn đang ngủ kia kìa, không trễ được đâu.”
 
-*
+***
 
 Thế nhưng sự lo lắng của Phó Nguyên Thanh không hề thừa, khi y đến nơi, giờ Dần đã qua một khắc, bên ngoài cửa Hoàng Cực chật ních quan lại. Chiếc ghế khiêng của y vừa rẽ qua góc ngoặt, đám đông tự động dạt ra hai bên. Trong bóng tối, những ánh đèn lồng leo lét rải rác, chiếc ghế khiêng di chuyển trên con đường lát đá phiến, từ trong bóng tối xung quanh, không biết có ánh mắt của những kẻ nào phóng tới, tầng tầng lớp lớp mang theo vẻ xa lánh và thù địch kỳ lạ, đang soi mói đánh giá y một cách không kiêng dè.
 

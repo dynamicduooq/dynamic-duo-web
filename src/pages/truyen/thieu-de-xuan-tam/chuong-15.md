@@ -35,7 +35,7 @@ Vận mệnh giang sơn của triều Đại Đoan này sớm muộn gì cũng n
 
 Việc họ phải làm, chính là nắm chắc thời khắc như thế này, gần gũi vị tân vương của mình, nếu thực sự giành được sự ưu ái, thì những ngày tháng sau này sẽ một bước lên mây.
 
-*
+***
 
 Trên chiếc xe ngựa sắp tiến vào trường đua mùa xuân, lại chẳng có ai bận tâm đến chuyện tương lai.
 
@@ -89,7 +89,7 @@ Chỉ có trẻ con, mới muốn chia sẻ mọi thứ cùng người mình yê
 
 Người trưởng thành, một khi có lòng riêng, sẽ không như vậy nữa.
 
-*
+***
 
 Trên cửa Thừa Thiên có bày chỗ ngồi.
 
@@ -143,7 +143,7 @@ Phổ Dĩnh không thèm để ý cậu ta, bước lên hai bước, mất kiê
 
 “Vâng.”
 
-*
+***
 
 Phổ Dĩnh tìm một góc khuất trên lầu thành, đợi Phó Nguyên Thanh đến gần, lại nhích xa ra một chút, vừa khéo đứng ở vị trí hai người nói nhỏ không bị ai nghe thấy.
 
@@ -187,7 +187,7 @@ Phó Nguyên Thanh ngước mắt nhìn hắn ta, bất đắc dĩ thở dài.
 
 Phổ Dĩnh nào ngờ tới những khúc mắc bên trong này, sững sờ, hắn ta nhìn vào đôi mắt trong veo của Phó Nguyên Thanh, một lúc lâu sau mới dời tầm mắt đi, hỏi: “Vậy nên, Phó chưởng ấn, ngươi có thả người không?”
 
-*
+***
 
 Hội ngựa bắt đầu.
 
@@ -243,7 +243,7 @@ Y nói xong câu này, sắc mặt Phương Kính lập tức biến sắc.
 
 Đức Hỉ run rẩy nhận lấy bản tấu chương: “Nô tỳ, nô tỳ đi bẩm báo với bệ hạ ngay đây!”
 
-*
+***
 
 Phó Nguyên Thanh xử lý xong việc này, có lẽ đã đủ sức làm chấn động khắp triều dã, cũng không muốn tới cửa Tân Hoa nữa.
 

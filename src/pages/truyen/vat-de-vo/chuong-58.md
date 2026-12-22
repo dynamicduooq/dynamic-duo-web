@@ -66,7 +66,7 @@ Lạc Hải đứng trước cửa sổ nhìn chằm chằm vào bóng lưng bi�
 
 Có thứ gì đó sượt qua khuỷu tay anh, anh cúi đầu nhìn, Eugene đã để lại cành hồng đó trên bàn.
 
--
+***
 
 Nếu để Lạc Hải của hai năm sau nhớ lại xem toàn bộ kiếp nạn này bắt đầu từ khi nào, thì dù cẩn trọng như anh, cũng sẽ không chút do dự mà trả lời rằng, là bắt đầu từ khi Cục trưởng Kleman tiếp quản vụ án Hội Cánh Ánh Sáng.
 

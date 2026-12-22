@@ -205,7 +205,7 @@ Nói xong lời này, hắn bế Phó Nguyên Thanh đi lên chiếc giường �
 
 Nói xong những lời này, màn trướng lập tức buông xuống che lấp đi sắc xuân, tự nhiên lại là một hồi đắm say mê loạn.
 
-*
+***
 
 Ngày hai mươi tám tháng Chạp, bọn họ rời khỏi núi La Phù, bắt đầu từ cửa thành Huệ Châu, cưỡi ngựa xuôi về hướng Giang Tây.
 
@@ -247,7 +247,7 @@ Nhưng những gì y nghĩ, y nguyện, y mong, y yêu trong lòng, đã như n�
 
 “Kiếp này trao cho người, rong ruổi khắp sơn hà.” Y nói: “Năm mới vui vẻ, Húc nhi.”
 
-*
+***
 
 Nhất niệm thất cấu ô, thân tâm động thanh tịnh.
 

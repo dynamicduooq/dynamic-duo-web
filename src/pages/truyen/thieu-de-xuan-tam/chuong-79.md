@@ -113,7 +113,7 @@ Khá hơn Tào Bán An một chút, Phương Kính tuy cũng chịu đình trư�
 
 “Chủ tử gia tha cho Tào ca đi.” Phương Kính nói: “Chủ tử gia muốn hỏi gì, nô tỳ xin nói.”
 
-*
+***
 
 Đình trượng dừng lại, Tào Bán An bị người ta kéo đi.
 
@@ -183,7 +183,7 @@ Trong những ngày tháng được Phó Nguyên Thanh ôm vào lòng che chở.
 
 Vốn đã sớm có đáp án rồi.
 
-*
+***
 
 Khoảng sân của Thính Đào cư ẩm ướt và lạnh lẽo.
 

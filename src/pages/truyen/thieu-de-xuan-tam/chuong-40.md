@@ -105,7 +105,7 @@ Phó Nguyên Thanh quấn sợi chỉ đỏ quanh gói giấy đựng gạo rang
 
 Y bóc gói gạo rang ra, bốc vài hạt bỏ vào miệng nhai.
 
-*
+***
 
 Y đã từng dâng cả ngàn lạng bạc trắng làm tiền hương hỏa trước tượng Chân Võ Đại Đế, nhờ đạo sĩ thắp loại hương tốt nhất, lại nhờ người thắp một ngọn đèn trường minh, thay mặt người nhà tế bái thần Hỏa Đức, cầu cho con đường quan lộ thăng tiến, gia tộc hưng vượng.
 
@@ -125,7 +125,7 @@ Thế nhưng ngay lúc đó, trong miếu Hỏa thần vang lên một tiếng n
 
 Tiếp đó là một trận hỏa hoạn lớn, lầu Quỳnh Vũ phía bên kia hồ cũng cháy rụi.
 
-*
+***
 
 Phó Nguyên Thanh thu lại dòng suy nghĩ, bốc thêm một nắm gạo rang.
 
@@ -199,7 +199,7 @@ Y ngước lên nhìn Trần Cảnh, ôn hòa nói: “Nếu quả thực có ki
 
 Trần Cảnh không kìm lòng được, giữa sóng nước lấp lánh, ôm lấy y mà hôn.
 
-*
+***
 
 Đêm cuối cùng cũng đã khuya.
 

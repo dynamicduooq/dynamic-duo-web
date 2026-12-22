@@ -107,7 +107,7 @@ Y nắm lấy tay Thiếu đế, nói với Thiếu đế: “Thần... rất th
 
 Thiếu đế nhìn y dưới ánh sáng lung linh của pháo hoa, hơi ngẩn người, kéo tay y cười nói: “Đi thôi, về điện Dưỡng Tâm nào. Chờ a phụ ăn cơm đấy.”
 
-*
+***
 
 “Trẫm lâm hạnh ngươi, cũng là cứu ngươi.”
 
@@ -145,7 +145,7 @@ Khi y cất lời, ánh mắt Thiếu đế cũng dần trở nên dịu dàng, 
 
 “Vô cùng cảm kích?” Thiếu đế hôn lên khóe miệng y, Phó Nguyên Thanh khẽ né tránh, lại bị Thiếu đế túm lấy sợi dây xích vàng phía sau chiếc vòng cổ giật mạnh lại, Thiếu đế bóp cằm y luồn lưỡi vào trong miệng y, ngang ngược tuyên bố chủ quyền: “Phó Nguyên Thanh, thứ trẫm muốn không phải là câu vô cùng cảm kích của ngươi. Ngươi biết rõ.”
 
-*
+***
 
 Hai tay Phó Nguyên Thanh bị khóa ra sau lưng, cơ quan khóa chốt vừa di chuyển, hai tay lập tức mất đi khả năng dùng sức.
 
@@ -177,7 +177,7 @@ Thiếu đế cũng không muốn nghe y cầu xin tha thứ, y mới thở dố
 
 Trước mắt Phó Nguyên Thanh tối sầm lại, nước mắt đã không kìm được trào ra.
 
-*
+***
 
 Phương Kính chậm rãi lùi ra ngoài, bảo người bên cạnh cất kỹ hộp gỗ đàn hương.
 
@@ -219,4 +219,4 @@ Cậu ta mỉm cười, lại khép tay áo hành lễ, dịu dàng nói: “Xin
 
 Chú thích:
 
-[1] Ở đây tác giả viết là “Hoàng đế“, tuy nhiên theo logic trong truyện thì mình sửa phần này thành Phó Nguyên Thanh, chắc tác giả có sự sai sót trong quá trình đánh máy ;)
+[1] Ở đây tác giả viết là “Hoàng đế”, tuy nhiên theo logic trong truyện thì mình sửa phần này thành Phó Nguyên Thanh, chắc tác giả có sự sai sót trong quá trình đánh máy ;)

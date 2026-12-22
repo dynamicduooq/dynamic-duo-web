@@ -127,7 +127,7 @@ Phó Nguyên Thanh cũng chưa từng làm vậy bao giờ, thế nhưng có nh�
 
 Y ngẫm nghĩ rồi đáp: “Chắc là khi quân đấy.”
 
-*
+***
 
 Tranh chân dung và sổ sách tuyển chọn Hoàng hậu của Nội các đã sớm được đưa đến Ty Lễ giám.
 
@@ -145,7 +145,7 @@ Chưa kể, cuộc chiến giành ngôi vị Hoàng hậu, chính là tranh già
 
 Hành Cảnh cũng không thể nhẫn nhịn để nhà họ Ô tiếp tục ngồi vững trên chiếc ghế Thủ phụ thêm hai mươi năm nữa.
 
-*
+***
 
 Sổ sách đưa vào Ty Lễ giám, Phó Nguyên Thanh không hề lật xem kỹ.
 
@@ -189,7 +189,7 @@ Nhưng trong những tháng ngày khuây khỏa, thời gian trôi qua quá đ�
 
 Phó Nguyên Thanh không muốn nghĩ sâu thêm, trong ba chữ này, là chữ “giả” chiếm phần hơn, hay là “phu thê” chiếm phần hơn.
 
-*
+***
 
 Mặt trời đã lên cao, ý xuân đã nồng đượm, nhẩm tính thời gian, Nội Thư đường sắp tan học, Phó Nguyên Thanh chống tay tựa bên bàn, ánh mắt nhìn chằm chằm ra phía cửa chính.
 

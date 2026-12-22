@@ -37,7 +37,7 @@ Tôi không rõ điều này có liên quan gì đến gia đình bất thườn
 
 Nhưng đừng vội thương hại mẹ tôi, vì bà ấy cũng chẳng chịu ngồi yên.
 
-Hồi nhỏ, tôi không biết những người ăn mặc lòe loẹt ấy là ai. Những người phụ nữ đó thường theo bố tôi về nhà, đối xử với tôi còn tử tế hơn cả mẹ, thậm chí còn chơi đùa cùng tôi. Tôi thường gọi họ là “chị“.
+Hồi nhỏ, tôi không biết những người ăn mặc lòe loẹt ấy là ai. Những người phụ nữ đó thường theo bố tôi về nhà, đối xử với tôi còn tử tế hơn cả mẹ, thậm chí còn chơi đùa cùng tôi. Tôi thường gọi họ là “chị”.
 
 Mãi sau này tôi mới biết, họ muốn trở thành mẹ kế của tôi.
 

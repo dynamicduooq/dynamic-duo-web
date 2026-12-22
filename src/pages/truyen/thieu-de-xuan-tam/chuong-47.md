@@ -41,7 +41,7 @@ Có lẽ vì sắp đến lễ nhược quán, Thiếu đế dần bộc lộ b�
 
 Mặt trời ngả về Tây, Phó Nguyên Thanh đứng ngoài điện Dưỡng Tâm nhìn về phía lầu Sùng, cho đến khi tâm trạng bình ổn trở lại, lúc này mới chậm rãi bước về phía trực phòng của Ty Lễ giám.
 
-*
+***
 
 Tào Bán An đã đón y ở bên ngoài trực phòng Ty Lễ giám, dìu lấy cổ tay y dẫn lên sập La Hán, lại lau tay lau mồ hôi cho y, cuối cùng ngồi xổm xuống cởi đôi giày quan của y ra.
 
@@ -87,7 +87,7 @@ Y vào Hoán Y cục hơn một năm, hứng chịu vô số ánh mắt khinh mi
 
 Chính cái chắp tay hành lễ của Lý Tài Lương, chính tiếng gọi “Phó tiểu công tử” của ông ấy, đã cho y biết rằng, bản thân y vẫn là một con người, vẫn nên giữ lấy lương tri.
 
-*
+***
 
 Phó Nguyên Thanh nhìn người thanh niên đang ngồi xổm dưới đất.
 
@@ -149,7 +149,7 @@ Hốc mắt Tào Bán An đỏ hoe: “Lão tổ tông...”
 
 Phó Nguyên Thanh mỉm cười an ủi: “Đằng nào lúc này cũng đang rảnh rỗi, phiền ngươi đi đến giám một chuyến, nếu Phương Kính vẫn còn ở đó, thì bảo Phương Kính mang Đại Hoang Ngọc Kinh tới đây. Ta lật ra xem thử.”
 
-*
+***
 
 Tào Bán An nhận lệnh, đi tới nha môn Ty Lễ giám.
 
@@ -185,7 +185,7 @@ Giọng cậu ta càng lúc càng nhỏ, một đống mưu kế hành hạ ngư
 
 Tào Bán An lắng tai nghe, không nhịn được muốn bật cười.
 
-*
+***
 
 Khi hắn ta rời khỏi Ty Lễ giám, bầu trời đã tối hẳn, trăng non ló dạng, ngàn sao lấp lánh.
 
@@ -201,7 +201,7 @@ Tào Bán An đứng ngây ra nhìn.
 
 Điềm hung chẳng lành đập thẳng vào mắt.
 
-*
+***
 
 Cùng lúc đó, trực phòng Ty Lễ giám cũng bị bao trùm trong một vùng ánh sáng đỏ.
 

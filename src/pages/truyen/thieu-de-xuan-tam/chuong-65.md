@@ -91,7 +91,7 @@ Hắn ta buồn cười lắc lắc đầu.
 
 “Ta cứ ngỡ Phó chưởng ấn thực sự mang trong lòng mối lo cho xã tắc, thì ra là thế này... thì ra là thế...”
 
-*
+***
 
 Phó Nguyên Thanh đặt bút lông xuống, hai tay đặt trên đầu gối, không ai hay biết trong lòng y dường như đang có những bông hoa băng chầm chậm kết băng.
 
@@ -115,7 +115,7 @@ Trong mỗi một đêm đen, mỗi người trong triều đều giống như n
 
 Y đã tính đến Hành Chí Nghiệp, tính đến Lưu Cửu, tính đến Nghiêm Cát Phàm, tính đến Thái hậu, tính đến Nội các, thậm chí tính đến cả Ô Lư Khâu... nhưng duy chỉ có một người không nằm trong vòng suy tính của y, người đại ca mười mấy năm như một vẫn giữ bản tính ôn hòa ấy -- đã thoát khỏi ván cờ của y, trở thành kẻ cầm cờ, trở thành bàn tay xô đẩy phía sau bàn cờ.
 
-*
+***
 
 Tổng hiến Đô Sát viện Dụ Hoài Mộ khom người bước ra từ trong đám đông, lấy từ trong ngực áo cuốn tấu chương đã viết sẵn, quỳ xuống dâng lên, dõng dạc nói: “Bệ hạ, thần Dụ Hoài Mộ có tấu chương muốn dâng!”
 

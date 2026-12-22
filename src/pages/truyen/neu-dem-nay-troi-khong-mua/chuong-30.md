@@ -15,7 +15,7 @@ tags:
 
 Ngày 27 tháng 4 là ngày Chung Trạch Nhuệ và Trần Thu Bình tổ chức tiệc cưới.
 
-Chung Trạch Nhuệ khao khát lập gia đình, cực kỳ coi trọng cuộc hôn nhân này, mọi quy trình đều làm theo kiểu truyền thống nhất. Sáng sớm khi trời còn chưa sáng, anh ta đã lái chiếc xe gắn hoa đỏ rực cùng đội rước dâu đến nhà nhà gái đón cô dâu, đưa người về căn nhà thuê trước, đến trưa mới cùng nhau tới nhà hàng mở tiệc.
+Chung Trạch Nhuệ khao khát lập gia đình, cực kỳ coi trọng cuộc hôn nhân này, mọi quy trình đều làm theo kiểu truyền thống nhất. Sáng sớm khi trời còn chưa sáng, anh ta đã lái chiếc xe gắn hoa đỏ rực cùng đội rước dâu đến nhà gái đón cô dâu, đưa người về căn nhà thuê trước, đến trưa mới cùng nhau tới nhà hàng mở tiệc.
 
 Hiện tại Chung Trạch Nhuệ là người được ông chủ Vương trọng dụng, quan hệ rộng, tuy không có họ hàng thân thích nhưng người đến dự vẫn khá đông, sắp xếp đủ mười hai bàn.
 

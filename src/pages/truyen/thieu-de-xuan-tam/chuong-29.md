@@ -55,7 +55,7 @@ Thiên tử vốn là quân phụ của muôn dân, một tên hoạn quan, lạ
 
 Bây giờ nghĩ lại... Có lẽ ngay từ lúc đó, y đã trở thành cái gai trong mắt đám nho sinh trong thiên hạ rồi.
 
-Sau này, vóc dáng Thiếu đế lớn bổng lên như nhổ giò, cuối cùng đến năm mười sáu tuổi đã cao hơn cả y, và rồi... hắn đã nhiều năm không còn gọi một tiếng “a phụ“, cũng chẳng mấy khi hỏi han ý kiến của y nữa.
+Sau này, vóc dáng Thiếu đế lớn bổng lên như nhổ giò, cuối cùng đến năm mười sáu tuổi đã cao hơn cả y, và rồi... hắn đã nhiều năm không còn gọi một tiếng “a phụ”, cũng chẳng mấy khi hỏi han ý kiến của y nữa.
 
 Mãi cho đến dạo gần đây... lại đột nhiên tỏ ra thân mật.
 
@@ -63,7 +63,7 @@ Sự tình bất thường ắt có điềm gở.
 
 Phó Nguyên Thanh thở dài, khom người nói: “Phó Nguyên Thanh tuân chỉ.”
 
-*
+***
 
 Giờ Dần ba khắc, Phó Nguyên Thanh dùng xong một bát cháo kê, lại hỏi Đức Bảo: “Chủ tử đã dậy chưa?”
 
@@ -91,7 +91,7 @@ Phó Nguyên Thanh mềm lòng, thở dài một tiếng: “Bỏ đi.”
 
 Y ra khỏi cửa lên ghế khiêng, đi thẳng đến chỗ Nội các làm việc, Văn Uyên các.
 
-*
+***
 
 Lúc y đến nơi, phía chân trời mới hửng sáng, các triều thần vừa uể oải rời khỏi cửa Hoàng Cực, trong Nội các vẫn chưa có ai. Trời lại tối, cấm quân đứng gác hai bên đều là người của Tứ Vệ doanh dưới trướng Ngự Mã giám của Lưu Cửu, chỉ có Chưởng ty là thuộc hạ của Tào Bán An.
 

@@ -85,7 +85,7 @@ Lâm Hướng Bắc nhìn chằm chằm bóng lưng Lâm Học Khôn đi đến 
 
 Sao phải đợi đến hôm nay mới nói với cậu những điều này?
 
-Sau mười tám năm bị gọi là “rùa xanh nhỏ“, khi cậu đã chấp nhận mẹ mình là người phụ nữ xấu xa bỏ rơi cậu, khi cậu đã yên tâm thoải mái ghét bà, Lâm Học Khôn lại rộng lượng khuyên cậu đừng oán trách.
+Sau mười tám năm bị gọi là “rùa xanh nhỏ”, khi cậu đã chấp nhận mẹ mình là người phụ nữ xấu xa bỏ rơi cậu, khi cậu đã yên tâm thoải mái ghét bà, Lâm Học Khôn lại rộng lượng khuyên cậu đừng oán trách.
 
 Lâm Hướng Bắc tựa lưng vào cửa, đợi Lâm Học Khôn khóa cửa ngoài rồi mới bước ra ngoài, tức tối đi đến bên bàn.
 
@@ -105,7 +105,7 @@ Mặt cậu hơi đỏ lên, là sắc màu của niềm vui từ tận đáy l�
 
 “Tiểu Bắc, mau vào đi!” Chung Trạch Nhuệ đứng trước cửa phòng vẫy tay.
 
-Lâm Hướng Bắc nhanh chóng bước đến, vừa đến cửa đx “đùng đùng” hai tiếng, hai bên trong phòng bắn pháo giấy kim tuyến, những mảnh vụn lấp lánh vàng chói rắc đầy trên đầu cậu.
+Lâm Hướng Bắc nhanh chóng bước đến, vừa đến cửa đã “đùng đùng” hai tiếng, hai bên trong phòng bắn pháo giấy kim tuyến, những mảnh vụn lấp lánh vàng chói rắc đầy trên đầu cậu.
 
 Bên trong toàn là những người quen biết, hơn mười người, nhiệt tình kéo cậu vào.
 
@@ -139,7 +139,7 @@ Cậu đẩy Hạ Tranh đi vào, luôn miệng nói: “Tôi sợ anh không đ
 
 Hạ Tranh cong môi cười: “Đã hứa với cậu thì chắc chắn sẽ đến.”
 
-Lâm Hướng Bắc nghiêng đầu nhìn góc mặt ngiêng của anh: “Cái trong tay anh là cho tôi à?”
+Lâm Hướng Bắc nghiêng đầu nhìn góc mặt nghiêng của anh: “Cái trong tay anh là cho tôi à?”
 
 Hạ Tranh cũng quay mặt lại, ánh mắt nhìn thẳng vào cậu, ừ một tiếng.
 

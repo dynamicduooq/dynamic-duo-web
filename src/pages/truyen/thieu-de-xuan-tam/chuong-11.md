@@ -175,7 +175,7 @@ Trần Cảnh ngẫm nghĩ một chốc, đáp: “Nếu ta chết đi, lão t�
 
 Phó Nguyên Thanh ôm cổ hắn, áp tai lên lồng ngực nóng rẫy của hắn, có thể nghe rõ từng nhịp tim đập bình ổn.
 
-*
+***
 
 Trong gió tuyết, vòm trời đã thu lại ánh nắng cuối cùng của hoàng hôn, sắc trời hoàn toàn chìm vào bóng tối.
 

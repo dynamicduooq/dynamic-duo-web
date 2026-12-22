@@ -75,7 +75,7 @@ Phó Nguyên Thanh chìa bàn tay ra hỏi: “Có muốn đập tay thề khôn
 
 Sau đó họ nhìn nhau, cùng bật cười.
 
-*
+***
 
 Chuyện vào Nội các đã quyết định xong, Phổ Dĩnh đã có thể an tâm uống rượu.
 

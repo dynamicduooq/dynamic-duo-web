@@ -29,9 +29,9 @@ Cuối cùng cũng hơi oi bức.
 
 Phó Nguyên Thanh nhìn xuống chân, trong bóng râm dưới ngự giai vẫn còn mát mẻ, vì vậy có rất nhiều rêu phong đã lặng lẽ bò lên.
 
-“Không phải ta không thể buông tha cho chính mình, chỉ là... chỉ là...” Y nói hai từ “chỉ là“, sau đó mới nhỏ giọng thì thầm: “Đã quá muộn rồi.”
+“Không phải ta không thể buông tha cho chính mình, chỉ là... chỉ là...” Y nói hai từ “chỉ là”, sau đó mới nhỏ giọng thì thầm: “Đã quá muộn rồi.”
 
-*
+***
 
 Lúc Phó Nguyên Thanh trở lại điện Dưỡng Tâm, Thiếu đế đang uống trà trong Mai thất, hắn lấy một số hồ sơ thu thập được hôm nay ra cẩn thận lật xem.
 
@@ -85,7 +85,7 @@ Thiếu đế cúi đầu hôn y: “Để Húc nhi dạy dỗ a phụ tử tế
 
 Trong Mai thất, tiếng xích sắt vang lên lộn xộn, thỉnh thoảng lại có tiếng thở dốc truyền ra.
 
-Phó Nguyên Thanh ngoan ngoãn trên long sàng nhận lấy từng nhịp đâm rút của Thiếu đế, tâm trí đã bị những dục niệm sục sôi lấp đầy, trong cơn mơ màng chỉ miễn cưỡng nghĩ được “thế này thì tính là dạy dỗ cái gì chứ“.
+Phó Nguyên Thanh ngoan ngoãn trên long sàng nhận lấy từng nhịp đâm rút của Thiếu đế, tâm trí đã bị những dục niệm sục sôi lấp đầy, trong cơn mơ màng chỉ miễn cưỡng nghĩ được “thế này thì tính là dạy dỗ cái gì chứ”.
 
 Nhưng hé miệng chỉ có thể phát ra toàn tiếng thở dốc và rên rỉ, y đành phải bịt miệng lại không nói thêm tiếng nào nữa, rồi lại nghiêng đầu nhìn cây mai lá xanh um tùm trong nội viện.
 
@@ -133,11 +133,11 @@ Không còn tính toán hơn thua nữa, chỉ chuyên tâm cày cấy.
 
 Hầu hạ cho đến khi lão tổ tông leo lên tận mây xanh tiên cung, chỉ còn lại những lời nỉ non của tình nhân.
 
-*
+***
 
 Đường Đông Giáp ở cửa Đăng Thị là một cái ngõ tối tăm chẳng mấy ai chú ý, phải đi sâu vào trong mới phát hiện ra một khung cảnh hoàn toàn khác.
 
-Trải dọc trên đường là một loạt cửa lớn của các quan viên, trong đó sâu nhất là một tòa phủ đệ uy nghi với cánh cửa đỏ chót, bên trên treo tấm biển đề hai chữ “phủ họ Ô“, chính là tư dinh của đương kim Thủ phụ Ô Lư Khâu.
+Trải dọc trên đường là một loạt cửa lớn của các quan viên, trong đó sâu nhất là một tòa phủ đệ uy nghi với cánh cửa đỏ chót, bên trên treo tấm biển đề hai chữ “phủ họ Ô”, chính là tư dinh của đương kim Thủ phụ Ô Lư Khâu.
 
 “Kể từ khi Tô Dư Khánh nhậm chức Lang trung Văn Tuyển ty, mới vỏn vẹn nửa tháng, đã xử phạt gần năm vị quan lớn trong triều, đều là người của chúng ta. Phạt bổng lộc thông báo toàn triều thì coi như chuyện nhỏ, nhưng những quan viên chưa có hình phạt chính thức bị giáng chức này chỉ có thể ở nhà đợi lệnh, không được vào triều xử lý chính vụ. Chuyện này khiến chúng ta trở nên cực kỳ bị động.” Nghiêm Cát Phàm đầy vẻ lo âu nói: “Chưa dừng lại ở đó, ba ngày trước, kỳ Kinh Sát đã bắt đầu, quan viên trong triều từ trên xuống dưới đều phải sát hạch thành tích. Theo ta được biết, Phổ Dĩnh cùng Tô Dư Khánh đã nháp ra một danh sách ít nhất cả trăm vị quan viên kinh thành, đám người này, phần lớn đều là người của đảng Đông Hương, e là sắp hỏng việc rồi. Sầm đại nhân, ngài thân là Lại bộ Thị lang, lẽ nào không có cách gì sao?”
 
@@ -183,7 +183,7 @@ Một quân cờ trắng nằm trơ trọi ở vị trí sao, xung quanh đã b�
 
 “Từ đầu năm tới nay, rốt cuộc chúng ta phải làm gì... nhất định phải ghi nhớ cho kỹ.” Ô Duệ Thành nói xong câu này, mỉm cười ấm áp: “Dù thế nào cũng đừng quên sơ tâm.”
 
-*
+***
 
 Lúc Phó Nguyên Thanh tỉnh lại, đã là nửa đêm về sáng. Y nhẩm đếm tiếng mõ báo canh, vừa tới giờ Dần.
 
@@ -207,7 +207,7 @@ Từ lúc nghe thấy ba chữ Tào bỉnh bút, y đã vội khoác lại y ph�
 
 Phó Nguyên Thanh cầm lấy xem.
 
-Bên trên viết mười chữ lớn “Sớ tấu về mối nguy phân biệt kẻ gian tà“.
+Bên trên viết mười chữ lớn “Sớ tấu về mối nguy phân biệt kẻ gian tà”.
 
 Bản khắc, chất giấy, nét mực hoàn toàn khác biệt so với bản trước đó, không phải là mộc bản do kinh xưởng của Ty Lễ giám khắc ấn.
 

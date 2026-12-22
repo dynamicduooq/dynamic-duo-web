@@ -173,7 +173,7 @@ Mấy ngày nay, hắn đã nghe quá đủ rồi.
 
 Lại Lập Quần đáp một tiếng, quay sang ra lệnh cho Cẩm Y vệ: “Tháo khóa! Mở cửa!”
 
-Hàng trăm lính Cẩm Y vệ đi trước kiệu đồng thanh hô “Rõ“, tháo thanh chắn ngang cửa Hội Cực, ầm ầm mở tung ra. Đám Cẩm Y vệ mang giáp phục chỉnh tề, khí thế bừng bừng bước đều ra khỏi cửa Hội Cực, xua đuổi đám quan lại xuống dưới bậc thềm dốc, bắt quỳ dưới quảng trường điện Hoàng Cực. Đợi cảnh tất [3] kết thúc, ngự liễn của Hoàng đế mới từ cửa Hội Cực tiến vào, đỗ lại dưới hàng hiên.
+Hàng trăm lính Cẩm Y vệ đi trước kiệu đồng thanh hô “Rõ”, tháo thanh chắn ngang cửa Hội Cực, ầm ầm mở tung ra. Đám Cẩm Y vệ mang giáp phục chỉnh tề, khí thế bừng bừng bước đều ra khỏi cửa Hội Cực, xua đuổi đám quan lại xuống dưới bậc thềm dốc, bắt quỳ dưới quảng trường điện Hoàng Cực. Đợi cảnh tất [3] kết thúc, ngự liễn của Hoàng đế mới từ cửa Hội Cực tiến vào, đỗ lại dưới hàng hiên.
 
 Tình cảnh ở cửa Hội Cực còn tồi tệ hơn mấy ngày trước.
 
@@ -203,7 +203,7 @@ Triệu Húc bị thần tử chỉ thẳng mặt chửi mắng mà chẳng có 
 
 “Vâng, chủ tử gia.”
 
-Mười người thuộc Đông xưởng đeo rương sách đã túc trực sẵn ở phía sau, nghe gọi bèn bước lên. Phương Kính mở một rương có đề chữ “Lễ bộ“, tìm lấy hồ sơ của Hứa Thiệu Quân dâng lên cho Triệu Húc.
+Mười người thuộc Đông xưởng đeo rương sách đã túc trực sẵn ở phía sau, nghe gọi bèn bước lên. Phương Kính mở một rương có đề chữ “Lễ bộ”, tìm lấy hồ sơ của Hứa Thiệu Quân dâng lên cho Triệu Húc.
 
 “Hứa Thiệu Quân, Lễ bộ Lang trung.” Triệu Húc lật lật cuốn hồ sơ: “Lúc nhỏ nhà ngươi nghèo khó, vì tham phú quý mà chịu làm rể nhà phú hào trong vùng. Làm quan rồi, vợ cả ốm chết, để được lên kinh làm quan, lại lấy con gái nhà quyền thế họ Nguyên làm vợ. Nhờ vậy mới từ một Thứ cát sĩ của Viện Hàn lâm leo lên được Lễ bộ.”
 

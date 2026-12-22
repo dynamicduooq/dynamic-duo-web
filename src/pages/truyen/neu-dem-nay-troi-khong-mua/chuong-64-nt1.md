@@ -125,7 +125,7 @@ Lâm Hướng Bắc bị Hạ Tranh cưỡng chế đưa về nhà, sắc mặt 
 
 “Anh thật sự coi mình là ba tôi đấy à?” Lâm Hướng Bắc cởi áo khoác đồng phục, không hề có chút ý hối lỗi nào: “Tôi đã nói với anh là tôi không thích đi học rồi, chán ngắt.”
 
-Việc Lâm Hướng Bắc ghét trường học là sự thật, không thích học là một chuyện, không hòa đồng với bạn học lại là chuyện khác. Cậu vốn dĩ đã chịu đủ điều tiếng vì biệt danh “rùa xanh nhỏ“, giờ đây vì sự xuất hiện của Hạ Tranh mà những lời đàm tiếu càng thêm dày đặc, cậu chỉ muốn tránh xa nơi đó càng xa càng tốt. Cho dù phải từ bỏ cuộc sống sung túc hiện tại.
+Việc Lâm Hướng Bắc ghét trường học là sự thật, không thích học là một chuyện, không hòa đồng với bạn học lại là chuyện khác. Cậu vốn dĩ đã chịu đủ điều tiếng vì biệt danh “rùa xanh nhỏ”, giờ đây vì sự xuất hiện của Hạ Tranh mà những lời đàm tiếu càng thêm dày đặc, cậu chỉ muốn tránh xa nơi đó càng xa càng tốt. Cho dù phải từ bỏ cuộc sống sung túc hiện tại.
 
 “Điện thoại trả lại cho anh, giày cũng trả lại cho anh.” Lâm Hướng Bắc thu dọn đồ đạc định đi: “Tôi không phải là chó, anh cho miếng ăn là tôi phải vẫy đuôi với anh, cái gì cũng nghe theo anh. Tránh ra, tôi muốn về nhà.”
 

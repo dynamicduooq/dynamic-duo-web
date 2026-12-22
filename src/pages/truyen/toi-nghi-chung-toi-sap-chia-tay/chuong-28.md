@@ -35,7 +35,7 @@ Vợ nói thật ra lúc đó bố em cũng không chấp nhận được việc
 
 Lúc đó, áp lực của bố em chắc cũng không kém em, dù là cán bộ lớn hay nhỏ, trong cơ quan đều sẽ bị người ta đàm tiếu.
 
-Tôi luôn cảm thấy sức mạnh bất khuất của vợ thật ra có liên quan rất lớn đến gia đình em. Năm nay, vào khoảng tháng 4-5, khi bộ phim “Cậu bé nổi loạn” ra rạp, cả tường WeChat đều đăng câu “Đứa trẻ hạnh phúc dùng tuổi thơ để ôm ấp cả cuộc đời, đứa trẻ bất hạnh dùng cả cuộc đời để chữa lành tuổi thơ“, vợ thừa nhận mình là kiểu đứa trẻ hạnh phúc, tôi còn cảm thấy may mắn hơn em.
+Tôi luôn cảm thấy sức mạnh bất khuất của vợ thật ra có liên quan rất lớn đến gia đình em. Năm nay, vào khoảng tháng 4-5, khi bộ phim “Cậu bé nổi loạn” ra rạp, cả tường WeChat đều đăng câu “Đứa trẻ hạnh phúc dùng tuổi thơ để ôm ấp cả cuộc đời, đứa trẻ bất hạnh dùng cả cuộc đời để chữa lành tuổi thơ”, vợ thừa nhận mình là kiểu đứa trẻ hạnh phúc, tôi còn cảm thấy may mắn hơn em.
 
 Bố mẹ em biết chúng tôi ở bên nhau, lại không biết tôi chính là kẻ đầu sỏ khiến em bị cả trường bắt nạt. Nhưng điều này cũng không ảnh hưởng đến việc bố em không thích tôi.
 

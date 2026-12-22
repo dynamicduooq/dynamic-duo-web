@@ -21,7 +21,7 @@ Hạ Tranh thì bình tĩnh, không nhắc đến chuyện ngày xưa, nhưng c�
 
 Đối với Chung Trạch Nhuệ, trong lòng anh vẫn luôn vô cùng canh cánh, nếu không phải vì Lâm Hướng Bắc giao du linh tinh, những chuyện sau này đã không xảy ra.
 
-Lâm Hướng Bắc định giấu giếm nhưng bị bắt quả tang,hết sức chột dạ, Hạ Tranh càng tỏ ra bình tĩnh bao nhiêu cậu càng thấy bất an bấy nhiêu, không thể ngồi yên, bèn chạm nhẹ vào tay Hạ Tranh, từ biệt hai vợ chồng.
+Lâm Hướng Bắc định giấu giếm nhưng bị bắt quả tang, hết sức chột dạ, Hạ Tranh càng tỏ ra bình tĩnh bao nhiêu cậu càng thấy bất an bấy nhiêu, không thể ngồi yên, bèn chạm nhẹ vào tay Hạ Tranh, từ biệt hai vợ chồng.
 
 Hạ Tranh lái xe đến, chiếc xe điện Lâm Hướng Bắc mượn còn đỗ ở trước cửa tiệm, Chung Trạch Nhuệ xung phong nói lát nữa sẽ trả cho chủ cửa hàng tạp hóa, cùng Trần Thu Bình khách sáo tiễn hai người rời đi.
 
@@ -141,7 +141,7 @@ Lâm Hướng Bắc nghĩ bụng, anh dữ thật đấy, ai dám chọc giận 
 
 Ngoài mặt cậu lại mở to mắt tròn xoe, vì cậu loáng thoáng có cảm giác rằng mỗi lần cậu làm ra vẻ mặt ngốc nghếch này, Hạ Tranh sẽ trở nên dễ nói chuyện khác thường: “Là bạn tù cũ của em, em muốn đi thăm cậu ấy.”
 
-Vừa nghe hai chữ “bạn tù“, Hạ Tranh khẽ nhíu mày.
+Vừa nghe hai chữ “bạn tù”, Hạ Tranh khẽ nhíu mày.
 
 “Em đã hứa với cậu ấy, nếu đã trở về Lệ Hà thì sẽ đi thăm cậu ấy, nhưng số điện thoại cậu ấy cho em không gọi được nữa, cũng không biết cậu ấy còn ở địa chỉ cậu ấy để lại cho em không.”
 

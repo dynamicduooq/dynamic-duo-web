@@ -179,7 +179,7 @@ Trong một thoáng bất chợt, Lâm Hướng Bắc lại muốn thu mình và
 
 Hạ Tranh không đợi cậu nghĩ ra câu từ, lùi lại vài bước, nắm tay cậu: “Đi thôi.”
 
-Không có “nhưng mà“, dù Lâm Hướng Bắc không theo kịp, Hạ Tranh cũng sẽ dừng lại ở đó đợi cậu, hoặc thậm chí quay ngược lại tìm cậu.
+Không có “nhưng mà”, dù Lâm Hướng Bắc không theo kịp, Hạ Tranh cũng sẽ dừng lại ở đó đợi cậu, hoặc thậm chí quay ngược lại tìm cậu.
 
 Tay cậu bị anh nắm chặt, bởi vì có khoảnh khắc này, những đau đớn trong quá khứ dường như không còn quan trọng nữa.
 

@@ -66,7 +66,7 @@ Mỗi một nhân viên của Viện kiểm sát Nantes đều là Alpha, từ t
 
 Chỉ có như vậy mới đảm bảo được sự uy nghiêm của luật pháp Nantes, mới đảm bảo được sự công bằng và ổn định của xã hội.
 
--
+***
 
 Cuối cùng khi xử lý xong tập tài liệu cuối cùng, Lạc Hải thở phào nhẹ nhõm.
 

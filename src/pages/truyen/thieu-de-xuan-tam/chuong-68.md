@@ -113,7 +113,7 @@ Mây đen cuồn cuộn cũng không thể nào ngăn cản được ánh vầng
 
 Phó Nguyên Thanh giật dây cương: “Đi, hồi kinh.”
 
-*
+***
 
 Tào Bán An lại đang nằm mơ rồi.
 
@@ -153,7 +153,7 @@ Tào Bán An khẽ run rẩy, không dám nhận.
 
 Chiếc túi tiền trĩu nặng không hiểu sao lại hơi nóng ran, Tào Bán An từ từ ôm chặt lấy nó, cảnh vật trước mắt bỗng trở nên nhòe đi, hắn ta quỳ xuống đất khom người nói: “Đa tạ, đa tạ công tử.”
 
-*
+***
 
 “Tào ca! Tào ca huynh tỉnh lại đi!” Phương Kính khóc lóc gọi hắn ta.
 

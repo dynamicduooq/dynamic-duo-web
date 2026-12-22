@@ -105,7 +105,7 @@ Một lúc lâu sau, Trần Cảnh bước xuống xe trước, rồi từ cánh
 
 Dương Lăng Tuyết định đưa tay ra đỡ, nửa đường đã bị Trần Cảnh tranh trước, đỡ lấy cổ tay y, dìu y bước xuống xe.
 
-Y mặc tang phục áo trực thân, đầu đội khăn trắng, nét mặt bình thản, dáng người dong dỏng cao thẳng tắp như cây tùng xanh, khí chất khiêm nhường như ngọc ấm, hệt như một vịẩn sĩ nào đó.
+Y mặc tang phục áo trực thân, đầu đội khăn trắng, nét mặt bình thản, dáng người dong dỏng cao thẳng tắp như cây tùng xanh, khí chất khiêm nhường như ngọc ấm, hệt như một vị ẩn sĩ nào đó.
 
 Thế nhưng rất nhanh đã có người nhận ra.
 
@@ -343,7 +343,7 @@ Trên xe ngựa, Phó Nguyên Thanh nhớ lại câu hỏi của Trần Cảnh l
 
 Phó Nguyên Thanh gật đầu.
 
-“Còn vài tháng nữa là Thiếu đế đến tuổi nhược quán, khi đó ta có thể giao lại bảo tỷ, cũng có thể lui thân trao trả triều chính. Đến lúc ấy, chắc chắn Thiếu đếsẽ thanh trừng triều dã, trừ khử phe đối lập. Ta có thể vươn cổ chịu chết, dẫn đầu xông pha, ngoan ngoãn nộp mạng. Đó là lý do vì sao ta phải cố sống thêm vài tháng nữa.” Phó Nguyên Thanh nói: “Ngươi hỏi ta có quý trọng Thiếu đế không. Ta tuy thân phận thấp hèn, nhưng đối với Thiếu đế đã là dốc cạn mọi thứ.”
+“Còn vài tháng nữa là Thiếu đế đến tuổi nhược quán, khi đó ta có thể giao lại bảo tỷ, cũng có thể lui thân trao trả triều chính. Đến lúc ấy, chắc chắn Thiếu đế sẽ thanh trừng triều dã, trừ khử phe đối lập. Ta có thể vươn cổ chịu chết, dẫn đầu xông pha, ngoan ngoãn nộp mạng. Đó là lý do vì sao ta phải cố sống thêm vài tháng nữa.” Phó Nguyên Thanh nói: “Ngươi hỏi ta có quý trọng Thiếu đế không. Ta tuy thân phận thấp hèn, nhưng đối với Thiếu đế đã là dốc cạn mọi thứ.”
 
 Trần Cảnh vốn đang đánh xe, lập tức ngẩn người quay lại nhìn Phó Nguyên Thanh.
 
@@ -361,7 +361,7 @@ Chú thích:
 
 Ví dụ như: trọng dụng nhân tài, quý trọng thời gian.
 
-Ở dưới, lão tổ tổng trả lời là “trân quý“, từ gốc là “trân ái” (珍爱), nhấn mạnh việc coi đối tượng là một thứ cực kỳ quý giá, hiếm có, thể hiện tình yêu mãnh liệt, nâng niu với đối tượng.
+Ở dưới, lão tổ tông trả lời là “trân quý”, từ gốc là “trân ái” (珍爱), nhấn mạnh việc coi đối tượng là một thứ cực kỳ quý giá, hiếm có, thể hiện tình yêu mãnh liệt, nâng niu với đối tượng.
 
 Ví dụ: trân trọng, nâng niu sinh mạng.
 

@@ -76,7 +76,7 @@ Nói xong, Lạc Hải đặt tập hồ sơ cuối cùng lên trên cùng chồ
 
 Colin hết cách, đành phải ôm lấy chồng tài liệu vào lòng, không dám quan tâm thừa thãi đến công việc của Lạc Hải nữa. Khoảnh khắc bước ra khỏi văn phòng, cậu ta thở phào nhẹ nhõm, rảo bước nhanh về phía phòng làm việc của Viện trưởng.
 
--
+***
 
 Đèn trong văn phòng công tố viên Lạc Hải sáng cho đến tận đêm khuya.
 

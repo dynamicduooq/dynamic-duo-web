@@ -26,7 +26,7 @@ Khi ở bên tôi, em không thể uống đồ lạnh như vậy, nhưng khi ra
 
 Xét thấy hai đứa đã lâu rồi không ăn lẩu, và gần đây em cư xử cũng khá ngoan, hôm nay nấu lẩu tôi mua cho em một chai trà đá, nhiệt độ thường, em rất ra vẻ, còn nâng nắp chai trân trọng nhấp từng ngụm nhỏ, tôi thật sự chịu thua em.
 
-Vợ tôi luôn là người rất thích đùa giỡn, có lần tôi ngồi trong trong phòng sách dùng máy tính gửi email, em đột nhiên đi vào "Ha!" một tiếng, rồi nghiêm túc làm động tác kamehameha với tôi. Tôi giả vờ trúng chiêu ngã xuống đất, em vỗ tay mãn nguyện đi ra, tôi lại bò dậy tiếp tục làm việc.
+Vợ tôi luôn là người rất thích đùa giỡn, có lần tôi ngồi trong phòng sách dùng máy tính gửi email, em đột nhiên đi vào "Ha!" một tiếng, rồi nghiêm túc làm động tác kamehameha với tôi. Tôi giả vờ trúng chiêu ngã xuống đất, em vỗ tay mãn nguyện đi ra, tôi lại bò dậy tiếp tục làm việc.
 
 Ăn lẩu xong, vợ cứ lục lọi trong tủ lạnh, tôi hỏi em tìm gì, em nói: "Hộp Ferrero anh tặng hôm Valentine đâu?" Tôi nói: "Em đã ăn sạch từ lâu rồi, hôm kia còn kêu đau răng, giờ hết đau là quên à?"
 

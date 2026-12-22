@@ -45,7 +45,7 @@ Là y đã bất cẩn rồi.
 
 Phó Nguyên Thanh giật thẻ ngà bên hông xuống, đưa cho cậu ta: “Phó Nguyên Thanh ta muốn tiến cung, bảo Tứ Vệ doanh mở cửa cung!”
 
-*
+***
 
 Phủ đệ của Phó Nguyên Thanh nằm bên ngoài cửa Đông An.
 
@@ -87,7 +87,7 @@ Sắp sửa muốn nuốt nhiều hơn nữa.
 
 “Để ta vào trong xem sao đã.” Phó Nguyên Thanh nói: “Sắp xếp Viện phán Thái y viện Mục Tân Lập qua đây, chẩn bệnh lại cho bệ hạ, nếu thực sự không ổn... ta sẽ bảo Phương Kính sắp xếp cho Bách Lý Thời tiến cung.”
 
-*
+***
 
 Đã rất lâu rồi Phó Nguyên Thanh chưa bước vào hậu điện của điện Dưỡng Tâm.
 

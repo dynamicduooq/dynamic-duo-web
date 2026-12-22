@@ -35,7 +35,7 @@ Nghiêm Cát Phàm khó hiểu hỏi: “Tiểu các lão, ngài đây là...”
 
 Ô Duệ Thành ôm mấy vò rượu ra, mỉm cười nói: “Nghiêm đại nhân chớ vội, ta sẽ đi đến Phó trạch một chuyến.”
 
-*
+***
 
 Gió tuyết rít gào.
 
@@ -115,7 +115,7 @@ Phương Kính nhắc lại: “Ô Duệ Thành, Ô đại nhân.”
 
 Huynh ấy đến đây làm gì?
 
-*
+***
 
 Phó Nguyên Thanh gặp Ô Duệ Thành ở đình Lạc Tuyết.
 
@@ -155,7 +155,7 @@ Nghe thấy những lời này, Ô Duệ Thành bi thương uống cạn bát r�
 
 “Lan Chi, đệ không muốn uống cùng ta thì thôi vậy. Hai vò Đào Lý Xuân Phong này đệ cứ giữ lại, có được không?” Hắn ta van nài: “Trong lòng ta, đệ sẽ mãi là Tiếu Nhàn đệ đệ của ta.”
 
-*
+***
 
 Đêm đã về khuya.
 
@@ -191,7 +191,7 @@ Nỗi bi ai mà thiếu niên mãi mãi không hiểu được, nay đã lấp �
 
 Phó Nguyên Thanh nở nụ cười sầu muộn, uống cạn chén rượu trong tay.
 
-*
+***
 
 Ta ở Bắc hải, người ở Nam hải, nhắn nhạn đưa thư mà chẳng thể gửi trao.
 

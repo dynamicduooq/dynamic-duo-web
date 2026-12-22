@@ -103,7 +103,7 @@ Cơn sóng dữ sắp sửa trỗi dậy.
 
 Cũng đã đến lúc bắt buộc phải dấy lên rồi.
 
-*
+***
 
 Phương Kính cầm mật lệnh, đi từ cửa Bắc An ra khỏi hoàng thành, Khổng Thượng đi theo sát bên cạnh cậu ta, thấy nét mặt cậu ta nghiêm nghị, không kìm được hỏi: “Xưởng công, chúng ta đều biết rõ kẻ lộng quyền đứng phía sau là những đại thần nào, sau lưng chúng ta lại có Hoàng đế chống lưng, không vừa mắt thì cứ việc bắt đi là xong thôi? Trước đây đối với Huệ Lan cô cô ở cung Nhân Thọ chẳng phải cũng bắt rồi trùm bao tải đánh đó sao?”
 
@@ -131,7 +131,7 @@ Khổng Thượng hiểu mà lại không hiểu.
 
 “Cái này thì ta hiểu.” Sắc mặt Phương Kính có phần u ám, khẽ cười một tiếng: “Cái này gọi là quốc có quốc pháp, gia có gia quy. Nếu quả thực có hành vi vi phạm pháp luật kỷ cương, thì cứ để bọn chúng khóc lóc thảm thiết, quỳ lạy van xin cũng không kịp nữa.”
 
-*
+***
 
 Khi Thiếu đế tỉnh lại, đã là sáng sớm ngày hôm sau.
 

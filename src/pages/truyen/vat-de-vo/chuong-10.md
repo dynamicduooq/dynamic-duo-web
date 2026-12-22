@@ -32,7 +32,7 @@ Ian muốn nói gì đó nhưng cuối cùng lại không thốt nên lời, h�
 
 "Tôi đi trước đây, ông cứ làm việc đi." Lạc Hải khẽ nói, mở cửa phòng y tế rời đi.
 
--
+***
 
 Rời khỏi phòng y tế, Lạc Hải đi về phía cửa hàng đồ ăn nhanh anh vẫn thường lui tới như mọi khi.
 

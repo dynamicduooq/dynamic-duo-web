@@ -76,7 +76,7 @@ Khi Eugene thốt ra hai chữ "chủ nhân" với giọng điệu trầm thấp
 
 Anh cố kìm nén cơn xung động kỳ lạ này, lạnh mặt ném áo khoác cho Eugene.
 
--
+***
 
 Quảng trường Nantes nằm ở một nơi hơi xa Viện kiểm sát một chút, lái xe mất khoảng mười phút, là địa danh mang tính biểu tượng nhất của thành phố Nantes, cũng là quảng trường lớn nhất toàn bộ khu vực phía nam.
 

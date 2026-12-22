@@ -42,7 +42,7 @@ Một cơn đau âm ỉ dâng lên trong lồng ngực Eugene, giống như mộ
 
 Nhưng đôi mắt của Eugene lại in sâu vào đáy mắt anh, ánh nhìn ấy dường như rất nhạt, lại như rất sâu, gần như vĩnh viễn khắc ghi vào sâu thẳm ký ức của anh.
 
--
+***
 
 Eugene vừa dìu anh mở cửa chính căn hộ, ngay giây sau đó, Lạc Hải lập tức vòng tay qua cổ hắn hôn xuống. Cánh cửa đóng sầm lại sau lưng họ, Eugene kêu lên một tiếng đau đớn, lưng đập vào cửa.
 
@@ -90,7 +90,7 @@ Tuyết ngoài cửa sổ vẫn rơi, ánh đèn thành phố xua đuổi ánh t
 
 Thấp thoáng có tiếng ăn mừng và hò reo vọng lại từ gần đó, những Alpha say xỉn lầm bầm chửi rủa gì đó không rõ, con chó nhà bà Pasifa có vẻ bị tiếng ồn đêm nay quấy nhiễu, cứ sủa ầm ĩ không ngừng.
 
--
+***
 
 Lạc Hải không biết mình ngủ thiếp đi từ lúc nào, chỉ biết khi tỉnh lại, anh đã được thay quần áo, nằm trong chăn nệm ấm áp.
 

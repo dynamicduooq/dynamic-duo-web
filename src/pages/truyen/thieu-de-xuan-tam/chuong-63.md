@@ -115,7 +115,7 @@ Những năm qua, hắn đã nhìn thấy quá nhiều dáng vẻ của Phó Ngu
 
 Từ lúc đó hắn đã nghĩ, sẽ có một ngày... sẽ có một ngày, hắn phải dùng vô vàn những hoan ái ngập tràn để lấp đầy con người này, khiến y quên đi quá khứ đau thương, chỉ còn lại sự sung sướng tột cùng.
 
-*
+***
 
 Trời đã sáng rõ.
 
@@ -175,7 +175,7 @@ Triệu Húc gõ gõ xuống mặt bàn.
 
 “Tuân lệnh.” Tào Bán An và Phương Kính quỳ xuống nhận chỉ.
 
-*
+***
 
 Những kẻ trong triều muốn vạch rõ ranh giới với yêm đảng, hễ cứ bị kích động vài câu vì nước vì dân, vì giang sơn xã tắc, là sẽ bị xúi giục, kéo nhau đến cửa Hội Cực kêu oan.
 
@@ -197,13 +197,13 @@ Một lát sau, Điền chưởng ty của Lục Khoa lang mang vẻ mặt hoả
 
 Điền chưởng ty nhìn ngó xung quanh, giọng nói có phần run rẩy: “Canh đại nhân không biết sao? Vừa nãy, ngay vừa nãy thôi! Lưu Xưởng công... không, Lưu Cửu, bị bắt rồi!”
 
-*
+***
 
 Kẻ nhận được tin tức còn sớm hơn cả Điền chưởng ty, chính là Nghiêm Cát Phàm có tai mắt gài cắm trong cung.
 
 Hắn ta vốn đang xử lý công việc ở Hình bộ, nghe được tin này, cây bút lông rơi ngay xuống bàn. Hắn ta lập tức gọi kiệu, đi thẳng đến đại trạch nhà họ Ô ở ngõ cửa Đăng Thị, gõ cửa vội vàng đi vào trong. Ngồi đợi ở sảnh đường được một lúc, mồ hôi lạnh đã toát ra ướt đẫm, mới thấy Ô Duệ Thành từ nội đường bước ra.
 
-Nghiêm Cát Phàm bật bật dậy, nói với Ô Duệ Thành: “Lưu Cửu bị bắt rồi!”
+Nghiêm Cát Phàm bật dậy, nói với Ô Duệ Thành: “Lưu Cửu bị bắt rồi!”
 
 Ô Duệ Thành khựng lại.
 

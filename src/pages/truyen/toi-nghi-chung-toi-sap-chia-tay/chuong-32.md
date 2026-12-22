@@ -49,8 +49,7 @@ Video hơn mười giây, quay từ góc nghiêng, một tên ngốc đang ôm �
 
 [Gặp ai cũng khó tránh khỏi yêu đương rồi chia lìa, mượn càng nhiều năm, ký ức càng khó trả.]*
 
-*Chú thích*
-*(*) Bài hát “Dễ yêu dễ tan” của Trần Thế An, ra mắt năm 2016.*
+(\*) Bài hát “Dễ yêu dễ tan” của Trần Thế An, ra mắt năm 2016.
  
 Thật sự đã say mèm, không hát đúng nốt nào, vừa hát vừa rưng rưng nước mắt.
 

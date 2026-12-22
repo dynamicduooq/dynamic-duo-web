@@ -23,7 +23,7 @@ Ngày mùng sáu tháng bảy, sinh nhật Hoàng đế.
 
 Sau khi tế tự ở Thái miếu và chiêu cáo với tổ tiên, cử hành lễ quán khoác nguyên phục, đại xá thiên hạ, phong thưởng quần thần, giảm trừ thuế má, ăn mừng muôn nơi, từ đó mười sáu bảo tỷ được giao trả về cung Càn Thanh, Hoàng đế đích thân nắm quyền triều chính.
 
-*
+***
 
 Từ rất lâu trước đó, Phó Nguyên Thanh đã sai Phương Kính gửi thiếp bái phỏng cho người quen, đến đúng ngày mở tiệc thiết đãi mọi người tại An Khang cư.
 
@@ -77,7 +77,7 @@ Dương Lăng Tuyết bưng nửa miếng dưa hấu trong tay, khóe miệng to
 
 “Thần, thần bây giờ ây da... bây giờ sửa có kịp không?”
 
-*
+***
 
 Người gặp chuyện vui tinh thần sảng khoái, các vị đại thần hôm nay được phong thưởng kéo nhau uống một trận thỏa thích trên lầu hai An Khang cư, đến tận đêm khuya cạn rượu mới lần lượt giải tán.
 
@@ -95,7 +95,7 @@ Lúc rời đi, Dương Lăng Tuyết ngập ngừng ấp úng, kéo Phó Nguyê
 
 Dương Lăng Tuyết ngẫm nghĩ một chút, nói: “Cố tỷ tỷ ban đầu là kinh ngạc, sau đó nhún người thi lễ nói...”
 
-*
+***
 
 “Đại đô đốc, đa tạ ngài ưu ái Cố Thục Vọng ta.” Cố Thục Vọng đáp lời: “Chỉ là trái tim ta nay không đặt ở chỗ này, e là phải phụ tâm ý này của ngài rồi.”
 
@@ -111,7 +111,7 @@ Nàng đổi cách dùng từ.
 
 “Một đời của nữ tử đã sớm bị thế đạo này sắp đặt rồi. Cả đời chăm lo gia đình, giúp chồng dạy con, đó chính là tất cả mọi thứ. Nhưng ta không muốn đi con đường như thế. Trước kia có lẽ sẽ cam chịu, nhưng đã từng trải qua kiếp nạn, mọi chuyện đều nhìn thấu cả rồi.” Cố Thục Vọng nói: “Lòng ta như bàn thạch, không sợ lời phán xét.”
 
-*
+***
 
 Phó Nguyên Thanh nghe xong, khẽ lắc đầu: “Cố tiên sinh đã tìm được con đường của riêng mình, ta cũng không thể đưa ra cách giải quyết cho đệ. Đệ tốt nhất cũng đừng nên cố chấp nữa.”
 
@@ -191,7 +191,7 @@ Triệu Húc cười rộ lên, khẽ gọi y: “Lan Chi.”
 
 “Ta cũng vậy.” Phó Nguyên Thanh đáp lời hắn: “Thừa Cảnh.”
 
-*
+***
 
 Bên trong điện Dưỡng Tâm một đêm phóng túng, ngược lại còn kịch liệt hơn lúc trước mấy phần.
 

@@ -117,11 +117,11 @@ Em áp đầu vào ngực tôi ngủ một hồi, lại ngẩng lên khẽ hỏi
 
 Tôi nói trong lòng ôm cái lò sưởi lớn thế này mà lạnh được à, rồi ép tay che mắt em bắt em ngủ, dọa nếu em không ngủ thì đi viện tiêm.
 
-Lúc này em mới chịu ngoan, chẳng mấy chốc đã ngủ say trong lòng tôi. Trong mơ thỉnh thoảng vẫn nói mê, lúc thì: “Lão Chiến, em đang mua quần áo ở Tân Thiên Địa, anh đến đón em đi…“, lúc lại: “Đừng lấy quả táo vàng đó… lấy quả đỏ kia…”
+Lúc này em mới chịu ngoan, chẳng mấy chốc đã ngủ say trong lòng tôi. Trong mơ thỉnh thoảng vẫn nói mê, lúc thì: “Lão Chiến, em đang mua quần áo ở Tân Thiên Địa, anh đến đón em đi…”, lúc lại: “Đừng lấy quả táo vàng đó… lấy quả đỏ kia…”
 
 Ôm em nằm trên giường, nhìn người ngủ trong lòng tôi như một đứa trẻ, lòng tôi nặng trĩu, không biết phải làm gì, mờ mịt, nhưng lại có một cảm giác thật vững vàng.
 
-Mà có lẽ em rất để tâm chuyện lần trước tôi nằm viện lại không có em bên cạnh, trong giấc ngủ vẫn không yên, lúc mê lúc tỉnh lẩm bẩm: “Lão Phú, cậu lái nhanh lên, chồng mình bị bệnh rồi…“, mấy câu ngốc nghếch như vậy.
+Mà có lẽ em rất để tâm chuyện lần trước tôi nằm viện lại không có em bên cạnh, trong giấc ngủ vẫn không yên, lúc mê lúc tỉnh lẩm bẩm: “Lão Phú, cậu lái nhanh lên, chồng mình bị bệnh rồi…”, mấy câu ngốc nghếch như vậy.
 
 Tôi hết lần này đến lần khác lau đi nước mắt ứa ra từ khóe mắt em, sờ khuôn mặt nóng ran vì sốt của em, trong lòng muốn tự chém mình cả ngàn lần. Tôi khẽ nói với em, chồng em khỏe lắm, là em bị bệnh đấy.
 

@@ -49,7 +49,7 @@ Sau này nghĩ lại, lúc đó có lẽ phần lớn là tôi đang trút giậ
 
 Lúc đó suýt nữa thì gọi cả cảnh sát đến, trên sàn có khá nhiều máu, mấy lọ đồ hộp trên kệ cũng vỡ tan. Ngày ấy tôi thực sự đánh đến đỏ mắt, không nghe thấy âm thanh gì nữa. Cũng không nhớ mình đã làm gì. Có lẽ ở trong xương tủy, tôi vốn là một kẻ sát nhân, haha.
 
-Vợ tôi không ngăn được tôi, mắt em đỏ hoe, hét lớn: “Chiến Dữ Đình anh đã xong chưa!“, giọng em cũng nghẹn ngào.
+Vợ tôi không ngăn được tôi, mắt em đỏ hoe, hét lớn: “Chiến Dữ Đình anh đã xong chưa!”, giọng em cũng nghẹn ngào.
 
 Tôi lập tức tỉnh táo lại.
 

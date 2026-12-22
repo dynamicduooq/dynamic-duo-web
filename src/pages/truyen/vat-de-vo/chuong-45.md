@@ -78,7 +78,7 @@ Giọng anh rất trầm, chỉ đủ để Eugene nghe thấy, nhưng lại nh�
 
 "Không." Lạc Hải nói: "Cậu có đến sớm bao lâu cũng vô dụng thôi. Bởi vì tôi và cậu, trước giờ chưa từng là người cùng một thế giới, và cũng vĩnh viễn không thể trở thành người cùng một thế giới."
 
--
+***
 
 Kể từ đêm đó, Lạc Hải không quay lại căn hộ nữa.
 

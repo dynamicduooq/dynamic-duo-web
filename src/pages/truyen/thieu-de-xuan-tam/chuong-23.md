@@ -121,7 +121,7 @@ Gã lau mồ hôi lạnh trên trán, lại thấy Phương Kính và Đức B�
 
 Gã trừng mắt nhìn hai người họ một cái, vừa lầm bầm chửi rủa vừa đi ra ngoài.
 
-*
+***
 
 “Dương Lăng Tuyết là bạn cùng trường ngày trước của ngươi đúng không?” Thiếu đế ra vẻ bâng quơ hỏi.
 

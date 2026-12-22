@@ -124,7 +124,7 @@ Barney vỗ vỗ vai cậu ta, dẫn hai người kia ra khỏi văn phòng Lạ
 
 Colin cười gượng gạo: "Biết sao được, tính ngài ấy là thế rồi."
 
--
+***
 
 Đợi đồng nghiệp trong Viện kiểm sát đi vãn, Lạc Hải mới đứng dậy khỏi chỗ ngồi, lấy điện thoại từ ngăn kéo ra, đi thẳng xuống lầu.
 

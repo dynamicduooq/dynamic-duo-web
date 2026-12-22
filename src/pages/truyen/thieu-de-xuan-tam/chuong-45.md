@@ -387,7 +387,7 @@ Cố Thục Vọng nắm chặt số bạc trong tay, hốc mắt đỏ hoe, nà
 
 “Tỷ không cần cảm tạ ta.”
 
-Phó Nguyên Thanh mỉm cười, chắp tay đáp lễ: “Là ta, ta nên thay mặt triều đình, cảm tạ Cố tiên sinh.“...
+Phó Nguyên Thanh mỉm cười, chắp tay đáp lễ: “Là ta, ta nên thay mặt triều đình, cảm tạ Cố tiên sinh.”...
 
 --
 

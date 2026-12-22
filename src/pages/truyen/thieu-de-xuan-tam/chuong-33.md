@@ -53,7 +53,7 @@ Chỉ là vài nụ hôn phớt nhẹ, đã khiến lão tổ tông không nhị
 
 Trần Cảnh đáp một tiếng, tiếp tục làm chuyện quá phận, nghiêm túc tỏ rõ bản thân không hề làm bậy, mà là thật sự muốn điên loan đảo phượng giữa ánh xuân.
 
-*
+***
 
 Vạt áo của lão tổ tông bị kéo mở ra hoàn toàn.
 
@@ -115,7 +115,7 @@ Trần Cảnh nhìn dáng vẻ của y, trong ánh mắt tràn ngập si mê...
 
 “Ta ngồi không vững.” Phó Nguyên Thanh khó xử nói.
 
-*
+***
 
 Hàng ngàn hàng vạn cành liễu rủ xuống, cuối cùng cũng có công dụng mới.
 

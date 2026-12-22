@@ -110,7 +110,7 @@ Nhưng anh hoàn toàn không cảm thấy đau, chỉ là dái tai hơi tê tê
 
 "Tôi bôi thuốc tê mang theo cho cậu rồi. Cái hộp thuốc của cậu đó, có chuyện thật sự xảy ra thì chẳng xử lý được gì đâu." Eugene nhẹ nhàng véo dái tai vừa xỏ lỗ một cái: "Cậu đã chịu đựng đủ đau đớn rồi, cần gì phải chịu thêm lần nữa."
 
--
+***
 
 Đêm hôm đó, dù Lạc Hải rất cố gắng muốn tỉnh táo thêm một lúc, nhưng vì mệt mỏi mấy ngày liền, không biết anh đã tựa vào lòng Eugene mà ngủ thiếp đi lúc nào.
 

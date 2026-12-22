@@ -35,7 +35,7 @@ Phó Nguyên Thanh khôi phục lại tinh thần, chậm rãi bỏ bút xuống
 
 Y rời đi, Tào Bán An gấp gọn tờ giấy Tuyên kia lại, cẩn thận cất đi, bảo quản nhiều năm.
 
-*
+***
 
 Từ chiếu ngục đi ra, trên đường đến Phó trạch trời đổ cơn mưa nhẹ.
 
@@ -73,7 +73,7 @@ Y bèn đi vào Thính Đào cư.
 
 Nước mắt của Phương Kính càng tuôn ra dữ dội hơn, cậu ta ngửa đầu nhìn trời, muốn để nước mắt không rơi xuống nữa.
 
-*
+***
 
 Kể từ khi được cứu ra khỏi đại ngục, Tào Bán An không bị đưa vào trong cung nữa, mà là chuyển vào Thính Đào cư, ở trong căn phòng ngủ trước kia của Phó Nguyên Thanh.
 
@@ -139,7 +139,7 @@ Thỏa mãn an yên.
 
 Không còn mong cầu gì nữa.
 
-*
+***
 
 Trong ánh nắng, mang theo chút bi thương khó tả.
 

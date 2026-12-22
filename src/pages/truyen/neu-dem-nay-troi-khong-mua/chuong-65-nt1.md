@@ -23,7 +23,7 @@ Trẻ vị thành niên tâm trí chưa trưởng thành thường hay bắt n�
 
 Sau một loạt hành động này, tuy không thể lập tức thay đổi hoàn cảnh khó khăn trước đây của Lâm Hướng Bắc, nhưng ít nhất sẽ không còn ai dám công khai mỉa mai trước mặt cậu nửa.
 
-Hơn nửa học kỳ trôi qua, danh tiếng của Lâm Hướng Bắc đã khác xưa một trời một vực. Mọi người đều quên mất cậu là con trai của “rùa xanh”, “rùa xanh nhỏ“, thay vào đó thỉnh thoảng lại hỏi thăm về người anh trai luật sư trẻ tuổi đầy triển vọng của cậu.
+Hơn nửa học kỳ trôi qua, danh tiếng của Lâm Hướng Bắc đã khác xưa một trời một vực. Mọi người đều quên mất cậu là con trai của “rùa xanh”, “rùa xanh nhỏ”, thay vào đó thỉnh thoảng lại hỏi thăm về người anh trai luật sư trẻ tuổi đầy triển vọng của cậu.
 
 Về chuyện người giám hộ từ trên trời rơi xuống, Lâm Hướng Bắc cũng rất mơ hồ không giải thích được rõ ràng, chỉ là, đối với người anh trai không cùng huyết thống nhưng lại chăm sóc cậu tỉ mỉ chu đáo này, trong lòng cậu tràn đầy sự sùng bái vô hạn.
 

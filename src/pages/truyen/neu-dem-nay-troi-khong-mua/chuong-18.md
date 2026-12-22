@@ -81,7 +81,7 @@ Tập trung tinh thần cao độ khiến anh hơi mệt mỏi, anh uyển chuy�
 
 Nắng hôm nay rất đẹp, ấm áp rọi xuống nơi nơi, đường phố như trải một tấm thảm nhung vàng rực.
 
-Thâm Quyến xanh hóa tốt, có thể thấy các các công viên sinh thái ở khắp mọi nơi, gần tòa án cũng có một cái, Hạ Tranh quyết định đi tận hưởng ánh nắng ấm áp một lúc, đi từ lối vào công viên, vòng một vòng vừa hay trở lại bãi đậu xe.
+Thâm Quyến xanh hóa tốt, có thể thấy các công viên sinh thái ở khắp mọi nơi, gần tòa án cũng có một cái, Hạ Tranh quyết định đi tận hưởng ánh nắng ấm áp một lúc, đi từ lối vào công viên, vòng một vòng vừa hay trở lại bãi đậu xe.
 
 Cuối tuần, trong công viên đầy những gia đình cắm trại và thả diều, không thiếu những cặp đôi nắm tay nhau đi dạo để giết thời gian.
 

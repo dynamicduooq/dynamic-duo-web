@@ -37,7 +37,7 @@ Nhưng Trần Cảnh vẫn chăm chú, nhẹ nhàng giật tung dải cung thao 
 
 Cơ thể lão tổ tông dưới ánh nến chập chờn hiện lên những đường nét rõ ràng, Trần Cảnh áp sát người tới. Cơ thể nóng rực kề cận y, gần đến mức tiếng tim đập cũng nghe được rõ ràng.
 
-Phó Nguyên Thanh bắt đầu luống cuống, cuối cùng cũng cảm nhận được thế nào là “chỉ mới học trên sách vở“.
+Phó Nguyên Thanh bắt đầu luống cuống, cuối cùng cũng cảm nhận được thế nào là “chỉ mới học trên sách vở”.
 
 Y nắm lấy cổ tay Trần Cảnh.
 
@@ -105,7 +105,7 @@ Bên trong bức tường ấy có biết bao kẻ cô đơn muốn tìm kiếm 
 
 Cho dù là thái giám, cho dù là cung nữ, cũng sẽ tò mò về những thứ xung động đã ăn sâu vào cốt tủy ấy.
 
-Những cuốn sách không thể đưa ra ngoài ánh sáng ấy được bí mât truyền tay nhau từ cung này sang cung khác, từ điện này sang điện khác, âm thầm nuôi dưỡng dục vọng ở từng tấc không gian tăm tối.
+Những cuốn sách không thể đưa ra ngoài ánh sáng ấy được bí mật truyền tay nhau từ cung này sang cung khác, từ điện này sang điện khác, âm thầm nuôi dưỡng dục vọng ở từng tấc không gian tăm tối.
 
 Ngay cả cái chết cũng chẳng thể đe dọa làm những khao khát ấy giảm đi nửa phần...
 

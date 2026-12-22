@@ -71,7 +71,7 @@ Sắc mặt Phương Kính thì lại chẳng tốt đẹp gì, cậu ta cười
 
 “Viện phán đừng hỏi nữa, theo cha gia vào trong đi.” Phương Kính dẫn Mục Tân Lập vào trong, không nhìn Tào bỉnh bút nữa, nói: “Hôm qua người đã bị dằn vặt quá mức rồi, hôm nay chắc chắn sẽ đổ bệnh.”
 
-*
+***
 
 Phó Nguyên Thanh đã sốt.
 
@@ -233,7 +233,7 @@ Là đại gian hoạn tiếng xấu đồn xa.
 
 Tất thảy những thứ tốt đẹp chẳng qua cũng chỉ là phù dung sớm nở tối tàn, sẽ chẳng có ai buông tha cho y.
 
-*
+***
 
 Tiễn Tào Bán An đi rồi.
 
@@ -255,7 +255,7 @@ Những giờ phút y ghi nhớ, người đối diện sẽ dang rộng vòng t
 
 Thứ nhận được chính là hơi ấm quen thuộc duy nhất của y, trong ròng rã bao năm trời.
 
-*
+***
 
 Khi y tỉnh lại lần nữa, là bị người ta túm lấy cổ áo xốc lên, một bát chất lỏng ấm nóng đắng ngắt rót ngược vào miệng y.
 

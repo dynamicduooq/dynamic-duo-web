@@ -51,7 +51,7 @@ Chẳng biết bầu trời lại bắt đầu lất phất tuyết rơi từ l�
 
 Hắn nghe thấy tiểu thái giám gọi tên mình, bèn đứng dậy cùng mấy kẻ bị gọi tên bên cạnh, bước vào Thính Đào cư.
 
-*
+***
 
 Phó Nguyên Thanh đang đốt những mật báo Đông xưởng hôm nay gửi đến vào chậu than dưới chân. Bên ngoài màn lụa, Phương Kính lại dẫn thêm mấy người đi vào.
 

@@ -27,7 +27,7 @@ Nhìn màn hình laptop lâu khiến mắt hơi khô rát, anh nhắm chặt m�
 
 Cuộc sống hàng ngày của anh chẳng khác nhau là mấy, ngoài công việc thì hoạt động giải trí nhiều nhất là ăn uống với đồng nghiệp hoặc tham gia team-building, Thái Bác Minh - người rất thích thử những thứ mới lạ - từng chế giễu cuộc sống của anh còn đơn điệu hơn cả người già, nhưng Hạ Tranh chẳng thấy cuộc sống đơn giản có gì không tốt.
 
-Trong hơn hai mươi năm qua, để thoát khỏi quá khứ nghèo khó, đạt được chất lượng cuộc sống hiện tại, hầu như anh chưa từng có thời gian thực sự thuộc về bản thân. Mãi đến hai năm gần đây anh mới dần dần chậm bước lại để nếm trải ý nghĩa của hai chữ “nhàn nhã“. Công việc đã mang đến đủ thử thách và k\*ch th\*ch, tan làm về, anh rất thích sự yên bình trật tự khi ở một mình.
+Trong hơn hai mươi năm qua, để thoát khỏi quá khứ nghèo khó, đạt được chất lượng cuộc sống hiện tại, hầu như anh chưa từng có thời gian thực sự thuộc về bản thân. Mãi đến hai năm gần đây anh mới dần dần chậm bước lại để nếm trải ý nghĩa của hai chữ “nhàn nhã”. Công việc đã mang đến đủ thử thách và k\*ch th\*ch, tan làm về, anh rất thích sự yên bình trật tự khi ở một mình.
 
 Biến cố lớn nhất gần đây không gì ngoài Lâm Hướng Bắc.
 

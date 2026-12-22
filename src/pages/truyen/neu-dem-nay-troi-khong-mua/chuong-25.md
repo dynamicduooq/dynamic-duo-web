@@ -91,7 +91,7 @@ Chỉ là, cũng có những chuyện không được êm xuôi như thế.
 
 Colin, Hoàng Kính Nam và anh Đại Phi thay nhau nã bom điện thoại của cậu, không ngoài việc mắng cậu không biết điều, thậm chí nửa đêm Hoàng Kính Nam còn gửi cho cậu mấy đoạn ghi âm dài hàng chục giây, Lâm Hướng Bắc không mở ra nghe một tin nào, thẳng tay chặn cả hai người.
 
-Nhưng anh Đại Phi là người đòi nợ, Lâm Hướng Bắc thiếu tiền người ta nên không dám làm cao, chẳng qua cậu cũng không trả lời, bởi vì có thể trả tiền hay không, khi nào mới trả, đây thật sự không phải chuyện Lâm Hướng Bắc có thể quyết định đượ - bây giờ tính mạng và tài sản của cậu đều treo trên tay chủ nợ mới Hạ Tranh.
+Nhưng anh Đại Phi là người đòi nợ, Lâm Hướng Bắc thiếu tiền người ta nên không dám làm cao, chẳng qua cậu cũng không trả lời, bởi vì có thể trả tiền hay không, khi nào mới trả, đây thật sự không phải chuyện Lâm Hướng Bắc có thể quyết định được - bây giờ tính mạng và tài sản của cậu đều treo trên tay chủ nợ mới Hạ Tranh.
 
 Cậu căng thẳng, nhưng cũng âm thầm háo hức mong chờ.
 

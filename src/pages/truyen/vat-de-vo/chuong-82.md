@@ -96,7 +96,7 @@ Lạc Hải ngồi một mình ở băng ghế sau, nghiêng đầu lơ đãng n
 
 Cửa kính xe phản chiếu khuôn mặt Lạc Hải, cùng những vết trầy xước và bầm tím sưng tấy trên mặt anh. Biểu cảm của Eugene vài giờ trước lại hiện lên trong tâm trí, khiến Lạc Hải không kìm được bật cười khẽ.
 
--
+***
 
 "Không được, không thể được!" Eugene cao giọng: "Tôi không cho phép!"
 

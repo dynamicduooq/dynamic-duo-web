@@ -59,7 +59,7 @@ Phó Nguyên Thanh nhìn cánh cửa sổ tẩm cung, không đáp lại. Tuy Th
 
 Cuối cùng trở nên im lặng như tờ.
 
-*
+***
 
 Trực phòng của Ty Lễ giám vốn cách điện Dưỡng Tâm không xa, Phó Nguyên Thanh từ chối đi kiệu, một mạch đi bộ về.
 
@@ -123,7 +123,7 @@ Chỗ này của Ty Lễ giám hơi hẻo lánh một chút, nhưng đứng trư
 
 Trong ánh hừng đông mờ ảo, Phó Nguyên Thanh đứng nhìn một lát, chỉ cảm thấy cơn buồn ngủ ập đến, bèn đẩy cửa vào phòng, ngã đầu xuống sập, chìm vào giấc ngủ say.
 
-*
+***
 
 Lúc tỉnh lại, là vì khó thở mà tỉnh.
 

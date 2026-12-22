@@ -81,7 +81,7 @@ Canh Hôn Hiểu bị nàng chặn họng bằng một câu, lộ vẻ ỉu xìu
 
 Thế là đành thở dài một hơi, đi về phía hoàng thành.
 
-*
+***
 
 Sau khi vào cung, hắn đến Lục Khoa lang, viết xong tấu bản, rồi tìm Chưởng ty Thái giám Lục Khoa lang là Điền Hoằng.
 
@@ -135,7 +135,7 @@ Hắn thu hồi tầm mắt, thấy Phổ Dĩnh cũng đang nhíu mày nhìn Ph�
 
 Ánh mắt hai người vô tình chạm nhau, nhìn nhau một cái, Canh Hôn Hiểu cụp mắt xuống.
 
-*
+***
 
 Phó Nguyên Thanh nghe Lại Lập Quần trình bày, lại nhìn Thiếu đế nổi giận quở mắng.
 
@@ -193,7 +193,7 @@ Canh Hôn Hiểu ngẩn ra, ngoái lại nhìn y, chắp tay ngang ngực hành 
 
 “Vừa hay, ta cũng tiện đường, đi cùng đại nhân một đoạn.” Phó Nguyên Thanh nói.
 
-*
+***
 
 Hai người từ cửa Tôn Nghĩa đi ra hướng về phía Lục Khoa lang, đi được một đoạn, thị vệ xung quanh đã thưa thớt, Canh Hôn Hiểu không nhịn được hỏi y: “Phó chưởng ấn, hạ quan tự xét những năm qua đã dâng sớ tấu trình không ít tệ nạn của nội giám, những nội quan bị tống ngục vì tham ô thuế mỏ, thuế muối chẳng thiếu, cũng chưa từng kiêng nể ai trên triều đường. Không hiểu vì sao đại nhân lại nhắm trúng Canh Cầm tiến cung làm Hoàng hậu?”
 
@@ -225,7 +225,7 @@ Một lát sau hắn chắp tay đáp lễ: “Hạ quan chắc chắn sẽ ghi 
 
 Phó Nguyên Thanh mỉm cười bái tạ thêm lần nữa.
 
-*
+***
 
 Y nhìn theo bóng Canh Hôn Hiểu đi khuất, mới chậm rãi bước tới chỗ bóng râm dưới bậc thềm điện Hoa Cái, Phổ Dĩnh đã đứng đợi ở đó một lúc rồi.
 

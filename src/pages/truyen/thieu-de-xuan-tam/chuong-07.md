@@ -29,7 +29,7 @@ Trước khi ra khỏi cửa, hắn khẽ khêu sáng ngọn đèn ở tít góc
 
 Hắn đứng nhìn một lúc, sau đó mới đẩy cửa bước ra ngoài.
 
-*
+***
 
 Bức thư họa treo ở chính đường Thính Đào cư có vẻ đã lâu ngày, không tính là bắt mắt.
 
@@ -67,7 +67,7 @@ Trần Cảnh quay người bước về phía sương phòng hướng Bắc n�
 
 Hắn cầm lên lật xem mấy trang, quay đầu nhìn ra ngoài cửa sổ, gió tuyết lại càng thổi mạnh hơn.
 
-*
+***
 
 Khác với những đại đương [1] khác thường thích chạy ra ngoài cung, Phó Nguyên Thanh hiếm khi ngủ lại ở tư trạch, chỉ có những ngày mùa đông ra ngoài lúc quay về gặp khó khăn thì mới nán lại một đêm, sáng sớm hôm sau cũng sẽ về đại nội.
 

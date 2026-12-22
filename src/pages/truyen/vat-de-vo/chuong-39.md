@@ -100,7 +100,7 @@ Lạc Hải lẳng lặng mặc cho Eugene ôm mình, giơ hai tay lên, vuốt 
 
 Ánh mắt Lạc Hải dõi theo Alan, cho đến khi cô ta biến mất vào sâu trong lối đi bí mật, bức tường của cửa hàng kính mắt lại khôi phục trạng thái bình thường, anh mới nhắm mắt lại, đáp lời Eugene: "Ừ, không nuốt lời."
 
--
+***
 
 Sau khi về đến căn hộ, Eugene hệt như một đứa trẻ đang phấn khích, vừa vào cửa đã ôm đống gấu bông lao vào phòng ngủ, nghiên cứu xem con nào nên đặt ở chỗ nào.
 

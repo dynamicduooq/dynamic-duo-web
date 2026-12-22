@@ -55,7 +55,7 @@ Cậu ta vui vẻ mỉm cười, quay sang hỏi người bên cạnh: “Thuy�
 
 “Đi, qua đó xem thử.”
 
-*
+***
 
 Tiết thu trời tối rất nhanh, khi Phương Kính ngồi ghế khiêng ra khỏi cửa Tây Hoa, trời đã sẩm tối, ánh trăng từ từ lan tỏa. Mặt trời đã lặn khuất hẳn về tây, chỉ chừa lại chút ráng chiều, sao Trường Canh thoắt ẩn thoắt hiện trong những vệt sáng leo lét cuối ngày.
 
@@ -211,7 +211,7 @@ Lúc này, mặt trăng đã lên đến giữa trời, rọi sáng mặt hồ T
 
 Diều đèn giấy trên bầu trời bay thật cao, pháo hoa cũng đã bắn lên, điểm tô rực rỡ như gấm vóc trên bức màn đen của đêm tối.
 
-*
+***
 
 Trên thuyền rồng giữa hồ Thái Dịch, hai người ngồi cùng uống.
 

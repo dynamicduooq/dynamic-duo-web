@@ -134,7 +134,7 @@ Giá cả tuy có đắt hơn một chút, nhưng hoàn toàn nằm trong khả 
 
 Eugene ngẩn người, sau đó phá lên cười sằng sặc, nửa ngày trời vẫn không dừng lại được.
 
--
+***
 
 Lạc Hải mặc nguyên bộ vest mới đi thanh toán, lúc nhân viên thu ngân đang gói bộ quần áo cũ lại cho anh, Eugene bước tới, nắm lấy cổ tay anh: "Đợi đã."
 

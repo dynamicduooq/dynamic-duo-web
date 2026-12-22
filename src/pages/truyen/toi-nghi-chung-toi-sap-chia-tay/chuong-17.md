@@ -25,8 +25,7 @@ Năm 2008, chưa có Blued, cũng không có những ứng dụng hẹn hò đa 
 
 Lúc đó, em là người sáng lập tổ chức bảo vệ quyền bình đẳng cho người đồng tính ở trường đại học, ID là Bé Phúc Đáng Yêu*, có lẽ do Olympics còn chưa qua.
 
-*Chú thích*
-*(*) Bé Phúc là mascot của Olympics Bắc Kinh.*
+(\*) Bé Phúc là mascot của Olympics Bắc Kinh.
 
 Nói ra thật khó tin, thế giới rộng lớn thế, dù cộng đồng này có nhỏ đến mấy cũng phải tới hàng nghìn người, sao lại đưa em về tay tôi nhỉ. Vì vậy, sau chuyện này, tôi trở nên rất tin vào định mệnh. Tôi phải yêu em, đó là định mệnh.
 

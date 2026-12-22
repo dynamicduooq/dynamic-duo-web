@@ -63,7 +63,7 @@ Màn hình hiện lên popup: Bạn hài lòng với dịch vụ của Đại B�
 
 Nhìn thấy mấy chữ “Rất không hài lòng”, Lâm Hướng Bắc tức đến mức muốn bật dậy.
 
-Hạ Tranh ngủ nông, ôm Lâm Hướng Bắc cứ xoay qua xoay lại nên không ngủ ngon giấc được, lần thứ ba bị quấy rầy, chân mày không khỏi nhsu lại, thở dài: “Lại sao nữa?”
+Hạ Tranh ngủ nông, ôm Lâm Hướng Bắc cứ xoay qua xoay lại nên không ngủ ngon giấc được, lần thứ ba bị quấy rầy, chân mày không khỏi nhíu lại, thở dài: “Lại sao nữa?”
 
 Nheo mắt nhìn đồng hồ đeo tay, cách lúc chuông báo thức kêu chỉ còn năm phút, đầu óc anh mờ mịt, bực bội cắn nhẹ vào gáy mềm của Lâm Hướng Bắc.
 
@@ -147,7 +147,7 @@ Anh thà Lâm Hướng Bắc cứ nợ mãi, nợ cả đời, cứ như vậy m
 
 Gần giờ tan làm, Hạ Tranh mới nhận được tin nhắn của Lâm Hướng Bắc: “Dầu và muối trong nhà sắp hết rồi, tôi xuống dưới mua nhé.”
 
-Anh gõ bàn phím bắt chước cách nói của Lâm Hướng Bắc, đánh trong ô nhập văn bản hai chữ “Được nhé“, rồi lại xóa từng chữ một đi.
+Anh gõ bàn phím bắt chước cách nói của Lâm Hướng Bắc, đánh trong ô nhập văn bản hai chữ “Được nhé”, rồi lại xóa từng chữ một đi.
 
 Hai phút sau, Lâm Hướng Bắc đang chuẩn bị ra ngoài thì nhận được tin nhắn trả lời của Hạ Tranh, một chữ lạnh lùng: “Ừm.”
 

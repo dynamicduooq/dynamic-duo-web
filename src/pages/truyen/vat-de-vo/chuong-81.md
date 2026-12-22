@@ -80,7 +80,7 @@ Không ai biết, sau đêm nay, họ còn có thể có được những giây 
 
 Trái tim Eugene đập từng nhịp trong đau đớn, nhưng cũng giống như hàng ngàn ngày đêm trong mười lăm năm qua, hắn chẳng thể làm gì được. Điều duy nhất hắn có thể làm, chỉ là ôm chặt người yêu trong vòng tay hơn nữa, để kéo dài một giây phút này thành khoảnh khắc vĩnh hằng, ở nơi thẳm sâu trong tâm trí.
 
--
+***
 
 Hành động của phía Nantes nhanh hơn sức tưởng tượng của mọi người.
 

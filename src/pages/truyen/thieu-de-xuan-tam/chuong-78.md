@@ -27,7 +27,7 @@ Người đối diện sững sờ, rồi cười phá lên: “Ca, huynh gọi 
 
 Người nọ cười ngặt nghẽo, ngay cả ngồi cũng không vững, cười đến mức bò gục xuống đất.
 
-Triệu Húc cuối cùng cũng tỉnh táo lại, hắn ngồi dậy từ trên sập, nhìn rõ người vừa bị mình nhận nhầm là “A phụ“... Là một thiếu niên, toát ra vẻ quý phái trong trẻo, trên đầu đội một chiếc kim thiềm quan [1] hai bên cánh ve khẽ rung rinh, ở giữa nạm một viên ngọc bích xanh ngắt, vô cùng tinh xảo.
+Triệu Húc cuối cùng cũng tỉnh táo lại, hắn ngồi dậy từ trên sập, nhìn rõ người vừa bị mình nhận nhầm là “A phụ”... Là một thiếu niên, toát ra vẻ quý phái trong trẻo, trên đầu đội một chiếc kim thiềm quan [1] hai bên cánh ve khẽ rung rinh, ở giữa nạm một viên ngọc bích xanh ngắt, vô cùng tinh xảo.
 
 “Ngươi là người phương nào? Sao lại ở Thính Đào cư?” Triệu Húc chất vấn.
 
@@ -67,7 +67,7 @@ Giống như dáng vẻ của Triệu Cẩn thời thiếu niên mà hắn từn
 
 Vào khoảnh khắc này, Triệu Húc nhận ra mình đã mơ quay về một quá khứ, mà trong quá khứ ấy, Phó Nguyên Thanh vẫn là Phó tiểu công tử thời niên thiếu, còn Triệu Cẩn vẫn chưa lên ngôi Hoàng đế, chỉ là một vị Hoàng tử nhàn tản mà thôi.
 
-*
+***
 
 Suốt những năm qua, có chuyện gì mà Triệu Húc chưa từng thấy, gặp phải chuyện thế này, cũng không hề sốt ruột.
 
@@ -95,7 +95,7 @@ Dáng vẻ ngoan ngoãn kia, toát ra vài phần đáng yêu.
 
 Triệu Húc nhịn cười, xoa xoa đỉnh đầu Phó tiểu công tử: “Được.”
 
-*
+***
 
 Phó tiểu công tử mười sáu tuổi vẫn chỉ là một đứa trẻ, ngày Thất Tịch ở trong Thính Đào cư giăng đèn kết hoa, bánh trái vô số. Giải quyết xong vấn đề treo bức tranh ở đâu, đã chuyển tâm trí sang những chuyện khác.
 
@@ -165,7 +165,7 @@ Lần này Triệu Húc không nói gì thêm, chỉ bưng ly rượu cạnh tay
 
 Để cho trái tim người, không bị bất cứ người nào việc nào trói buộc, hóa thành một con bướm, thỏa chí tung cánh, nương gió vút cao, tiêu dao khát cầu giữa đất trời mênh mông.
 
-*
+***
 
 Khi Triệu Húc tỉnh lại lần nữa, trăng đã treo cao trên đỉnh trời, Phó Nguyên Thanh đang ngồi xếp bằng dưới ánh trăng, trên tay cầm một cuốn truyện diễn nghĩa dân gian, nương theo ánh trăng đọc rất chăm chú.
 

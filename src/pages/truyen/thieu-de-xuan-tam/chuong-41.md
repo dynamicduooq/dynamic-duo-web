@@ -95,7 +95,7 @@ Khổng Thượng lại vắt óc suy nghĩ một hồi, người của Đông x
 
 Hắn ta cảm thấy bóng dáng của người kia thân thuộc đến mức giống hệt một người. Càng nghĩ càng thấy giống, cuối cùng hoảng hốt toát mồ hôi lạnh ướt đẫm cả người.
 
-*
+***
 
 Tiểu viện nằm ở góc trong cùng của Đông xưởng, sát ngay chân tường thành hoàng cung, trong sân có một gian sương phòng, lại có chút suối chảy róc rách. Bài trí coi như thanh nhã.
 
@@ -147,7 +147,7 @@ Phó Nguyên Thanh hơi bất đắc dĩ, cuối cùng đành thở dài một h
 
 “Huynh cứ tự phạt ba ly đi.” Phó Nguyên Thanh nói, y quay sang bảo Trần Cảnh: “Ngươi bảo Phương Kính dọn rượu thức ăn lên đi, Phổ đại nhân bằng lòng ở lại Đông xưởng dùng bữa rồi.”
 
-*
+***
 
 Rượu là rượu mạnh.
 

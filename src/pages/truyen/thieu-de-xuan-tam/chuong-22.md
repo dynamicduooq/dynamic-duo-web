@@ -131,7 +131,7 @@ Thiếu đế vỗ tay vịn, trầm giọng quát: “Đều dừng lại làm 
 
 Cả đám người không dám ngó ngang ngó dọc nữa, chân tay lanh lẹ tiến thẳng về điện Dưỡng Tâm.
 
-*
+***
 
 Đến điện Dưỡng Tâm, vừa vào noãn các, Đức Bảo bèn thay y phục cho Thiếu đế.
 
@@ -157,7 +157,7 @@ Y suy nghĩ một chút, nhắc nhở: “Thần ở đây e là không tiện.�
 
 Đức Bảo đang trên đường tới Tây xưởng không hiểu sao lại hắt xì liên tục mấy cái.
 
-*
+***
 
 Từ trực phòng Ngự Mã giám đến điện Dưỡng Tâm xa hơn nhiều so với từ Ty Lễ giám đến, phải mất đến hai nén nhang, Đức Bảo đã lui ra, những người khác không dám hầu hạ bên trong, sợ rước họa vào thân, cũng tìm cớ lui ra ngoài hết.
 

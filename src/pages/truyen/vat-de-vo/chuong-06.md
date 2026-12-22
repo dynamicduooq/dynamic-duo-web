@@ -54,7 +54,7 @@ Eugene dõi theo bóng lưng anh, nhìn ánh trăng phủ lên bờ vai anh, bó
 
 Cho đến khi anh hòa mình vào màn đêm.
 
--
+***
 
 Hôm sau là một ngày đẹp trời, trời quang mây tạnh.
 
@@ -84,7 +84,7 @@ Lạc Hải nở một nụ cười ngắn ngủi với anh ta: "Tôi không d�
 
 Nói xong, Lạc Hải rời khỏi khu văn phòng.
 
--
+***
 
 Nhà tù đặc biệt được xây dựng ở một góc hẻo lánh, bức tường cao dày cộp gần như đảm bảo mọi ngóc ngách của nhà tù này đều không thấy ánh mặt trời.
 

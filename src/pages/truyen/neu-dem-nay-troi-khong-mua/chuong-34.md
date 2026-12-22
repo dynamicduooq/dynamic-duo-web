@@ -121,7 +121,7 @@ Lâm Hướng Bắc cắn một miếng da chết trên môi dưới, ấp úng 
 
 Hạ Tranh đặt vài món Quảng Đông nhạt, cất điện thoại đi, nói: “Sau này khi tôi hỏi gì, đừng trả lời kiểu mập mờ, có muốn không, có được không, nói thẳng ra, tôi...”
 
-Lời gốc là “Tôi muốn biết trong lòng cậu đang nghĩ gì“, sau khi chỉnh sửa lại, biến thành: “Tôi không muốn lãng phí thời gian đoán ý cậu.”
+Lời gốc là “Tôi muốn biết trong lòng cậu đang nghĩ gì”, sau khi chỉnh sửa lại, biến thành: “Tôi không muốn lãng phí thời gian đoán ý cậu.”
 
 Bây giờ Lâm Hướng Bắc đã biết nghề nghiệp của Hạ Tranh, cũng đã từng được nếm thử tài ăn nói của vị luật sư tài ba này, nhưng thái độ ra lệnh của Hạ Tranh vẫn khiến lòng cậu nhói lên như bị ong bắp cày đốt, cậu thành công cắn đứt miếng da chết ở môi dưới, vì dùng sức quá mạnh nên nếm được vị máu nhạt, mút rồi nuốt xuống, gật đầu với Hạ Tranh.
 

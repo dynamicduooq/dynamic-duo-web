@@ -29,7 +29,7 @@ Hạ Tranh rất hài lòng với cách nói này. Để khẳng định mối q
 
 Việc này không phải vì Hạ Tranh thích đeo trang sức, mà chỉ vì có một lần Lâm Hướng Bắc tiếp khách hàng đến tư vấn, đối phương ngỏ ý muốn xin phương thức liên lạc. Để thuận tiện cho công việc, Lâm Hướng Bắc đã đồng ý. Kết quả, sau vài lần trò chuyện, người nọ rõ ràng có ý đồ không trong sáng, còn muốn hẹn Lâm Hướng Bắc đi ăn riêng.
 
-Công việc chẳng đâu vào đâu mà còn rước lấy phiền phức, đeo nhẫn cưới sẽ tiện hơn nhiều, với thân phận “hoa đã có chủ“, nó sẽ tự động giúp cậu chắn bớt ong bướm bên ngoài. Ở một mức độ nào đó, điều này mang lại cảm giác an toàn cho Hạ Tranh, và ngược lại cũng vậy.
+Công việc chẳng đâu vào đâu mà còn rước lấy phiền phức, đeo nhẫn cưới sẽ tiện hơn nhiều, với thân phận “hoa đã có chủ”, nó sẽ tự động giúp cậu chắn bớt ong bướm bên ngoài. Ở một mức độ nào đó, điều này mang lại cảm giác an toàn cho Hạ Tranh, và ngược lại cũng vậy.
 
 Họ quyết định dọn nhà vào cuối tháng 5. Mọi món đồ gia dụng trong nhà đều do cả hai tự mình đến trung tâm nội thất chọn lựa, lớn như sofa, tủ quần áo, nhỏ như bát đĩa, tất cả đều qua tay hai người. Tuy mệt nhưng lại có một niềm vui ngọt ngào rất đặc biệt.
 

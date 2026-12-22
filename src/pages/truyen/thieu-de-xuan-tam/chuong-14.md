@@ -119,7 +119,7 @@ Lúc đi, Triệu Húc lại phân phó: “Thay trẫm truyền khẩu dụ cho
 
 Tuy không hiểu, nhưng hắn ta cũng không dám hỏi nhiều, ngoan ngoãn nhận việc, dự tính lát nữa sẽ sắp xếp một tên nô tài đáng tin cậy đi làm.
 
-*
+***
 
 Bệnh của Phó Nguyên Thanh ập đến rất nhanh, nhưng lúc khỏi lại chậm rãi vô cùng.
 

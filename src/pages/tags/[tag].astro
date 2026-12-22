@@ -1,70 +1,20 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { collectTags, getStories, tagKey, tagUrl } from '../../lib/stories';
 
-export async function getStaticPaths() {
-  const allPosts = Object.values(
-    import.meta.glob('../**/*.md', { eager: true })
-  ) as any[];
-
-const uniqueTags = [
-    ...new Set(
-      allPosts
-        .flatMap((p: any) => p.frontmatter?.tags || [])
-        .filter(Boolean)
-        .map(t => t.trim().toLowerCase()) // THÊM DÒNG NÀY: Xóa khoảng trắng và biến thành chữ thường hết
-    ),
-  ] as string[];
-  return uniqueTags.map((tag) => {
-    const filtered = allPosts.filter(
-      (p: any) =>
-        p.frontmatter?.tags?.includes(tag) &&
-        p.url &&
-        p.frontmatter?.chuong !== undefined &&
-        p.frontmatter?.chuong !== 0
-    );
-
-    const grouped: Record<string, any[]> = {};
-    
-    for (const p of filtered) {
-      // Logic gom nhóm tự động theo tên thư mục
-      const urlParts = p.url.split('/').filter(Boolean);
-      const truyenIdx = urlParts.indexOf('truyen');
-      const slug = truyenIdx !== -1 ? urlParts[truyenIdx + 1] : (p.frontmatter?.truyen_id || 'other');
-
-      if (!grouped[slug]) grouped[slug] = [];
-      grouped[slug].push(p);
-    }
-
-    for (const id in grouped) {
-      grouped[id].sort((a, b) => (a.frontmatter?.chuong ?? 999) - (b.frontmatter?.chuong ?? 999));
-    }
-
-    return { params: { tag }, props: { posts: filtered, grouped } };
-  });
+export function getStaticPaths() {
+  return [...collectTags().keys()].map((tag) => ({ params: { tag } }));
 }
 
-const { tag } = Astro.params;
-const { posts, grouped } = Astro.props as { posts: any[], grouped: Record<string, any[]> };
-
-// Dictionary mapping tên hiển thị của truyện
-const storyNames: Record<string, string> = {
-  'neu-dem-nay-troi-khong-mua': 'Nếu đêm nay trời không mưa',
-  'toi-nghi-chung-toi-sap-chia-tay': 'Tôi nghĩ chúng tôi sắp chia tay',
-  'quan-he-ban-cung-phong': 'Quan hệ bạn cùng phòng',
-  'ha-chay-dong-hoang': 'Hạ cháy đồng hoang',
-  'vat-de-vo': 'Vật dễ vỡ',
-  'thieu-de-xuan-tam': 'Thiếu đế xuân tâm',
-  
-  'ndntkm':  'Nếu đêm nay trời không mưa',
-  'tnctsct': 'Tôi nghĩ chúng tôi sắp chia tay',
-  'qhbcp':   'Quan hệ bạn cùng phòng',
-  'hcdh':    'Hạ cháy đồng hoang',
-  'vdv':     'Vật dễ vỡ',
-  'tdxt':    'Thiếu đế xuân tâm',
-};
-
-const allPosts2 = Object.values(import.meta.glob('../**/*.md', { eager: true })) as any[];
-const allTags = [...new Set(allPosts2.flatMap((p: any) => p.frontmatter?.tags || []).filter(Boolean))] as string[];
+const key = Astro.params.tag!;
+const labels = collectTags();
+const tag = labels.get(key) || key;
+const allTags = [...labels.values()];
+const has = (tags: string[] = []) => tags.some((t) => t && tagKey(t) === key);
+const groups = getStories()
+  .map((story) => ({ story, own: has(story.tags), chapters: has(story.tags) ? story.chapters : story.chapters.filter((c) => has(c.frontmatter.tags)) }))
+  .filter((g) => g.own || g.chapters.length > 0);
+const count = groups.reduce((n, g) => n + g.chapters.length, 0);
 ---
 
 <Layout frontmatter={{ title: `#${tag}`, description: `Danh sách chương thuộc thể loại #${tag} — dynamic duo` }}>
@@ -110,23 +60,23 @@ const allTags = [...new Set(allPosts2.flatMap((p: any) => p.frontmatter?.tags ||
 
     <div class="tag-hero">
       <div class="tag-hero-badge">🏷️ {tag}</div>
-      <div class="tag-count">{posts.length} chương thuộc thể loại này</div>
+      <div class="tag-count">{groups.length} truyện · {count} chương thuộc thể loại này</div>
     </div>
 
-    {posts.length === 0 && (
-      <div class="empty">𓆝 Chưa có chương nào thuộc thể loại này.</div>
+    {groups.length === 0 && (
+      <div class="empty">𓆝 Chưa có truyện nào thuộc thể loại này.</div>
     )}
 
-    {Object.entries(grouped).map(([id, chaps]) => (
+    {groups.map(({ story, chapters }) => (
       <div class="group-block">
         <div class="group-hd">
-          📖 {storyNames[id] || id.replace(/-/g, ' ')} — {(chaps as any[]).length} chương
+          📖 <a href={story.url}>{story.title}</a> — {chapters.length} chương
         </div>
         <div class="chap-list">
-          {(chaps as any[]).map((p: any) => (
+          {chapters.map((p) => (
             <a href={p.url} class="chap-row">
-              <span class="chap-num">C{p.frontmatter?.chuong}</span>
-              <span class="chap-name">{p.frontmatter?.title || `Chương ${p.frontmatter?.chuong}`}</span>
+              <span class="chap-num">C{p.frontmatter.chuong}</span>
+              <span class="chap-name">{p.frontmatter.title || `Chương ${p.frontmatter.chuong}`}</span>
               <span class="chap-arrow">→</span>
             </a>
           ))}
@@ -137,8 +87,8 @@ const allTags = [...new Set(allPosts2.flatMap((p: any) => p.frontmatter?.tags ||
     <div class="other-tags-section">
       <div class="other-tags-label">Tags khác</div>
       <div class="other-tags-row">
-        {allTags.map((t: string) => (
-          <a href={`/dynamic-duo-web/tags/${encodeURIComponent(t)}/`} class={`other-tag-link${t === tag ? ' cur' : ''}`}>#{t}</a>
+        {allTags.map((t) => (
+          <a href={tagUrl(t)} class={`other-tag-link${tagKey(t) === key ? ' cur' : ''}`}>#{t}</a>
         ))}
       </div>
     </div>

@@ -1,5 +1,6 @@
 ---
 import settings from '../data/settings.json';
+import { getStories, tagUrl } from '../lib/stories';
 const { frontmatter } = Astro.props;
 
 const currentPath = Astro.url?.pathname ?? '';
@@ -7,44 +8,10 @@ const isNovelPage = frontmatter?.chuong !== undefined && frontmatter?.chuong !==
 const isHome = Astro.props.isHome === true || frontmatter?.isHome === true;
 const currentTruyenId = frontmatter?.truyen_id;
 
-const allPosts = Object.values(import.meta.glob('../pages/**/*.md', { eager: true })) as any[];
-const storyFolders = Object.keys(import.meta.glob('../pages/truyen/*/index.astro'));
-
-const slugs = [...new Set([
-  ...allPosts.map(p => {
-    const parts = (p.url || "").split('/').filter(Boolean);
-    const idx = parts.indexOf('truyen');
-    return idx !== -1 ? parts[idx + 1] : null; 
-  }),
-  ...storyFolders.map(path => {
-    const parts = path.split('/');
-    const idx = parts.indexOf('truyen');
-    return idx !== -1 ? parts[idx + 1] : null;
-  })
-])].filter(Boolean) as string[];
-
-const navStories = slugs.map(slug => {
-  const storyChaps = allPosts.filter(p => p.url?.includes(`/truyen/${slug}/`));
-  const infoFile = storyChaps.find(c => c.frontmatter?.truyen_name) || storyChaps[0];
-  const fm = infoFile?.frontmatter || {};
-
-  const chapCount = storyChaps.filter(c => c.frontmatter?.chuong && c.frontmatter.chuong !== 0).length;
-  const tongSoChuong = parseInt(fm.tong_so_chuong) || 0;
-  
-  const isCompleted = tongSoChuong > 0 && chapCount >= tongSoChuong;
-  const isOngoing = chapCount > 0 && !isCompleted;
-  const isUpcoming = chapCount === 0;
-
-  return {
-    title: fm.truyen_name || slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
-    url: `/dynamic-duo-web/truyen/${slug}/`,
-    isCompleted, isOngoing, isUpcoming
-  };
-});
-
-const navDuoiNuoc = navStories.filter(s => s.isOngoing);
-const navTrenBan = navStories.filter(s => s.isCompleted);
-const navTrenTroi = navStories.filter(s => s.isUpcoming);
+const navStories = getStories();
+const navDuoiNuoc = navStories.filter((s) => s.state === 'ongoing');
+const navTrenBan = navStories.filter((s) => s.state === 'completed');
+const navTrenTroi = navStories.filter((s) => s.state === 'upcoming');
 
 const curPathNorm = currentPath.replace(/\/$/, '').replace(/\/index$/, '');
 const currentFolder = curPathNorm.substring(0, curPathNorm.lastIndexOf('/')) || '/';
@@ -54,16 +21,11 @@ let prevChap: any = null;
 let nextChap: any = null;
 
 if (isNovelPage) {
-  chapters = allPosts
-    .filter((p: any) => {
-      const pUrl = (p.url || '').replace(/\/$/, '').replace(/\/index$/, '');
-      return pUrl.substring(0, pUrl.lastIndexOf('/')) === currentFolder && p.frontmatter?.chuong;
-    })
-    .sort((a: any, b: any) => Number(a.frontmatter.chuong) - Number(b.frontmatter.chuong));
+  chapters = navStories.find((s) => currentFolder.endsWith(`/truyen/${s.slug}`))?.chapters ?? [];
 
   const idx = chapters.findIndex((c: any) => (c.url || '').replace(/\/$/, '').replace(/\/index$/, '') === curPathNorm);
   if (idx > 0) prevChap = chapters[idx - 1];
-  if (idx < chapters.length - 1) nextChap = chapters[idx + 1];
+  if (idx !== -1 && idx < chapters.length - 1) nextChap = chapters[idx + 1];
 }
 ---
 <!DOCTYPE html>
@@ -639,7 +601,7 @@ if (isNovelPage) {
 <div class="page-wrapper" data-truyen-id={currentTruyenId}>
   {frontmatter?.tags && frontmatter.tags.length > 0 && (
     <div class="tags-container">
-      {frontmatter.tags.map((tag: string) => (<a href={`/dynamic-duo-web/tags/${encodeURIComponent(tag.trim().toLowerCase())}/`} class="tag-badge"># {tag.trim()}</a>))}
+      {frontmatter.tags.map((tag: string) => (<a href={tagUrl(tag)} class="tag-badge"># {tag.trim()}</a>))}
     </div>
   )}
 

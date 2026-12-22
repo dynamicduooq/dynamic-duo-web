@@ -1,4 +1,5 @@
 ---
+layout: ../../../layouts/Layout.astro
 title: "Chương 14"
 truyen_id: "ndntkm"
 chuong: 14

@@ -1,49 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { getStories } from '../../lib/stories';
 
-// 1. Quét toàn bộ file .md và các thư mục truyện (để lấy cả những truyện chưa có file chương nào)
-const allChaps = Object.values(import.meta.glob('../truyen/**/*.md', { eager: true })) as any[];
-const storyFolders = Object.keys(import.meta.glob('../truyen/*/index.astro'));
-
-// 2. Lấy danh sách slug duy nhất
-const slugs = [...new Set([
-  ...allChaps.map(p => {
-    const parts = (p.url || "").split('/').filter(Boolean);
-    const idx = parts.indexOf('truyen');
-    return idx !== -1 ? parts[idx + 1] : null;
-  }),
-  ...storyFolders.map(path => {
-    const parts = path.split('/');
-    const idx = parts.indexOf('truyen');
-    return idx !== -1 ? parts[idx + 1] : null;
-  })
-])].filter(Boolean) as string[];
-
-// 3. Gom dữ liệu và tính toán số chương
-const storiesData = slugs.map(slug => {
-  const storyChaps = allChaps.filter(p => p.url?.includes(`/truyen/${slug}/`));
-  const infoFile = storyChaps.find(c => c.frontmatter?.truyen_name) || storyChaps[0];
-  const fm = infoFile?.frontmatter || {};
-  
-  // Đếm chương chuẩn (Chỉ tính từ chương 1 trở đi)
-  const chapCount = storyChaps.filter(c => {
-    const cNum = Number(c.frontmatter?.chuong);
-    return !isNaN(cNum) && cNum > 0;
-  }).length;
-
-  return { 
-    title: fm.truyen_name || slug.replace(/-/g, ' '),
-    author: fm.author || 'Ẩn danh',
-    cover: fm.cover || `/dynamic-duo-web/images/bia${slug.replace(/-/g, '')}.png`,
-    tags: fm.tags || [],
-    desc: fm.description || 'Dự án đang trong quá trình chuẩn bị.',
-    chapCount,
-    url: `/dynamic-duo-web/truyen/${slug}/`
-  };
-});
-
-// 4. Lọc: Chỉ lấy những truyện chưa có chương nào (chapCount = 0)
-const caTrenTroiList = storiesData.filter(s => s.chapCount === 0);
+const caTrenTroiList = getStories().filter((s) => s.state === 'upcoming');
 ---
 
 <Layout frontmatter={{ title: 'Cá trên trời' }}>
@@ -135,7 +94,7 @@ const caTrenTroiList = storiesData.filter(s => s.chapCount === 0);
             <span class="story-badge">🌤️ Sắp đào</span>
             <h2 class="story-title">{s.title}</h2>
             <p class="story-author">Tác giả: {s.author}</p>
-            {s.desc && <p class="story-desc">{s.desc}</p>}
+            {s.description && <p class="story-desc">{s.description}</p>}
             <div class="story-tags">
               {s.tags.map((t: string) => <span class="story-tag"># {t}</span>)}
             </div>

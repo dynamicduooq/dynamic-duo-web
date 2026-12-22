@@ -1,7 +1,7 @@
 ---
 layout: "../../../layouts/Layout.astro"
 title: "Chương 1"
-truyen_id: "tnctst"
+truyen_id: "tnctsct"
 author: Hạ Nhất Thiên
 truyen_name: Tôi nghĩ chúng tôi sắp chia tay
 chuong: 1

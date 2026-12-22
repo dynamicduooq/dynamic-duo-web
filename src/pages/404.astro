@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import StoryCard from '../components/StoryCard.astro';
+import StoryData from '../components/StoryData.astro';
+import { getStories } from '../lib/stories';
+---
+<Layout frontmatter={{ title: 'Không tìm thấy trang' }}>
+  <StoryData />
+  <div class="page-hero">
+    <span class="page-emoji">🐡</span>
+    <h1 class="page-title">Cá bơi lạc rồi!</h1>
+    <p class="page-sub">Trang này không tồn tại, hoặc chương đã được đổi chỗ.</p>
+    <p><a class="sc-link" href="/dynamic-duo-web/">← Về trang chủ</a></p>
+  </div>
+  <div class="stories-grid">{getStories().map((story) => <StoryCard story={story} />)}</div>
+</Layout>
+<script>import '../scripts/reader/shelf.js';</script>

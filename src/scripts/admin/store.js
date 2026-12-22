@@ -59,7 +59,7 @@ export async function save(message, files, expect) {
 // Chuyển chương giữa "đã đăng" và "nháp": file nháp nằm ngoài thư mục web nên không ai mở được trên trang.
 export function moveChapter(c, toDraft) {
   const path = (toDraft ? draftPath : livePath)(c.slug, c.file);
-  const files = [{ path, text: buildChapter(c.text, { draft: toDraft }, c.body) }];
+  const files = [{ path, text: buildChapter(c.text, { draft: toDraft, publish_at: undefined }, c.body) }];
   if (path !== c.path) files.push({ path: c.path, remove: true });
   return files;
 }

@@ -10,12 +10,12 @@ export function parseChapter(text) {
   return { meta, body: (m ? text.slice(m[0].length) : text).replace(/^\s*\n/, '').trimEnd() };
 }
 
-// Ghi đè các trường trong `changes`, giữ nguyên mọi trường khác của chương cũ.
+// Ghi đè các trường trong `changes` (undefined = xóa trường đó), giữ nguyên mọi trường khác của chương cũ.
 export function buildChapter(oldText, changes, body) {
   const m = oldText && FM.exec(oldText);
   const doc = m ? parseDocument(m[1]) : new Document({});
   if (!doc.contents) doc.contents = doc.createNode({});
-  for (const [k, v] of Object.entries(changes)) doc.set(k, doc.createNode(v));
+  for (const [k, v] of Object.entries(changes)) { if (v === undefined) doc.delete(k); else doc.set(k, doc.createNode(v)); }
   if (!doc.has('layout')) doc.set('layout', '../../../layouts/Layout.astro');
   return `---\n${doc.toString({ lineWidth: 0 }).trim()}\n---\n\n${body.trim()}\n`;
 }

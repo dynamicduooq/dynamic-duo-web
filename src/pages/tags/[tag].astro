@@ -1,5 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import StoryData from '../../components/StoryData.astro';
 import { collectTags, getStories, tagKey, tagUrl } from '../../lib/stories';
 
 export function getStaticPaths() {
@@ -12,23 +14,24 @@ const tag = labels.get(key) || key;
 const allTags = [...labels.values()];
 const has = (tags: string[] = []) => tags.some((t) => t && tagKey(t) === key);
 const groups = getStories()
-  .map((story) => ({ story, own: has(story.tags), chapters: has(story.tags) ? story.chapters : story.chapters.filter((c) => has(c.frontmatter.tags)) }))
+  // Tag của cả truyện thì chỉ cần thẻ truyện. Chỉ liệt kê chương khi tag được gắn riêng cho chương đó.
+  .map((story) => ({ story, own: has(story.tags), chapters: has(story.tags) ? [] : story.chapters.filter((c) => has(c.frontmatter.tags)) }))
   .filter((g) => g.own || g.chapters.length > 0);
-const count = groups.reduce((n, g) => n + g.chapters.length, 0);
+const own = groups.filter((g) => g.own), byChapter = groups.filter((g) => !g.own);
 ---
 
-<Layout frontmatter={{ title: `#${tag}`, description: `Danh sách chương thuộc thể loại #${tag} — dynamic duo` }}>
-  <style>
+<Layout frontmatter={{ title: `#${tag}`, description: `Truyện thuộc thể loại #${tag} — dynamic duo` }}>
+  <style is:global>
     .tag-page { max-width: 760px; margin: 0 auto; padding: 0 12px; }
     .back-link { display: inline-flex; align-items: center; gap: 5px; font-size: .8rem; color: var(--sky); margin-bottom: 20px; transition: var(--t); }
     .back-link:hover { text-decoration: underline; }
     
     .tag-hero { text-align: center; margin-bottom: 32px; }
-    .tag-hero-badge { display: inline-block; padding: 8px 24px; background: var(--sky-pale); border: 2px solid var(--sky-light); border-radius: var(--r-pill); font-size: 1.1rem; color: var(--sky-dark); font-family: 'Merriweather', serif; margin-bottom: 10px; }
+    .tag-hero-badge { display: inline-block; padding: 8px 24px; background: var(--sky-pale); border: 2px solid var(--sky-light); border-radius: var(--r-pill); font-size: 1.1rem; color: var(--sky-dark); font-family: 'Merriweather',Ca,serif; margin-bottom: 10px; }
     .tag-count { font-size: .84rem; color: var(--text-dim); }
     
     .group-block { margin-bottom: 28px; }
-    .group-hd { font-family: 'Literata', serif; font-size: .9rem; font-weight: 600; color: var(--sky-dark); padding: 9px 14px; background: var(--sky-pale); border-radius: var(--r-sm); margin-bottom: 4px; border-left: 3px solid var(--sky); text-transform: capitalize; }
+    .group-hd { font-family: 'Literata',Ca,serif; font-size: .9rem; font-weight: 600; color: var(--sky-dark); padding: 9px 14px; background: var(--sky-pale); border-radius: var(--r-sm); margin-bottom: 4px; border-left: 3px solid var(--sky); text-transform: capitalize; }
     [data-theme="dark"] .group-hd { background: rgba(42,90,122,.25); color: #7dd3fc; border-left-color: #7dd3fc; }
     
     .chap-list { border: 1px solid rgba(186,230,253,.4); border-radius: var(--r-md); overflow: hidden; }
@@ -39,7 +42,7 @@ const count = groups.reduce((n, g) => n + g.chapters.length, 0);
     .chap-row:last-child { border-bottom: none; }
     .chap-row:hover { background: var(--sky-pale); color: var(--sky); }
     
-    .chap-num { font-size: .68rem; color: var(--text-dim); width: 34px; flex-shrink: 0; font-family: monospace; text-align: right; }
+    .chap-num { font-size: .74rem; color: var(--text-dim); width: 34px; flex-shrink: 0; font-family: monospace; text-align: right; }
     .chap-name { font-size: .88rem; flex: 1; }
     .chap-arrow { font-size: .8rem; color: var(--sky); flex-shrink: 0; opacity: 0; transition: opacity .15s; }
     .chap-row:hover .chap-arrow { opacity: 1; }
@@ -47,7 +50,7 @@ const count = groups.reduce((n, g) => n + g.chapters.length, 0);
     .empty { text-align: center; padding: 48px 20px; color: var(--text-dim); font-style: italic; font-size: .9rem; }
     
     .other-tags-section { margin-top: 40px; padding-top: 24px; border-top: 1px dashed var(--sky-light); }
-    .other-tags-label { font-size: .68rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 10px; }
+    .other-tags-label { font-size: .74rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 10px; }
     .other-tags-row { display: flex; flex-wrap: wrap; gap: 6px; }
     .other-tag-link { padding: 4px 13px; border: 1.5px solid var(--sky-light); border-radius: var(--r-pill); font-size: .76rem; color: var(--sky); transition: var(--t); }
     .other-tag-link.cur { background: var(--sky); color: #fff; border-color: var(--sky); }
@@ -55,19 +58,22 @@ const count = groups.reduce((n, g) => n + g.chapters.length, 0);
     [data-theme="dark"] .other-tag-link.cur { background:#1e4a6a; color:#F3F9FF; border-color:#1e4a6a; }
   </style>
 
+  <StoryData />
   <div class="tag-page">
     <a href="/dynamic-duo-web/" class="back-link">← Trang chủ</a>
 
     <div class="tag-hero">
       <div class="tag-hero-badge">🏷️ {tag}</div>
-      <div class="tag-count">{groups.length} truyện · {count} chương thuộc thể loại này</div>
+      <div class="tag-count">{groups.length} truyện thuộc thể loại này</div>
     </div>
 
     {groups.length === 0 && (
       <div class="empty">𓆝 Chưa có truyện nào thuộc thể loại này.</div>
     )}
 
-    {groups.map(({ story, chapters }) => (
+    <div class="stories-grid">{own.map(({ story }) => <StoryCard story={story} desc />)}</div>
+
+    {byChapter.map(({ story, chapters }) => (
       <div class="group-block">
         <div class="group-hd">
           📖 <a href={story.url}>{story.title}</a> — {chapters.length} chương
@@ -94,3 +100,4 @@ const count = groups.reduce((n, g) => n + g.chapters.length, 0);
     </div>
   </div>
 </Layout>
+<script>import '../../scripts/reader/shelf.js';</script>

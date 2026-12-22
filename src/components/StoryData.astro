@@ -1,0 +1,10 @@
+---
+// Danh sách chương rút gọn để trình duyệt biết "đọc tiếp" ở đâu và truyện có chương mới hay không.
+import { getStories } from '../lib/stories';
+import { img } from '../lib/images';
+const data = Object.fromEntries(getStories().map((s) => [s.slug, {
+  title: s.title, url: s.url, cover: img(s.cover, 160),
+  chapters: s.chapters.map((c) => [Number(c.frontmatter.chuong), c.url.replace(/\/$/, '').split('/').pop()]),
+}]));
+---
+<script type="application/json" id="dd-stories" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />

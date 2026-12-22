@@ -114,6 +114,16 @@ export async function commit(message, files, expect = {}) {
   }
 }
 
+// Các lần sửa gần đây của một file, mới nhất trước.
+export async function history(path) {
+  const list = await repo(`/commits?path=${encodeURIComponent(path)}&sha=${BRANCH}&per_page=30`);
+  return list.map((c) => ({ sha: c.sha, message: c.commit.message.split('\n')[0], date: c.commit.author.date }));
+}
+export async function fileAt(path, ref) {
+  const f = await repo(`/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${ref}`);
+  return f.content ? new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g, '')), (c) => c.charCodeAt(0))) : readBlob(f.sha);
+}
+
 // Trạng thái đăng web của một commit: 'waiting' | 'done' | 'failed' | 'replaced'
 export async function deployState(sha) {
   const { workflow_runs: runs } = await repo(`/actions/runs?head_sha=${sha}&per_page=1`);

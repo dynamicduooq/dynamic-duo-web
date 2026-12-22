@@ -1,7 +1,7 @@
 // Tổng quan, danh sách truyện, thông tin truyện và danh sách chương.
 import { $, $$, SITE, busy, confirmBox, fmtDate, html, mount, on, searchKey, slugify, splitTags, toast, wordCount } from './util.js';
 import { DRAFT_DIR, LIVE_DIR, chaptersOf, draftPath, findStory, infoPath, livePath, moveChapter, save, store, toJson } from './store.js';
-import { missingNumbers } from './chapters.js';
+import { checkChapters, formatRange, missingNumbers } from './chapters.js';
 import { shrinkImage } from './importers.js';
 import { go, reload, setDirty } from './router.js';
 
@@ -51,7 +51,7 @@ export function storyTabs(s, active) {
   return html`<a class="back" href="#/truyen">← Tất cả truyện</a>
     <header class="head"><div><h1>${s.title}</h1><p>${STATE[s.state]} · ${s.live}/${s.total || '??'} chương đã đăng</p></div>
       <a class="btn" href="${SITE}/truyen/${s.slug}/" target="_blank" rel="noopener">Xem trên web ↗</a></header>
-    <nav class="tabs">${tab('chaps', `#/truyen/${s.slug}`, 'Chương')}${tab('info', `#/truyen/${s.slug}/thong-tin`, 'Thông tin truyện')}</nav>`;
+    <nav class="tabs">${tab('chaps', `#/truyen/${s.slug}`, 'Chương')}${tab('info', `#/truyen/${s.slug}/thong-tin`, 'Thông tin truyện')}${tab('check', `#/truyen/${s.slug}/kiem-tra`, 'Kiểm tra lỗi')}</nav>`;
 }
 
 export function storyForm(el, slug) {
@@ -142,14 +142,14 @@ export async function chapterList(el, slug) {
   const miss = missingNumbers(all.map((c) => c.num));
   const dup = [...new Set(all.map((c) => c.num).filter((n, k, a) => a.indexOf(n) !== k))];
   mount(el, html`${storyTabs(s, 'chaps')}
-    <div class="row"><a class="btn primary" href="#/truyen/${slug}/soan/+moi">✍️ Viết chương mới</a><a class="btn" href="#/nhap/${slug}">📥 Nhập nhiều chương</a></div>
+    <div class="row"><a class="btn primary" href="#/truyen/${slug}/soan/+moi">✍️ Viết chương mới</a><a class="btn" href="#/nhap/${slug}">📥 Nhập nhiều chương</a>${all.length > 1 && html`<form class="row range"><label>Sửa cùng lúc chương <input name="r" placeholder="vd: ${all[0].num}-${all[Math.min(9, all.length - 1)].num}" aria-label="Các chương cần sửa cùng lúc" required></label><button class="btn">✏️ Mở</button></form>`}</div>
     ${miss.length > 0 && html`<p class="note">Đang thiếu chương: ${miss.slice(0, 20).join(', ')}${miss.length > 20 && '…'}</p>`}
     ${dup.length > 0 && html`<p class="note">Trùng số chương: ${dup.join(', ')}</p>`}
     <div class="row filters"><input class="search" type="search" placeholder="🔍 Tìm số hoặc tên chương…" aria-label="Tìm chương">
       <select aria-label="Lọc trạng thái"><option value="all">Tất cả (${all.length})</option><option value="live">Đã đăng (${all.filter((c) => !c.draft).length})</option><option value="draft">Nháp (${all.filter((c) => c.draft).length})</option></select>
       <button class="btn" data-sort>⇅ Đảo thứ tự</button></div>
     <div class="card list chaps"></div>
-    <div class="bulkbar" hidden><b></b><button class="btn sm" data-bulk="live">Đăng lên web</button><button class="btn sm" data-bulk="draft">Chuyển về nháp</button><button class="btn sm danger" data-bulk="del">Xóa</button></div>`);
+    <div class="bulkbar" hidden><b></b><button class="btn sm" data-together>✏️ Sửa cùng lúc</button><button class="btn sm" data-bulk="live">Đăng lên web</button><button class="btn sm" data-bulk="draft">Chuyển về nháp</button><button class="btn sm danger" data-bulk="del">Xóa</button></div>`);
   $('select', el).value = view.filter;
 
   const shown = () => all.filter((c) => (view.filter === 'all' || c.draft === (view.filter === 'draft')) && (!view.q || String(c.num) === view.q.trim() || searchKey(c.title).includes(searchKey(view.q))));
@@ -168,6 +168,9 @@ export async function chapterList(el, slug) {
   $('select', el).onchange = (e) => { view.filter = e.target.value; draw(); };
   $('[data-sort]', el).onclick = () => { view.desc = !view.desc; draw(); };
   on($('.chaps', el), 'change', 'input', (_, b) => { if (b.matches('.pickall')) $$('.pick', el).forEach((x) => { x.checked = b.checked; }); syncBar(); });
+  const range = $('.range', el);
+  if (range) range.onsubmit = (e) => { e.preventDefault(); go(`/truyen/${slug}/nhieu/${range.r.value.trim().replace(/\s*([-–,;])\s*/g, '$1')}`); };
+  $('[data-together]', el).onclick = () => go(`/truyen/${slug}/nhieu/${formatRange(picked().map((c) => c.num))}`);
   on(el, 'click', '[data-bulk]', async (_, b) => {
     const list = picked(), kind = b.dataset.bulk;
     const change = kind === 'del' ? list : list.filter((c) => c.draft !== (kind === 'draft'));
@@ -185,4 +188,18 @@ export async function chapterList(el, slug) {
     });
   });
   draw();
+}
+
+export async function checkStory(el, slug) {
+  const s = findStory(slug);
+  if (!s) return mount(el, html`<p class="empty">Không có truyện này.</p>`);
+  mount(el, html`${storyTabs(s, 'check')}<p class="loading">Đang đọc từng chương…</p>`);
+  const all = await chaptersOf(slug);
+  if (!el.isConnected) return;
+  const bad = checkChapters(all);
+  mount(el, html`${storyTabs(s, 'check')}
+    ${bad.length ? html`<div class="row"><p class="grow">Tìm thấy <b>${bad.length}</b> chương cần xem lại trong ${all.length} chương.</p><a class="btn primary" href="#/truyen/${slug}/nhieu/${formatRange(bad.map((x) => x.chapter.num))}">✏️ Sửa cùng lúc ${bad.length} chương này</a></div>
+      <div class="card list issues">${bad.map(({ chapter: c, problems }) => html`<div class="chap"><b class="num">${c.num}</b><a class="grow" href="#/truyen/${slug}/soan/${c.file}">${c.title}${problems.map((p) => html`<small class="amber">• ${p}</small>`)}</a></div>`)}</div>`
+      : html`<p class="empty">${all.length ? `Đã xem ${all.length} chương, không thấy lỗi thường gặp nào 𓆝` : 'Truyện chưa có chương nào.'}</p>`}
+    <p class="dim">Máy chỉ tìm được lỗi thường gặp: sót rác WordPress, sai số chương, trùng nội dung, chương quá ngắn, lỗi định dạng. Lỗi chính tả và nội dung vẫn cần bạn đọc lại.</p>`);
 }

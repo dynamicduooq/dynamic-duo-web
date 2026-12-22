@@ -43,8 +43,8 @@ if (isNovelPage) {
 
   <script type="module">
     import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
-    import { getDatabase, ref, push, onValue, remove, update, get, goOffline, goOnline, query, limitToLast } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';    
-    import { getAuth, signInWithPopup, GoogleAuthProvider, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+    import { getDatabase, ref, push, onValue, remove, update, get, goOffline, goOnline, query, limitToLast, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';    
+    import { getAuth, signInWithPopup, signInAnonymously, GoogleAuthProvider, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
     
     const firebaseConfig = {
       apiKey: "AIzaSyBkuHIU0qdS-zNeUFGN7keNGGbAMXvilD0",
@@ -64,7 +64,50 @@ if (isNovelPage) {
       auth = getAuth(app);
     } catch(e) { console.warn('[DD] Firebase init failed:', e.message); }
 
-    window.__ddFirebase = { db, auth, ref, push, onValue, remove, update, get, goOffline, goOnline, query, limitToLast, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged, ADMIN_EMAIL };
+    // Mã ẩn danh của độc giả, chỉ xin khi họ gửi bài lần đầu. Nhờ nó Firebase biết ai được tự xóa bài của mình.
+    // Nếu Firebase chưa bật đăng nhập ẩn danh thì vẫn gửi được, chỉ là không tự xóa được.
+    let guest;
+    const uid = () => (auth.currentUser ? Promise.resolve(auth.currentUser.uid)
+      : guest ??= signInAnonymously(auth).then(r => r.user.uid, e => { console.warn('[DD] Chưa bật đăng nhập ẩn danh:', e.code); return null; }));
+
+    // Hộp thư riêng dùng mã bí mật nằm trên máy độc giả, không bao giờ xuất hiện trong bình luận hay lượt tim.
+    const inbox = () => {
+      let k = localStorage.getItem('dd_inbox');
+      if (!/^[0-9a-f]{40}$/.test(k || '')) {
+        k = [...crypto.getRandomValues(new Uint8Array(20))].map(b => b.toString(16).padStart(2, '0')).join('');
+        localStorage.setItem('dd_inbox', k);
+      }
+      return `private_messages/${k}`;
+    };
+    const desc = (snap, size) => {
+      const list = Object.entries(snap.val() || {}).map(([id, v]) => ({ ...v, id })).sort((a, b) => (a.id < b.id ? 1 : -1));
+      return [list.slice(0, size), list.length > size];
+    };
+    const helpers = {
+      inbox,
+      mine: v => !!v.uid && v.uid === auth?.currentUser?.uid,
+      post: async (path, { name, text, ...more }) => {
+        await auth.authStateReady();
+        const id = await uid(), admin = window.__ddIsAdmin === true;
+        const item = { name: admin ? 'dynamic duo 𓆝' : (name || 'Khách'), text, ts: serverTimestamp(), isAdmin: admin, ...more };
+        if (id) item.uid = id;
+        for (const k in item) if (item[k] == null) delete item[k];
+        return push(ref(db, path), item);
+      },
+      // Theo dõi `size` mục mới nhất: cb(danh sách mới nhất trước, còn mục cũ hơn không)
+      latest: (path, size, cb, fail) => onValue(query(ref(db, path), limitToLast(size + 1)), s => cb(...desc(s, size)), fail),
+      count: async (path, size) => { const [list, more] = desc(await get(query(ref(db, path), limitToLast(size + 1))), size); return [list.length, more]; },
+      // Chỉ lấy tên các nhánh con, không tải nội dung. Nếu không được thì mới đọc cả nhánh.
+      keys: async path => {
+        try {
+          const r = await fetch(`${firebaseConfig.databaseURL}/${path}.json?shallow=true`);
+          if (r.ok) return Object.keys(await r.json() || {});
+        } catch { /* thử cách bên dưới */ }
+        try { return Object.keys((await get(ref(db, path))).val() || {}); } catch { return []; }
+      },
+      explain: e => (/permission|denied/i.test(`${e.code} ${e.message}`) ? 'Không gửi được: nội dung quá dài hoặc bạn không có quyền làm việc này.' : 'Có lỗi: ' + e.message),
+    };
+    window.__ddFirebase = { db, auth, ref, push, onValue, remove, update, get, goOffline, goOnline, query, limitToLast, serverTimestamp, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged, ADMIN_EMAIL, ...helpers };
     window.__ddIsAdmin = false;
 
     if (auth) {
@@ -392,6 +435,33 @@ if (isNovelPage) {
     .ic-del-reply-btn:hover { color:#ef4444; }
 
     /* FORM CHAT INLINE & CUỐI CHƯƠNG TÍCH HỢP ĐẸP MẮT (ZALO STYLE) */
+
+    /* CHÚ THÍCH BẤM ĐỂ MỞ */
+    .dd-note { margin: 14px 0; padding: 0 16px; background: var(--sky-pale); border-left: 3px solid var(--sky); border-radius: 0 12px 12px 0; font-size: .85em; line-height: 1.65; color: var(--text-mid); }
+    .dd-note summary { padding: 9px 0; cursor: pointer; font-weight: 600; color: var(--sky-dark); user-select: none; list-style: none; -webkit-tap-highlight-color: transparent; }
+    .dd-note summary::-webkit-details-marker { display: none; }
+    .dd-note summary::before { content: '🔍 '; }
+    .dd-note summary::after { content: ' ▾'; }
+    .dd-note[open] summary::after { content: ' ▴'; }
+    .dd-note > div { padding: 9px 0 12px; border-top: 1px dashed var(--sky-light); font-style: italic; }
+    .dd-note > div > div + div { margin-top: 6px; }
+    [data-theme="dark"] .dd-note { background: rgba(15,35,54,.75); color: #c8e0f0; }
+    [data-theme="dark"] .dd-note summary { color: #a8daf0; }
+    [data-theme="dark"] .dd-note > div { border-top-color: rgba(126,200,227,.25); }
+    .dd-ref { border: 0; background: none; padding: 0 3px; margin: 0; font: inherit; font-weight: 700; color: var(--sky); cursor: pointer; }
+    .dd-ref:hover { text-decoration: underline; }
+    [data-theme="dark"] .dd-ref { color: #7ec8e3; }
+    .dd-flash { animation: ddFlash 1.6s ease-out; }
+    @keyframes ddFlash { from { background: rgba(251,191,36,.45); } to { background: transparent; } }
+
+    /* BÌNH LUẬN */
+    .cmt-acts { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-top: 4px; }
+    .cmt-form { margin-top: 8px; }
+    .cmt-form[hidden] { display: none; }
+    .cmt-cancel { align-self: flex-end; padding: 2px 4px; border: 0; background: none; color: var(--text-dim); font-size: .68rem; cursor: pointer; }
+    .cmt-more { align-self: center; margin: 6px auto; padding: 8px 18px; border: 1px solid var(--sky-light); border-radius: 99px; background: var(--sky-pale); color: var(--sky-dark); font: 600 .78rem 'Newsreader', serif; cursor: pointer; }
+    [data-theme="dark"] .cmt-more { background: rgba(126,200,227,.08); border-color: rgba(126,200,227,.25); color: #a8daf0; }
+
     .chat-form-modern { background: var(--sky-pale); border: 1px solid rgba(186,230,253,.8); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; gap: 6px; margin-top: 5px; box-shadow: inset 0 2px 4px rgba(2,132,199,0.03); transition: border-color 0.3s;}
     .chat-form-modern.sticky { position: sticky; bottom: 0; border-radius: 16px 16px 0 0; border-bottom: none; z-index: 1000; box-shadow: 0 -4px 15px rgba(2,132,199,0.1); margin: 0;}
     .chat-form-modern:focus-within { border-color: var(--sky); box-shadow: 0 0 0 3px rgba(14,165,233,0.1); }
@@ -846,17 +916,8 @@ if (isNovelPage) {
 
 <script is:inline>
 /* ══ HELPERS ══ */
-function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-function timeAgo(ts){
-  if(!ts) return ''; const d=Date.now()-ts;
-  if(d<60000) return 'vừa xong'; if(d<3600000) return Math.floor(d/60000)+' phút trước';
-  if(d<86400000) return Math.floor(d/3600000)+' giờ trước'; return Math.floor(d/86400000)+' ngày trước';
-}
 function pageKey(){ return location.pathname.replace(/[^a-zA-Z0-9]/g,'_').replace(/^_+|_+$/g,'').substring(0,120); }
-function avatarLetter(name){ return (name||'K').trim().charAt(0).toUpperCase(); }
 function getMyToken(){ let t = localStorage.getItem('dd_token'); if(!t){ t = Math.random().toString(36).slice(2)+Date.now().toString(36); localStorage.setItem('dd_token',t); } return t; }
-function getSavedName(){ return localStorage.getItem('dd_commenter_name') || ''; }
-function saveName(name){ if(name && name.trim()) localStorage.setItem('dd_commenter_name', name.trim()); }
 
 function waitFirebase(cb){
   if(window.__ddFirebase?.db){ cb(window.__ddFirebase); return; }
@@ -889,46 +950,6 @@ function shootConfetti(x, y) {
 
 document.addEventListener('DOMContentLoaded', () => {
   const root = document.documentElement;
-
-// TỰ ĐỘNG BIẾN CHÚ THÍCH THÀNH TOGGLE TRÊN GIAO DIỆN (BẢN VÉT SẠCH MỌI ĐỊNH DẠNG)
-  const novelContentEl = document.getElementById('novelContent');
-  if (novelContentEl) {
-      let html = novelContentEl.innerHTML;
-      
-      // 1. Phá bỏ khung details cũ để dọn dẹp
-      html = html.replace(/<details[^>]*>[\s\S]*?<div[^>]*>([\s\S]*?)<\/div><\/details>/gi, '$1');
-      html = html.replace(/<summary[^>]*>[\s\S]*?<\/summary>/gi, '');
-      
-      // 2. DỌN RÁC WORDPRESS: Loại bỏ định dạng in nghiêng (* hoặc _) bao quanh chữ "Chú thích" và chú thích chính
-      // Nó sẽ biến *Chú thích* thành "Chú thích" và *(**) Một diễn đàn* thành "(*) Một diễn đàn"
-      html = html.replace(/(?:^|\n|\s)(?:[*_])(Chú thích:?|[\(\[]\d+[\)\]]|\(\*\))(.*?)(?:[*_])(?=\s|$|<)/gi, '$1$2');
-      
-      // 3. Tẩy cụm từ "Chú thích:" (chấp nhận mọi kiểu thẻ HTML còn sót lại)
-      html = html.replace(/(?:<p>|<br\s*\/?>|\s)*(?:<b>|<strong>|<i>|<em>|<u>)*Chú thích:?(?:<\/b>|<\/strong>|<\/i>|<\/em>|<\/u>)*(?:<br\s*\/?>|<\/p>\s*<p>|\s)*(?=\(\*\)|\[\d+\]|\(\d+\))/gi, '');
-      
-      // 4. Bọc các chú thích (đã được dọn sạch định dạng) thành thẻ <dd-note>
-      html = html.replace(/(?:^|>|\s)(\(\*\)|\[\d+\]|\(\d+\))\s*([\s\S]*?)(?=<br\s*\/?>|<\/p>|$)/gi, (match, p1, p2) => {
-          const prefix = match.substring(0, match.indexOf(p1));
-          return `${prefix}<dd-note><b>${p1}</b> ${p2}</dd-note>`;
-      });
-      
-      // 5. Gom nhóm các thẻ <dd-note> liền kề
-      let prevHtml;
-      do {
-          prevHtml = html;
-          html = html.replace(/<\/dd-note>\s*(?:<br\s*\/?>|<\/?p>|\s)*\s*<dd-note>/gi, '<div style="height: 6px;"></div>');
-      } while (html !== prevHtml);
-      
-      // 6. Chuyển thành khung Toggle
-      html = html.replace(/<dd-note>([\s\S]*?)<\/dd-note>/gi, `</p><details style="background: var(--sky-pale); padding: 10px 16px; border-left: 3px solid var(--sky); border-radius: 0 12px 12px 0; font-size: 0.85rem; margin: 12px 0; font-weight: normal; display: block;"><summary style="font-weight: 600; cursor: pointer; color: var(--sky-dark); outline: none; user-select: none;">🔍 Nhấn để xem chú thích</summary><div style="margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--sky-light); font-style: italic; color: var(--text-mid); line-height: 1.6;">$1</div></details><p>`);
-      
-      // 7. Dọn rác thẻ p rỗng
-      html = html.replace(/<p>\s*<\/p>/gi, '');
-
-      if (novelContentEl.innerHTML !== html) {
-          novelContentEl.innerHTML = html;
-      }
-  }
 
   if(window.location.pathname.includes('/chuong-')) {
       const chapTitle = document.title.split('|')[0].trim();
@@ -1066,7 +1087,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function initSentences() {
       const clone = content.cloneNode(true);
-      clone.querySelectorAll('.ic-trigger, .editor-note-box, .tags-container, script, style, .auto-audio-player, .chap-nav-row').forEach(el => el.remove());
+      clone.querySelectorAll('.ic-trigger, .dd-note, .dd-ref, .editor-note-box, .tags-container, script, style, .auto-audio-player, .chap-nav-row').forEach(el => el.remove());
       sentences = clone.innerText.split(/[.?!|\n]/).map(s => s.trim()).filter(s => s.length > 1);
     }
 
@@ -1210,392 +1231,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   setupDD('ddBtnTop','ddListTop'); setupDD('ddBotBtn','ddListBot');
 
-  const novelContent = document.getElementById('novelContent');
-  const icSidebar = document.getElementById('icSidebar');
-  const layoutWrap = document.getElementById('novelLayoutWrap');
-  const icOverlay = document.getElementById('icOverlay');
-  const pageId = pageKey(); 
-  let allInlineComments = {}; 
-  
-  function autoCleanupInline(data, maxItems = 500) {
-      if(!data) return;
-      waitFirebase(({db, ref, remove}) => {
-          Object.keys(data).forEach(pKey => {
-              const pComments = data[pKey];
-              const keys = Object.keys(pComments);
-              if (keys.length > maxItems) {
-                  const sorted = keys.sort((a,b) => pComments[a].ts - pComments[b].ts);
-                  const toDelete = sorted.slice(0, keys.length - maxItems);
-                  toDelete.forEach(k => remove(ref(db, `inline_comments/${pageId}/${pKey}/${k}`)));
-              }
-          });
-      });
-  }
-
-  if (novelContent && icSidebar) {
-    const paragraphs = novelContent.querySelectorAll('p');
-    
-    paragraphs.forEach((p, index) => {
-      const btn = document.createElement('button');
-      btn.className = 'ic-trigger';
-      btn.innerHTML = '<span class="ic-count">0</span>'; 
-      btn.setAttribute('data-idx', index);
-      p.prepend(btn);
-
-      p.onclick = (e) => {
-         if (window.innerWidth <= 640) {
-            document.querySelectorAll('.novel-content p').forEach(el => el.classList.remove('show-mobile-bubble'));
-            p.classList.add('show-mobile-bubble');
-         }
-      };
-
-      btn.onclick = (e) => {
-        e.stopPropagation();
-        document.querySelectorAll('.novel-content p').forEach(el => el.classList.remove('ic-active'));
-        p.classList.add('ic-active');
-        
-        layoutWrap.classList.add('sidebar-open');
-        icOverlay.classList.add('show'); 
-        document.body.style.overflow = 'hidden'; 
-
-        document.getElementById('icParaPreview').innerText = p.innerText.substring(0, 80) + '...';
-        document.getElementById('icFormSend').setAttribute('data-current-p', index);
-        
-        renderSidebarComments(index);
-      };
-    });
-
-    function renderThreadHtml(repliesFlat, parentId, level, rootCid) {
-        const children = repliesFlat.filter(r => {
-            const rt = r.replyTo || null;
-            return parentId === null ? (rt === null || rt === rootCid) : (rt === parentId);
-        });
-
-        if(children.length === 0) return '';
-        
-        const myToken = getMyToken();
-        return children.map(r => {
-            const sub = repliesFlat.filter(sr => sr.replyTo === r.id);
-            const rCanDel = window.__ddIsAdmin || r.token === myToken;
-            
-            return `
-              <div class="ic-reply-item">
-                <div class="ic-reply-body" style="width: 100%;">
-                  <div class="ic-reply-name">${esc(r.name||'Khách')} ${r.isAdmin?'<span class="ic-item-admin-badge">chủ nhà</span>':''} <span style="font-size:0.6rem;color:var(--text-dim);font-weight:normal">${timeAgo(r.ts)}</span></div>
-                  <div class="ic-reply-text">${esc(r.text)}</div>
-                  <div style="display:flex; gap: 10px; margin-top: 4px; align-items: center;">
-                      <button class="ic-reply-at-btn" data-cid="${rootCid}" data-rid="${r.id}" data-name="${esc(r.name||'Khách')}">💬 Trả lời</button>
-                      ${rCanDel ? `<button class="ic-del-reply-btn" data-cid="${rootCid}" data-rid="${r.id}">✕ Xóa</button>` : ''}
-                  </div>
-                  ${sub.length > 0 ? `<button class="toggle-replies-btn" data-cid="${r.id}">Hiển thị ${sub.length} câu trả lời ▾</button>` : ''}
-                  
-                  <div class="ic-replies" id="thread-${r.id}">
-                     ${renderThreadHtml(repliesFlat, r.id, level + 1, rootCid)}
-                  </div>
-                  
-                  <div class="chat-form-modern" id="ic-rf-${r.id}" style="display:none; margin-top: 8px;">
-                     <input class="cfm-name reply-inp" id="rn-${r.id}" placeholder="Tên..." value="${esc(getSavedName())}">
-                     <div class="cfm-bottom">
-                        <textarea class="cfm-text reply-inp-text" id="rt-${r.id}" placeholder="Phản hồi..." rows="1"></textarea>
-                        <button class="cfm-send ic-rf-send" data-cid="${rootCid}" data-replyto="${r.id}" data-formid="${r.id}">➤</button>
-                     </div>
-                     <button class="ic-rf-cancel" data-formid="${r.id}" style="font-size: 0.6rem; color: var(--text-dim); background: none; border: none; text-align: right; margin-top: -5px; padding: 0; cursor:pointer;">Hủy</button>
-                  </div>
-                </div>
-              </div>
-            `;
-        }).join('');
-    }
-
-    function renderSidebarComments(pIdx) {
-      const listEl = document.getElementById('icSidebarList');
-      const pKey = 'p' + pIdx;
-      const pComments = allInlineComments[pKey];
-      
-      const openThreads = new Set();
-      if(listEl) { listEl.querySelectorAll('.ic-replies.open').forEach(el => openThreads.add(el.id)); }
-      
-      if (!pComments || Object.keys(pComments).length === 0) {
-        listEl.innerHTML = '<div class="ic-empty">Đoạn này chưa có bình luận. Hãy là người đầu tiên! 🌊</div>';
-        return;
-      }
-
-      const myToken = getMyToken();
-      const items = Object.entries(pComments).map(([id, v]) => ({ id, ...v })).sort((a, b) => a.ts - b.ts);
-
-      listEl.innerHTML = items.map(item => {
-        const canDel = window.__ddIsAdmin || item.token === myToken;
-        const repliesData = item.replies || {};
-        const repliesFlat = Object.entries(repliesData).map(([rid, rv]) => ({id: rid, ...rv})).sort((a,b) => a.ts - b.ts);
-        
-        const rootRepliesHtml = renderThreadHtml(repliesFlat, null, 1, item.id);
-        const rootRepliesCount = repliesFlat.filter(r => !r.replyTo || r.replyTo === item.id).length;
-        
-        const toggleBtnHtml = rootRepliesCount > 0 ? `<button class="toggle-replies-btn" data-cid="${item.id}">Hiển thị ${rootRepliesCount} câu trả lời ▾</button>` : '';
-
-        return `
-          <div class="ic-item">
-            <div class="ic-item-header">
-              <span class="ic-item-name">${esc(item.name || 'Khách')} ${item.isAdmin?'<span class="ic-item-admin-badge">chủ nhà</span>':''}</span>
-              <span class="ic-item-time">${timeAgo(item.ts)}</span>
-            </div>
-            <div class="ic-item-text">${esc(item.text)}</div>
-            <div style="display:flex; justify-content:space-between; align-items:center;">
-               <button class="ic-reply-toggle" data-cid="${item.id}" data-rid="">💬 Trả lời</button>
-               ${canDel ? `<button class="ic-del-btn show" data-cid="${item.id}">✕ Xóa</button>` : ''}
-            </div>
-            
-            ${toggleBtnHtml}
-            <div class="ic-replies" id="thread-${item.id}">
-               ${rootRepliesHtml}
-            </div>
-            
-            <div class="chat-form-modern" id="ic-rf-${item.id}" style="display:none; margin-top: 8px;">
-               <input class="cfm-name reply-inp" id="rn-${item.id}" placeholder="Tên..." value="${esc(getSavedName())}">
-               <div class="cfm-bottom">
-                  <textarea class="cfm-text reply-inp-text" id="rt-${item.id}" placeholder="Phản hồi..." rows="1"></textarea>
-                  <button class="cfm-send ic-rf-send" data-cid="${item.id}" data-replyto="" data-formid="${item.id}">➤</button>
-               </div>
-               <button class="ic-rf-cancel" data-formid="${item.id}" style="font-size: 0.6rem; color: var(--text-dim); background: none; border: none; text-align: right; margin-top: -5px; padding: 0; cursor:pointer;">Hủy</button>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      openThreads.forEach(id => { document.getElementById(id)?.classList.add('open'); });
-      if(window.__ddIsAdmin) {
-         document.querySelectorAll('.ic-form-name, .reply-inp').forEach(inp => { inp.value = 'dynamic duo 𓆝'; inp.disabled = true; inp.style.opacity = '0.7'; });
-      }
-    }
-
-    document.getElementById('icSidebarList').onclick = async (e) => {
-        const tgtBtn = e.target.closest('button');
-        if (!tgtBtn) return;
-        
-        const pIdx = document.getElementById('icFormSend').getAttribute('data-current-p');
-        const pKey = 'p' + pIdx;
-        
-        if (tgtBtn.classList.contains('toggle-replies-btn')) {
-            const thread = document.getElementById('thread-' + tgtBtn.dataset.cid);
-            if(thread) {
-                const isOpen = thread.classList.toggle('open');
-                const count = thread.children.length;
-                tgtBtn.innerHTML = isOpen ? `Ẩn câu trả lời ▴` : `Hiển thị ${count} câu trả lời ▾`;
-            }
-        }
-
-        if (tgtBtn.classList.contains('ic-reply-toggle') || tgtBtn.classList.contains('ic-reply-at-btn')) {
-            const rid = tgtBtn.dataset.rid || tgtBtn.dataset.cid;
-            const form = document.getElementById('ic-rf-' + rid);
-            if (form) {
-                form.style.display = 'flex';
-                const textInput = document.getElementById('rt-' + rid);
-                if(tgtBtn.dataset.name) {
-                    textInput.value = `@${tgtBtn.dataset.name} ` + textInput.value;
-                }
-                textInput.focus();
-            }
-        }
-        
-        if (tgtBtn.classList.contains('ic-rf-cancel')) {
-            const form = document.getElementById('ic-rf-' + tgtBtn.dataset.formid);
-            if (form) { form.style.display = 'none'; }
-        }
-        
-        if (tgtBtn.classList.contains('ic-rf-send')) {
-            const formId = tgtBtn.dataset.formid;
-            const rootCid = tgtBtn.dataset.cid;
-            const replyTo = tgtBtn.dataset.replyto || null;
-            
-            const nameInp = document.getElementById('rn-' + formId);
-            const textInp = document.getElementById('rt-' + formId);
-            const text = textInp.value.trim();
-            const finalName = window.__ddIsAdmin ? 'dynamic duo 𓆝' : (nameInp.value.trim() || 'Khách');
-            
-            if (!text) return;
-            tgtBtn.disabled = true; tgtBtn.innerHTML = '...'; saveName(finalName);
-            
-            waitFirebase(async ({db, ref, push}) => {
-                try {
-                    await push(ref(db, `inline_comments/${pageId}/${pKey}/${rootCid}/replies`), {
-                        name: finalName, text, ts: Date.now(), token: getMyToken(), isAdmin: window.__ddIsAdmin, replyTo
-                    });
-                    textInp.value = '';
-                    const form = document.getElementById('ic-rf-' + formId);
-                    if(form) { form.style.display = 'none'; }
-                    
-                    const targetThread = replyTo ? `thread-${replyTo}` : `thread-${rootCid}`;
-                    document.getElementById(targetThread)?.classList.add('open');
-                } catch(err) { alert("Lỗi: " + err.message); } 
-                finally { tgtBtn.disabled = false; tgtBtn.innerHTML = '➤'; }
-            });
-        }
-        
-        if (tgtBtn.classList.contains('ic-del-btn')) {
-            if (confirm('Bạn muốn xóa bình luận này? Toàn bộ trả lời bên trong cũng sẽ bị xóa.')) {
-                waitFirebase(async ({db, ref, remove}) => { await remove(ref(db, `inline_comments/${pageId}/${pKey}/${tgtBtn.dataset.cid}`)); });
-            }
-        }
-        
-        if (tgtBtn.classList.contains('ic-del-reply-btn')) {
-            if (confirm('Bạn muốn xóa phản hồi này?')) {
-                waitFirebase(async ({db, ref, remove}) => { await remove(ref(db, `inline_comments/${pageId}/${pKey}/${tgtBtn.dataset.cid}/replies/${tgtBtn.dataset.rid}`)); });
-            }
-        }
-    };
-
-    function startListeningInline() {
-      waitFirebase(({ db, ref, onValue }) => {
-        onValue(ref(db, 'inline_comments/' + pageId), (snap) => {
-          const data = snap.val() || {}; 
-          allInlineComments = data;
-          autoCleanupInline(data, 500);
-          
-          paragraphs.forEach((p, idx) => {
-            const countEl = p.querySelector('.ic-count');
-            const trigger = p.querySelector('.ic-trigger');
-            const pComments = allInlineComments['p' + idx];
-            
-            if (countEl && trigger) {
-              const count = pComments ? Object.keys(pComments).length : 0;
-              countEl.innerText = count;
-              if (count > 0) { trigger.classList.add('has-comments'); } else { trigger.classList.remove('has-comments'); }
-            }
-          });
-          const activeIdx = document.getElementById('icFormSend')?.getAttribute('data-current-p');
-          if (activeIdx !== null && activeIdx !== undefined) renderSidebarComments(activeIdx);
-        });
-      });
-    }
-
-    document.getElementById('icFormSend').onclick = async () => {
-      const btn = document.getElementById('icFormSend');
-      const pIdx = btn.getAttribute('data-current-p');
-      const textEl = document.getElementById('icFormText'); 
-      const text = textEl.value.trim();
-      
-      const rawName = document.getElementById('icFormName').value.trim() || 'Khách';
-      const finalName = window.__ddIsAdmin ? 'dynamic duo 𓆝' : rawName;
-      
-      if (!text || pIdx === null) return;
-      btn.disabled = true;
-
-      waitFirebase(async ({ db, ref, push }) => {
-        try {
-          await push(ref(db, `inline_comments/${pageId}/p${pIdx}`), {
-            name: finalName, text, ts: Date.now(), token: getMyToken(), isAdmin: window.__ddIsAdmin
-          });
-          textEl.value = ''; 
-        } catch (e) { alert("Lỗi gửi comment: " + e.message); } 
-        finally { btn.disabled = false; }
-      });
-    };
-    
-    startListeningInline();
-  }
-
-  const closeSidebar = () => {
-    layoutWrap.classList.remove('sidebar-open');
-    if (icOverlay) icOverlay.classList.remove('show');
-    document.body.style.overflow = '';
-  };
-  
-  if (document.getElementById('icSidebarClose')) document.getElementById('icSidebarClose').onclick = closeSidebar;
-  if (icOverlay) icOverlay.onclick = closeSidebar;
-  
   setupChapterLike();
-  setupChapComments();
+});
 
-  // BẢNG TIN (SIDEBAR & CHAT CHUNG) - LẤY BẰNG GET() ĐỂ GIẢM DOWNLOADS FIREBASE
-  waitFirebase(({ db, ref, get, update }) => {
-      let rawSiteNotice = '';
-      get(ref(db, 'site_notice')).then(snap => {
-          const data = snap.val() || {};
-          rawSiteNotice = data.content || '';
-          const text = rawSiteNotice 
-              ? rawSiteNotice.replace(/\n/g, '<br>').replace(/(<br\s*\/?>)\s+/gi, '$1') 
-              : '<i style="color:var(--text-dim)">Chưa có thông báo mới 𓆝</i>';        
-          const el = document.getElementById('siteNoticeContent');
-          if(el) el.innerHTML = text;
-      });
-
-      document.getElementById('btnEditNotice')?.addEventListener('click', () => {
-          const newText = prompt('📌 SỬA BẢNG TIN NHÀ CÁ (Dùng <br> để xuống dòng):', rawSiteNotice);
-          if (newText !== null) {
-              update(ref(db, 'site_notice'), { content: newText.trim(), ts: Date.now() })
-                .then(() => {
-                    alert('✅ Đã cập nhật bảng tin! Tải lại trang để xem thay đổi.');
-                    rawSiteNotice = newText.trim();
-                    const text = rawSiteNotice ? rawSiteNotice.replace(/\n/g, '<br>').replace(/(<br\s*\/?>)\s+/gi, '$1') : '<i style="color:var(--text-dim)">Chưa có thông báo mới 𓆝</i>';
-                    const el = document.getElementById('siteNoticeContent');
-                    if(el) el.innerHTML = text;
-                })
-                .catch(e => alert('Lỗi: ' + e.message));
-          }
-      });
-
-      let rawChatNotice = '';
-      get(ref(db, 'chat_notice')).then(snap => {
-          const data = snap.val() || {};
-          rawChatNotice = data.content || '';
-          const text = rawChatNotice 
-              ? rawChatNotice.replace(/\n/g, '<br>').replace(/(<br\s*\/?>)\s+/gi, '$1') 
-              : '<i style="color:var(--text-dim)">Trò chuyện vui vẻ nhé 𓆝</i>';        
-          const el = document.getElementById('popupNoticeContent');
-          if(el) el.innerHTML = text;
-      });
-
-      document.getElementById('btnEditPopupNotice')?.addEventListener('click', () => {
-          const newText = prompt('📌 SỬA THÔNG BÁO GHIM (TƯỜNG CHUNG) (Dùng <br> để xuống dòng):', rawChatNotice);
-          if (newText !== null) {
-              update(ref(db, 'chat_notice'), { content: newText.trim(), ts: Date.now() })
-                .then(() => {
-                    alert('✅ Đã cập nhật thông báo ghim chat!');
-                    rawChatNotice = newText.trim();
-                    const text = rawChatNotice ? rawChatNotice.replace(/\n/g, '<br>').replace(/(<br\s*\/?>)\s+/gi, '$1') : '<i style="color:var(--text-dim)">Trò chuyện vui vẻ nhé 𓆝</i>';
-                    const el = document.getElementById('popupNoticeContent');
-                    if(el) el.innerHTML = text;
-                })
-                .catch(e => alert('Lỗi: ' + e.message));
-          }
-      });
-  });
-
-  // TƯỜNG CHUNG - CHỈ LẤY 30 TIN NHẮN MỚI NHẤT
-  waitFirebase(({ db, ref, onValue, query, limitToLast, remove }) => {
-      const recentChatQuery = query(ref(db, 'public_messages'), limitToLast(30));
-      onValue(recentChatQuery, snap => {
-          const data = snap.val();
-          const el = document.getElementById('msgPublicFeed');
-          if(!el) return;
-          if(!data) { el.innerHTML = '<div class="msg-public-empty">Chưa có tin nhắn 𓆝</div>'; return; }
-          const items = Object.entries(data).map(([id,v])=>({id,...v})).sort((a,b)=>a.ts-b.ts);
-          
-          const myToken = getMyToken();
-          el.innerHTML = items.map(m => {
-            const isMine = m.token === myToken && !m.isAdmin;
-            const canDel = window.__ddIsAdmin || isMine;
-            return `
-              <div style="background: ${m.isAdmin?'rgba(14,165,233,0.1)':'var(--sky-pale)'}; padding: 8px 10px; border-radius: 10px; font-size: .7rem; border: 1px solid rgba(186,230,253,.4); margin-bottom: 6px;">
-                  <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-                      <strong style="color:var(--sky-dark)">${m.isAdmin?'🐋 ':''}${esc(m.name||'Khách')}</strong>
-                      <span style="color:var(--text-dim); font-size:.6rem">${timeAgo(m.ts)}</span>
-                  </div>
-                  <div style="color:var(--text-main); word-break:break-word; line-height:1.4">${esc(m.text)}</div>
-                  ${canDel ? `<button class="chat-del-btn" style="margin-top:4px" data-id="${m.id}" data-type="public">✕ Xóa</button>` : ''}
-              </div>
-            `;
-          }).join('');
-          el.scrollTop = el.scrollHeight;
-
-          el.querySelectorAll('.chat-del-btn').forEach(b => b.addEventListener('click', () => {
-            if(confirm('Xóa tin nhắn này?')) remove(ref(db, 'public_messages/' + b.dataset.id));
-          }));
-      });
-  });
-}); 
-
-/* ══ MODULE: DOUBLE TAP LIKES & CHAT CUỐI CHƯƠNG ══ */
 function setupChapterLike(){
   const btn = document.getElementById('btnLikeChapter'), countEl = document.getElementById('chapLikeCount');
   if(!btn) return;
@@ -1605,6 +1243,7 @@ function setupChapterLike(){
   const contentEl = document.getElementById('novelContent');
   if (contentEl) {
       contentEl.addEventListener('touchend', (e) => {
+          if (e.target.closest('a, button, summary, .dd-note')) { lastTap = 0; return; }
           const currentTime = new Date().getTime();
           const tapLength = currentTime - lastTap;
           if (tapLength < 500 && tapLength > 0) { 
@@ -1634,216 +1273,24 @@ function setupChapterLike(){
   });
 }
 
-function setupChapComments(){
-  const section = document.getElementById('chapCommentSection');
-  if(!section) return;
-  const cmtList = document.getElementById('cmtList');
-  const cmtName = document.getElementById('cmtName');
-  const cmtText = document.getElementById('cmtText');
-  const cmtSubmit = document.getElementById('cmtSubmit');
-  const key = 'chap_' + pageKey();
-  const myToken = getMyToken();
-  
-  if(cmtName) cmtName.value = getSavedName();
-
-  function autoCleanupComments(data, maxItems = 500) {
-      if(!data) return;
-      waitFirebase(({db, ref, remove}) => {
-          const keys = Object.keys(data);
-          if (keys.length > maxItems) {
-              const sorted = keys.sort((a,b) => data[a].ts - data[b].ts);
-              const toDelete = sorted.slice(0, keys.length - maxItems);
-              toDelete.forEach(k => remove(ref(db, `comments/${key}/${k}`)));
-          }
-      });
-  }
-
-  function renderMainThreadHtml(repliesFlat, parentId, level, rootCid) {
-        const children = repliesFlat.filter(r => {
-            const rt = r.replyTo || null;
-            return parentId === null ? (rt === null || rt === rootCid) : (rt === parentId);
-        });
-
-        if(children.length === 0) return '';
-        
-        return children.map(r => {
-            const sub = repliesFlat.filter(sr => sr.replyTo === r.id);
-            const rCanDel = window.__ddIsAdmin || r.token === myToken;
-            
-            return `
-            <div class="reply-item">
-              <div class="reply-avatar">${avatarLetter(r.name)}</div>
-              <div class="reply-body" style="width: 100%;">
-                <div class="reply-name">${esc(r.name||'Khách')} ${r.isAdmin?'<span class="reply-admin-badge">chủ nhà</span>':''} <span class="reply-time">${timeAgo(r.ts)}</span></div>
-                <div class="reply-text">${esc(r.text)}</div>
-                <div style="display:flex; gap: 10px; margin-top: 4px; align-items: center;">
-                    <button class="reply-at-btn" data-cid="${rootCid}" data-rid="${r.id}" data-name="${esc(r.name||'Khách')}">💬 Trả lời</button>
-                    ${rCanDel ? `<button class="reply-del show" data-cid="${rootCid}" data-rid="${r.id}">✕ Xóa</button>` : ''}
-                </div>
-                ${sub.length > 0 ? `<button class="toggle-replies-btn" data-cid="${r.id}">Hiển thị ${sub.length} câu trả lời ▾</button>` : ''}
-                  
-                <div class="reply-thread" id="chap-thread-${r.id}">
-                    ${renderMainThreadHtml(repliesFlat, r.id, level + 1, rootCid)}
-                </div>
-                
-                <div class="chat-form-modern" id="rf-${r.id}" style="display:none; margin-top:8px;">
-                   <input class="cfm-name reply-inp" id="rn-${r.id}" placeholder="Tên..." value="${esc(getSavedName())}">
-                   <div class="cfm-bottom">
-                      <textarea class="cfm-text reply-inp-text" id="rt-${r.id}" placeholder="Phản hồi..." rows="1"></textarea>
-                      <button class="cfm-send reply-send-btn" data-cid="${rootCid}" data-replyto="${r.id}" data-formid="${r.id}">➤</button>
-                   </div>
-                   <button class="reply-cancel-btn" data-formid="${r.id}" style="font-size: 0.6rem; color: var(--text-dim); background: none; border: none; text-align: right; margin-top: -5px; padding: 0; cursor:pointer;">Hủy</button>
-                </div>
-              </div>
-            </div>`;
-        }).join('');
-  }
-
-  waitFirebase(({db, ref, push, onValue, remove}) => {
-    onValue(ref(db, 'comments/'+key), snap => {
-      const data = snap.val();
-      autoCleanupComments(data, 500); 
-      
-      const openThreads = new Set();
-      if(cmtList) { cmtList.querySelectorAll('.reply-thread.open').forEach(el => openThreads.add(el.id)); }
-      
-      if(!data) { cmtList.innerHTML = '<div class="comment-empty">Chưa có bình luận nào 🌊</div>'; return; }
-      const items = Object.entries(data).map(([id,v]) => ({id,...v})).sort((a,b) => a.ts - b.ts);
-      
-      cmtList.innerHTML = items.map(c => {
-        const canDel = window.__ddIsAdmin || c.token === myToken;
-        const repliesData = c.replies || {};
-        const repliesFlat = Object.entries(repliesData).map(([rid, rv]) => ({id: rid, ...rv})).sort((a,b) => a.ts - b.ts);
-        
-        const rootRepliesHtml = renderMainThreadHtml(repliesFlat, null, 1, c.id);
-        const rootRepliesCount = repliesFlat.filter(r => !r.replyTo || r.replyTo === c.id).length;
-
-        const toggleBtnHtml = rootRepliesCount > 0 ? `<button class="toggle-replies-btn" data-cid="${c.id}">Hiển thị ${rootRepliesCount} câu trả lời ▾</button>` : '';
-
-        return `
-          <div class="comment-card">
-            <div class="comment-card-header">
-              <div class="comment-card-avatar">${avatarLetter(c.name)}</div>
-              <div>
-                 <span class="comment-card-name">${esc(c.name)||'Khách'} ${c.isAdmin?'<span class="comment-admin-badge">chủ nhà</span>':''}</span>
-                 <span class="comment-card-time">${timeAgo(c.ts)}</span>
-              </div>
-            </div>
-            <p class="comment-card-text">${esc(c.text)}</p>
-            
-            <div class="comment-card-actions">
-              <button class="cmt-reply-btn" data-cid="${c.id}" data-rid="">💬 Trả lời</button>
-              ${canDel ? `<button class="cmt-del-btn show" data-cid="${c.id}">🗑 Xóa</button>` : ''}
-            </div>
-            
-            ${toggleBtnHtml}
-            <div class="reply-thread" id="chap-thread-${c.id}">
-              ${rootRepliesHtml}
-            </div>
-            
-            <div class="chat-form-modern" id="rf-${c.id}" style="display:none; margin-top:8px;">
-               <input class="cfm-name reply-inp" id="rn-${c.id}" placeholder="Tên..." value="${esc(getSavedName())}">
-               <div class="cfm-bottom">
-                  <textarea class="cfm-text reply-inp-text" id="rt-${c.id}" placeholder="Phản hồi..." rows="1"></textarea>
-                  <button class="cfm-send reply-send-btn" data-cid="${c.id}" data-replyto="" data-formid="${c.id}">➤</button>
-               </div>
-               <button class="reply-cancel-btn" data-formid="${c.id}" style="font-size: 0.6rem; color: var(--text-dim); background: none; border: none; text-align: right; margin-top: -5px; padding: 0; cursor:pointer;">Hủy</button>
-            </div>
-          </div>
-        `;
-      }).join('');
-      
-      openThreads.forEach(id => { document.getElementById(id)?.classList.add('open'); });
-      if(window.__ddIsAdmin) {
-         document.querySelectorAll('.comment-inp, .reply-inp').forEach(inp => { inp.value = 'dynamic duo 𓆝'; inp.disabled = true; inp.style.opacity = '0.7'; });
-      }
+</script>
+<script>
+  import { convertNotes, openNote } from '../scripts/reader/notes.js';
+  import { commentForm, commentList, inlineComments, pageKey, ready } from '../scripts/reader/comments.js';
+  const content = document.getElementById('novelContent');
+  if (content) {
+    convertNotes(content);
+    content.addEventListener('click', (e) => {
+      const ref = (e.target as Element).closest<HTMLElement>('.dd-ref');
+      if (ref) { e.stopPropagation(); openNote(content, ref.dataset.note); }
     });
-    
-    cmtList.onclick = async (e) => {
-       const tgtBtn = e.target.closest('button');
-       if (!tgtBtn) return;
-       
-       if(tgtBtn.classList.contains('toggle-replies-btn')) {
-           const thread = document.getElementById('chap-thread-' + tgtBtn.dataset.cid);
-           if(thread) {
-               const isOpen = thread.classList.toggle('open');
-               const count = thread.children.length; 
-               tgtBtn.innerHTML = isOpen ? `Ẩn câu trả lời ▴` : `Hiển thị ${count} câu trả lời ▾`;
-           }
-       }
-       
-       if(tgtBtn.classList.contains('cmt-reply-btn') || tgtBtn.classList.contains('reply-at-btn')) {
-         const rid = tgtBtn.dataset.rid || tgtBtn.dataset.cid;
-         const form = document.getElementById('rf-' + rid);
-         if(form) {
-             form.style.display = 'flex';
-             const textInput = document.getElementById('rt-' + rid);
-             if (tgtBtn.dataset.name) {
-                textInput.value = `@${tgtBtn.dataset.name} ` + textInput.value;
-             }
-             textInput.focus();
-         }
-       }
-       
-       if(tgtBtn.classList.contains('reply-cancel-btn')) {
-         const form = document.getElementById('rf-' + tgtBtn.dataset.formid);
-         if(form) { form.style.display = 'none'; }
-       }
-       
-       if(tgtBtn.classList.contains('reply-send-btn')) {
-         const formId = tgtBtn.dataset.formid;
-         const rootCid = tgtBtn.dataset.cid;
-         const replyTo = tgtBtn.dataset.replyto || null;
-         
-         const nameInput = document.getElementById('rn-' + formId);
-         const textInput = document.getElementById('rt-' + formId);
-         const text = textInput.value.trim();
-         
-         const finalName = window.__ddIsAdmin ? 'dynamic duo 𓆝' : (nameInput.value.trim() || 'Khách');
-         
-         if(!text) return;
-         tgtBtn.disabled = true; tgtBtn.innerHTML = '...'; saveName(finalName);
-         
-         waitFirebase(async ({db, ref, push}) => {
-             try {
-                 await push(ref(db, `comments/${key}/${rootCid}/replies`), {
-                   name: finalName, text, ts: Date.now(), token: myToken, isAdmin: window.__ddIsAdmin, replyTo
-                 });
-                 textInput.value = '';
-                 const form = document.getElementById('rf-' + formId);
-                 if(form) { form.style.display = 'none'; }
-                 
-                 const targetThread = replyTo ? `chap-thread-${replyTo}` : `chap-thread-${rootCid}`;
-                 document.getElementById(targetThread)?.classList.add('open');
-             } catch (err) { alert("Lỗi: " + err.message); } 
-             finally { tgtBtn.disabled = false; tgtBtn.innerHTML = '➤'; }
-         });
-       }
-       
-       if(tgtBtn.classList.contains('cmt-del-btn')) {
-         if(confirm('Bạn muốn xóa bình luận này? Các phản hồi bên trong cũng sẽ biến mất.')) {
-           waitFirebase(async ({db, ref, remove}) => { await remove(ref(db, `comments/${key}/${tgtBtn.dataset.cid}`)); });
-         }
-       }
-       
-       if(tgtBtn.classList.contains('reply-del')) {
-         if(confirm('Bạn muốn xóa phản hồi này?')) {
-           waitFirebase(async ({db, ref, remove}) => { await remove(ref(db, `comments/${key}/${tgtBtn.dataset.cid}/replies/${tgtBtn.dataset.rid}`)); });
-         }
-       }
-    };
-
-    cmtSubmit.onclick = async () => {
-      const text = cmtText.value.trim();
-      const rawName = cmtName.value.trim() || 'Khách';
-      const finalName = window.__ddIsAdmin ? 'dynamic duo 𓆝' : rawName;
-      
-      if(!text) return; cmtSubmit.disabled = true; saveName(finalName);
-      await push(ref(db, 'comments/'+key), { name: finalName, text, ts: Date.now(), token: myToken, isAdmin: window.__ddIsAdmin });
-      cmtText.value = ''; cmtSubmit.disabled = false;
-    };
-  });
-}
+    inlineComments(content);
+    ready().then((fb) => {
+      const path = `comments/chap_${pageKey()}`, el = (id: string) => document.getElementById(id);
+      commentList(fb, el('cmtList'), { skin: 'chapter', empty: 'Chưa có bình luận nào 🌊' }).show(path);
+      commentForm(fb, { name: el('cmtName'), text: el('cmtText'), send: el('cmtSubmit'), path: () => path });
+    });
+  }
 </script>
 {isNovelPage && (
   <script is:inline define:vars={{ prevUrl: prevChap?.url || null, nextUrl: nextChap?.url || null }}>

@@ -4,6 +4,10 @@ import { INFO_DIR, chaptersOf, infoPath, save, store, toJson } from './store.js'
 import { buildChapter } from './chapters.js';
 import { readFolders } from './github.js';
 import { setDirty } from './router.js';
+import * as fb from './firebase.js';
+import RULES from '../../../firebase/database.rules.json?raw';
+
+const CONSOLE = 'https://console.firebase.google.com/project/dynamic-duo-comments';
 
 const same = (a, b) => String(a).trim().toLowerCase() === b.trim().toLowerCase();
 
@@ -55,7 +59,19 @@ export async function settings(el) {
       <label class="field">Tên web<input name="site_name" value="${data.site_name}" required><small>Hiện trên tab trình duyệt và kết quả tìm kiếm.</small></label>
       <label class="field">Câu giới thiệu<input name="tagline" value="${data.tagline}"><small>Mô tả mặc định khi chia sẻ link trang chủ.</small></label>
       <div class="row end"><button class="btn primary">Lưu</button></div></form>` : html`<p class="note bad">File ${path} bị lỗi cú pháp, hãy sửa trực tiếp trên GitHub.</p>`}
-    <section class="card"><h2>📦 Sao lưu</h2><p>Tải toàn bộ chương (cả nháp) và thông tin truyện về máy thành một file ZIP. Bình luận và ảnh không nằm trong file này.</p><button class="btn" data-zip>Tải file sao lưu</button></section>`);
+    <section class="card"><h2>📦 Sao lưu</h2><p>Tải toàn bộ chương (cả nháp), thông tin truyện, bình luận, đánh giá và tin nhắn về máy thành một file ZIP. Ảnh không nằm trong file này.</p>
+      <label class="check"><input type="checkbox" name="social" checked> Kèm bình luận và tin nhắn (cần đăng nhập Google)</label>
+      <p class="dim">File có cả thư riêng của độc giả, bạn hãy giữ cẩn thận.</p>
+      <div class="row"><button class="btn primary" data-zip>Tải file sao lưu</button><label class="btn">Khôi phục bình luận từ file<input type="file" accept=".zip,.json" data-restore hidden></label></div></section>
+    <section class="card"><h2>🔐 Quy tắc Firebase</h2><p>Quy tắc này chỉ cho bạn và chính người viết xóa bình luận, đồng thời khóa thư riêng. Làm một lần là xong:</p>
+      <ol class="steps"><li>Mở <a href="${CONSOLE}/authentication/providers" target="_blank" rel="noopener">Authentication → Sign-in method ↗</a>, chọn <b>Anonymous</b>, bật lên rồi lưu. Nhờ vậy độc giả tự xóa được bài của mình.</li>
+        <li><button class="btn sm" data-rules>Sao chép quy tắc mới</button></li>
+        <li>Mở <a href="${CONSOLE}/database/dynamic-duo-comments-default-rtdb/rules" target="_blank" rel="noopener">Realtime Database → Rules ↗</a>, xóa hết nội dung cũ, dán vào rồi bấm <b>Publish</b>.</li></ol></section>`);
+  $('[data-rules]', el).onclick = async () => {
+    try { await navigator.clipboard.writeText(RULES); toast('Đã sao chép. Giờ bạn dán vào Firebase nhé.'); }
+    catch { download('database.rules.json', new Blob([RULES], { type: 'application/json' })); toast('Trình duyệt không cho sao chép nên quy tắc đã được tải về thành file.', 'info'); }
+  };
+  const google = async () => { if (!await fb.adminUser()) await fb.signIn(); };
   const f = $('form', el);
   if (f) {
     f.oninput = () => setDirty(true);
@@ -64,13 +80,35 @@ export async function settings(el) {
       setDirty(false); toast('Đã lưu cài đặt.'); settings(el);
     }); };
   }
-  $('[data-zip]', el).onclick = (e) => busy(e.currentTarget, 'Đang gom chương…', async () => {
+  $('[data-zip]', el).onclick = (e) => busy(e.currentTarget, 'Đang gom dữ liệu…', async () => {
+    // Đăng nhập trước tiên, vì trình duyệt chỉ cho mở cửa sổ ngay sau khi bấm.
+    const social = $('[name=social]', el).checked;
+    if (social) await google();
     const { default: JSZip } = await import('jszip');
     const zip = new JSZip();
     const chapters = await chaptersOf(store.stories.map((s) => s.slug));
     for (const c of chapters) zip.file(c.path, c.text);
     for (const [p, { text }] of await readFolders([INFO_DIR, 'src/data'])) zip.file(p, text);
+    let n = 0;
+    if (social) { const all = await fb.exportAll(); n = fb.countMessages(all); zip.file('tuong-tac.json', JSON.stringify(all, null, 2)); }
     download(`dynamic-duo-${today()}.zip`, await zip.generateAsync({ type: 'blob', compression: 'DEFLATE' }));
-    toast(`Đã sao lưu ${chapters.length} chương.`);
+    toast(`Đã sao lưu ${chapters.length} chương${social ? ` và ${n} bình luận, tin nhắn` : ''}.`);
   });
+  $('[data-restore]', el).onchange = async (e) => {
+    const input = e.target, file = input.files[0];
+    if (!file) return;
+    try {
+      const { default: JSZip } = await import('jszip');
+      const text = /\.json$/i.test(file.name) ? await file.text() : await (await JSZip.loadAsync(file)).file('tuong-tac.json')?.async('string');
+      if (!text) throw new Error('File này không có bình luận. Hãy chọn file sao lưu có kèm bình luận và tin nhắn.');
+      let old; try { old = JSON.parse(text); } catch { throw new Error('File sao lưu bị hỏng, không đọc được.'); }
+      const roots = ['comments', 'inline_comments', 'novel_reviews', 'public_messages', 'private_messages', 'chapter_likes'];
+      old = Object.fromEntries(Object.entries(old).filter(([k, v]) => roots.includes(k) && v && typeof v === 'object'));
+      await google();
+      const add = fb.missingFrom(await fb.exportAll(), old), n = fb.countMessages(add);
+      if (!Object.keys(add).length) return toast('Firebase đang có đủ mọi thứ trong file này, không cần khôi phục.', 'info');
+      if (!await confirmBox({ title: `Khôi phục ${n} bình luận, tin nhắn?`, body: 'Chỉ thêm lại những gì đang thiếu, không sửa hay xóa thứ đang có. Những bình luận bạn đã cố ý xóa sau lần sao lưu này cũng sẽ quay lại.', ok: 'Khôi phục' })) return;
+      await fb.restore(add); toast(`Đã khôi phục ${n} bình luận, tin nhắn.`);
+    } catch (err) { console.error(err); toast(err.message, 'error'); } finally { input.value = ''; }
+  };
 }

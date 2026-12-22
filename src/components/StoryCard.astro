@@ -1,0 +1,35 @@
+---
+// Thẻ truyện dùng chung cho trang chủ, các trang "Cá…" và trang tag.
+import { BASE, tagUrl, type Story } from '../lib/stories';
+import { img } from '../lib/images';
+interface Props { story: Story; desc?: boolean }
+const { story, desc = false } = Astro.props;
+const look = {
+  ongoing: { cat: 'duoi-nuoc', shelf: '🐠 Cá dưới nước', label: 'Đang đăng', cls: 'status-ongoing' },
+  completed: { cat: 'tren-ban', shelf: '🍽️ Cá trên bàn', label: 'Hoàn thành', cls: 'status-complete' },
+  upcoming: { cat: 'upcoming', shelf: '🌤️ Cá trên trời', label: 'Sắp đào', cls: 'status-upcoming' },
+}[story.state];
+const count = story.chapCount === 0 ? 'Sắp cập nhật'
+  : story.state === 'completed' ? `${story.chapCount} chương (full)`
+  : `${story.chapCount}/${story.total > 0 ? story.total : '??'} chương`;
+---
+<article class="sc" data-slug={story.slug} data-cat={look.cat} data-tags={story.tags.join(',')} data-search={[story.title, story.originalTitle, story.author, ...story.tags].join(' ')}>
+  <a class="sc-cover-wrap" href={story.url} tabindex="-1" aria-hidden="true">
+    <img src={img(story.cover, 320)} alt="" loading="lazy" width="110" height="170" onerror={`this.onerror=null;this.src='${BASE}/images/logo2.png'`} />
+    <span class={`sc-status ${look.cls}`}>{look.label}</span>
+  </a>
+  <div class="sc-body">
+    <div class="sc-shelf">{look.shelf}</div>
+    <h3 class="sc-title"><a href={story.url}>{story.title}</a></h3>
+    <div class="sc-meta">{story.author} · Edit: {story.editor}</div>
+    {desc && story.description && <p class="sc-desc">{story.description}</p>}
+    <div class="sc-tags">{story.tags.map((t) => <a class="sc-tag" href={tagUrl(t)}># {t}</a>)}</div>
+    <div class="sc-footer">
+      <span class="sc-chapters">📖 {count}</span>
+      <div class="sc-links">
+        <a href={story.url} class="sc-link secondary">Giới thiệu</a>
+        {story.chapters[0] && <a href={story.chapters[0].url} class="sc-link" data-read={story.slug}>Đọc →</a>}
+      </div>
+    </div>
+  </div>
+</article>

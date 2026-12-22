@@ -1,6 +1,8 @@
 ---
 import settings from '../data/settings.json';
 import { getStories, tagUrl } from '../lib/stories';
+import { img } from '../lib/images';
+import '../styles/site.css';
 const { frontmatter } = Astro.props;
 
 const currentPath = Astro.url?.pathname ?? '';
@@ -17,26 +19,45 @@ const curPathNorm = currentPath.replace(/\/$/, '').replace(/\/index$/, '');
 const currentFolder = curPathNorm.substring(0, curPathNorm.lastIndexOf('/')) || '/';
 
 let chapters: any[] = [];
+let story: any = null;
 let prevChap: any = null;
 let nextChap: any = null;
 
 if (isNovelPage) {
-  chapters = navStories.find((s) => currentFolder.endsWith(`/truyen/${s.slug}`))?.chapters ?? [];
+  story = navStories.find((s) => currentFolder.endsWith(`/truyen/${s.slug}`)) ?? null;
+  chapters = story?.chapters ?? [];
 
   const idx = chapters.findIndex((c: any) => (c.url || '').replace(/\/$/, '').replace(/\/index$/, '') === curPathNorm);
   if (idx > 0) prevChap = chapters[idx - 1];
   if (idx !== -1 && idx < chapters.length - 1) nextChap = chapters[idx + 1];
 }
+
+// Tiêu đề, mô tả và ảnh hiện ra khi chia sẻ link lên Facebook, Zalo, Messenger…
+const pageTitle = `${frontmatter?.title || 'Trang chủ'}${story ? ` · ${story.title}` : ''}`;
+const pageDesc = frontmatter?.description || story?.description || settings.tagline;
+const site = Astro.site ?? new URL('https://dynamicduooq.github.io');
+const shareImg = new URL(img(frontmatter?.image || story?.cover || settings.banner, 'og'), site).href;
+const pageUrl = new URL(currentPath, site).href;
 ---
 <!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{frontmatter?.title || 'Trang chủ'} | {settings.site_name}</title>
-  <meta name="description" content={frontmatter?.description || settings.tagline} />
+  <title>{pageTitle} | {settings.site_name}</title>
+  <meta name="description" content={pageDesc} />
+  <meta property="og:type" content={isNovelPage ? 'article' : 'website'} />
+  <meta property="og:site_name" content="dynamic duo" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDesc} />
+  <meta property="og:url" content={pageUrl} />
+  <meta property="og:image" content={shareImg} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0284c7" />
+  <link rel="alternate" type="application/rss+xml" title="dynamic duo · chương mới" href="/dynamic-duo-web/rss.xml" />
+  {nextChap && <link rel="prefetch" href={nextChap.url} />}
   
-  <link rel="icon" type="image/png" href="/dynamic-duo-web/images/logo2.png" />
+  <link rel="icon" type="image/png" href={img('/dynamic-duo-web/images/logo2.png', 160)} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,300;1,6..72,400&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,600&family=Merriweather:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
@@ -122,7 +143,8 @@ if (isNovelPage) {
   <script is:inline>
     (function(){
       const t = localStorage.getItem('dd-theme');
-      if (t === 'dark') document.documentElement.setAttribute('data-theme','dark');
+      // Chưa chọn bao giờ thì theo chế độ sáng/tối của máy.
+      if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.setAttribute('data-theme','dark');
       
       const fz = localStorage.getItem('dd_fz');
       const ff = localStorage.getItem('dd_ff');
@@ -143,13 +165,13 @@ if (isNovelPage) {
       --sky:#0ea5e9; --sky2:#0284c7; --sky-dark:#0369a1;
       --sky-light:#bae6fd; --sky-pale:#f0f9ff;
       --cream:#fafcff;
-      --text-main:#1e3a5f; --text-mid:#64748b; --text-dim:#94a3b8;
+      --text-main:#1e3a5f; --text-mid:#475569; --text-dim:#64748b; --amber:#b45309;
       --sh-card:0 4px 15px rgba(2,132,199,.12);
       --sh-soft:0 2px 8px rgba(0,0,0,.08);
       --r-sm:6px; --r-md:12px; --r-lg:20px; --r-pill:999px;
       --t:all .2s ease;
       --read-fz: 18px;
-      --read-ff: 'Newsreader', serif;
+      --read-ff: 'Newsreader',Ca,serif;
       --read-fw: 400; 
       --read-lh: 1.9;
       --bg-card:#ffffff;
@@ -158,7 +180,8 @@ if (isNovelPage) {
     }
 
     [data-theme="dark"] {
-      --cream:#0a1929; --text-main:#f8fafc; --text-mid:#cbd5e1;  
+      --cream:#0a1929; --text-main:#f8fafc; --text-mid:#cbd5e1; --text-dim:#94a3b8; --amber:#fbbf24;
+      --sky-dark:#a8daf0; --sky-pale:#12304a; --sky-light:#2f5f80;
       --bg-card:#0f2336; --border-card:rgba(126,200,227,.15);
     }
 
@@ -176,7 +199,7 @@ if (isNovelPage) {
     html { scroll-behavior:smooth; }
     body { background:var(--cream); color:var(--text-main); font-family:var(--read-ff); font-size:var(--read-fz); line-height:var(--read-lh); margin:0; padding:0; overflow-x:hidden; transition: background-color 0.2s, color 0.2s; }
     [data-theme="dark"] body { background:#0a1929; color:#F3F9FF; }
-    h1,h2,h3,h4 { font-family:'Merriweather',serif; color:var(--sky-dark); text-align:center; }
+    h1,h2,h3,h4 { font-family:'Merriweather',Ca,serif; color:var(--sky-dark); text-align:center; }
     [data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, [data-theme="dark"] h4 { color:#a8daf0; }
     a { color:inherit; text-decoration:none; }
     ::-webkit-scrollbar { width:5px; }
@@ -187,20 +210,20 @@ if (isNovelPage) {
 
     nav { position:fixed; top:0; left:0; right:0; z-index:500; display:flex; align-items:center; height:56px; padding:0 28px; background:rgba(255,255,255,.97); backdrop-filter:blur(16px); border-bottom:1px solid var(--border-card); box-shadow:0 2px 12px rgba(2,132,199,.08); transition: transform 0.3s ease; }
     [data-theme="dark"] nav { background:rgba(8,18,32,.98); border-color:rgba(126,200,227,.15); }
-    .nav-logo { font-family:'Literata',serif; font-weight:600; font-size:.95rem; color:var(--sky-dark); white-space:nowrap; letter-spacing:.5px; margin-right: auto; }
+    .nav-logo { font-family:'Literata',Ca,serif; font-weight:600; font-size:.95rem; color:var(--sky-dark); white-space:nowrap; letter-spacing:.5px; margin-right: auto; }
     [data-theme="dark"] .nav-logo { color:#a8daf0; }
     .nav-links { display:flex; align-items:center; gap:5px; }
     .nav-item { position:relative; display:flex; align-items:center; height:56px; }
     .nav-item::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 70px; z-index: -1; }
-    .nav-item > a, .nav-btn { font-family:'Newsreader',serif; font-size:.76rem; color:var(--text-mid); letter-spacing:1px; text-transform:uppercase; padding:6px 12px; border-radius:var(--r-pill); display:inline-flex; align-items:center; gap:5px; transition:var(--t); cursor:pointer; background:none; border:none; white-space:nowrap; }
+    .nav-item > a, .nav-btn { line-height:1.4; font-family:'Newsreader',Ca,serif; font-size:.76rem; color:var(--text-mid); letter-spacing:1px; text-transform:uppercase; padding:6px 12px; border-radius:var(--r-pill); display:inline-flex; align-items:center; gap:5px; transition:var(--t); cursor:pointer; background:none; border:none; white-space:nowrap; }
     .nav-item > a:hover, .nav-btn:hover, .nav-item:hover > a, .nav-item:hover > .nav-btn { background:var(--sky-pale); color:var(--sky); }
     [data-theme="dark"] .nav-item > a, [data-theme="dark"] .nav-btn { color:#8fbcd4; }
     [data-theme="dark"] .nav-item > a:hover, [data-theme="dark"] .nav-btn:hover, [data-theme="dark"] .nav-item:hover > a, [data-theme="dark"] .nav-item:hover > .nav-btn { color:#7ec8e3; background:rgba(126,200,227,.1); }
     
     .dropdown-content { position:absolute; top: 100%; left:50%; transform:translateX(-50%) translateY(8px); min-width:240px; background:var(--bg-card); border:1px solid var(--border-card); border-radius:var(--r-md); box-shadow:0 16px 48px rgba(2,132,199,.13); padding:8px 6px; opacity:0; visibility:hidden; pointer-events:none; transition: all 0.2s ease-out; z-index:600; }
     [data-theme="dark"] .dropdown-content { box-shadow:0 16px 48px rgba(0,0,0,.4); }
-    .nav-item:hover .dropdown-content { opacity:1; visibility:visible; pointer-events:auto; transform:translateX(-50%) translateY(0); }
-    .dd-section-title { font-size:.62rem; letter-spacing:2px; text-transform:uppercase; color:var(--text-dim); padding:6px 12px 3px; }
+    .nav-item:hover .dropdown-content, .nav-item:focus-within .dropdown-content { opacity:1; visibility:visible; pointer-events:auto; transform:translateX(-50%) translateY(0); }
+    .dd-section-title { font-size:.72rem; letter-spacing:2px; text-transform:uppercase; color:var(--text-dim); padding:6px 12px 3px; }
     [data-theme="dark"] .dd-section-title { color:#3d6a82; }
     .dd-item { display:flex; align-items:center; gap:7px; padding:7px 12px; font-size:.82rem; color:var(--text-mid); border-radius:var(--r-sm); transition:var(--t); }
     .dd-item:hover { background:var(--sky-pale); color:var(--sky); }
@@ -211,7 +234,7 @@ if (isNovelPage) {
     .mobile-menu { display: none; flex-direction: column; background: var(--bg-card); padding: 20px 28px; border-bottom: 1px solid var(--border-card); position: fixed; top: 56px; left: 0; right: 0; z-index: 499; box-shadow: 0 10px 20px rgba(0,0,0,0.1); max-height: calc(100vh - 56px); overflow-y: auto; }
     .mobile-menu.open { display: flex; }
     .mobile-section-title { font-size: 0.75rem; color: var(--text-dim); text-transform: uppercase; margin: 15px 0 8px; font-weight: 600; letter-spacing: 1px;}
-    .mobile-menu a { padding: 10px 0; color: var(--text-main); border-bottom: 1px dashed var(--border-card); font-family: 'Newsreader', serif; font-size: 1rem;}
+    .mobile-menu a { padding: 10px 0; color: var(--text-main); border-bottom: 1px dashed var(--border-card); font-family: 'Newsreader',Ca,serif; font-size: 1rem;}
     .mobile-menu a:last-child { border-bottom: none; }
     [data-theme="dark"] .mobile-menu { background: rgba(8,18,32,.98); }
     [data-theme="dark"] .mobile-menu a { color: #a8daf0; }
@@ -236,10 +259,11 @@ if (isNovelPage) {
     body.focus-mode .chap-comment-section, 
     body.focus-mode .auto-audio-player,
     body.focus-mode .chap-like-area,
+    body.focus-mode .crumbs,
     body.focus-mode .tags-container,
     body.focus-mode .editor-note-box { display: none !important; }
     
-    body.focus-mode .page-wrapper { margin-top: 0 !important; padding-top: 20px; }
+    body.focus-mode .page-wrapper { padding-top: 20px; }
     body.focus-mode .novel-content { margin-top: 0 !important; border: none !important; box-shadow: none !important; padding-top: 20px !important; }
     
     body.focus-mode { background-color: var(--bg-card) !important; }
@@ -254,7 +278,7 @@ if (isNovelPage) {
     body.focus-mode .tool-fab-wrap { opacity: 0.15; transition: opacity 0.3s ease; }
     body.focus-mode .tool-fab-wrap:hover { opacity: 1; }
 
-    .page-wrapper { margin-top:56px; min-height:70vh; transition: margin 0.3s ease;}
+    .page-wrapper { padding-top:56px; min-height:70vh; }
     .page-content-wrap { max-width:820px; margin:32px auto 60px; padding:40px 50px; background:var(--bg-card); border-radius:var(--r-lg); box-shadow:var(--sh-soft); border:1px solid var(--border-card); }
     .novel-layout-wrap { max-width:920px; margin:0 auto; padding:0 16px; position:relative; }
     
@@ -263,6 +287,10 @@ if (isNovelPage) {
 
     [data-read-theme="sepia"] .novel-content { background-color: #fcf6e8 !important; border-color: #e6d3bf !important; }
     [data-read-theme="sepia"] .novel-content p, [data-read-theme="sepia"] .editor-note-box { color: #43302b !important; }
+    [data-theme="dark"][data-read-theme="light"] .novel-content { background-color: #ffffff !important; border-color: #bae6fd !important; }
+    [data-theme="dark"][data-read-theme="light"] .novel-content p { color: #1e3a5f !important; }
+    [data-theme="dark"]:is([data-read-theme="light"],[data-read-theme="sepia"],[data-read-theme="green"]) .novel-content :is(h1,h2,h3,h4) { color: #0369a1; }
+    [data-read-theme="dark"] .novel-content :is(h1,h2,h3,h4) { color: #a8daf0; }
     [data-read-theme="green"] .novel-content { background-color: #f0fdf4 !important; border-color: #bbf7d0 !important; }
     [data-read-theme="green"] .novel-content p, [data-read-theme="green"] .editor-note-box { color: #064e3b !important; }
     [data-read-theme="dark"] .novel-content { background-color: #0f172a !important; border-color: #334155 !important; }
@@ -277,13 +305,13 @@ if (isNovelPage) {
     blockquote { font-style:italic; font-size:.9rem; color:var(--text-mid); border-left:3px solid var(--sky-light); padding:15px 20px; margin:20px 0; background:var(--sky-pale); border-radius:0 12px 12px 0; }
     [data-theme="dark"] blockquote { background:rgba(15,35,54,.9); color:#8fbcd4; border-left-color:#1e4a6a; }
     hr { border:none; text-align:center; margin:40px 0; }
-    hr::after { content:"𓆝 𓆟 𓆞 𓆝 𓆟"; color:var(--sky-light); font-size:20px; letter-spacing:5px; }
+    hr::after { font-family:Ca,serif; content:"𓆝 𓆟 𓆞 𓆝 𓆟"; color:var(--sky-light); font-size:20px; letter-spacing:5px; }
 
     .story-title { text-align: left !important; }
     .story-info { text-align: left; }
 
-    .tags-container { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-bottom:28px; margin-top:100px; }
-    .tag-badge { display:inline-block; padding:4px 14px; border:1px solid var(--sky-light); border-radius:var(--r-pill); font-size:.75rem; color:var(--sky-dark); transition:var(--t); background:var(--sky-pale); font-family: 'Newsreader', serif;}
+    .tags-container { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:24px 16px 0; }
+    .tag-badge { display:inline-block; padding:4px 14px; border:1px solid var(--sky-light); border-radius:var(--r-pill); font-size:.75rem; color:var(--sky-dark); transition:var(--t); background:var(--sky-pale); font-family: 'Newsreader',Ca,serif;}
     .tag-badge:hover { background:var(--sky-light); transform: translateY(-2px); box-shadow: 0 2px 6px rgba(2,132,199,.1); }
     [data-theme="dark"] .tag-badge { border-color:rgba(80,150,210,.4); background:rgba(20,55,90,.6); color:#a8d4f0; }
     [data-theme="dark"] .tag-badge:hover { background:rgba(80,150,210,.6); }
@@ -293,7 +321,7 @@ if (isNovelPage) {
 
     .chap-nav-container { margin: 30px auto 40px; display: flex; justify-content: center; width: 100%; padding: 0 16px; box-sizing: border-box;}
     .chap-nav-dock { display: flex; align-items: center; justify-content: space-between; background: var(--bg-card); border: 1.5px solid var(--sky-light); border-radius: 999px; padding: 4px; box-shadow: 0 4px 20px rgba(2, 132, 199, 0.12); width: 100%; max-width: 500px; }
-    .dock-btn { flex: 1; display: flex; justify-content: center; align-items: center; height: 42px; font-size: 0.85rem; font-family: 'Newsreader', serif; font-weight: bold; color: var(--sky-dark); background: transparent; border: none; cursor: pointer; border-radius: 999px; transition: all 0.2s ease; white-space: nowrap; text-decoration: none; }
+    .dock-btn { flex: 1; line-height: 1.2; display: flex; justify-content: center; align-items: center; height: 42px; font-size: 0.85rem; font-family: 'Newsreader',Ca,serif; font-weight: bold; color: var(--sky-dark); background: transparent; border: none; cursor: pointer; border-radius: 999px; transition: all 0.2s ease; white-space: nowrap; text-decoration: none; }
     .dock-btn:hover:not(.disabled) { background: var(--sky-pale); color: var(--sky); transform: scale(1.02); }
     .dock-btn.disabled { opacity: 0.4; pointer-events: none; }
     .toc-btn { flex: 0.8; border-left: 1px solid var(--sky-light); border-right: 1px solid var(--sky-light); border-radius: 0; }
@@ -307,7 +335,7 @@ if (isNovelPage) {
     .chap-dd-list { position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); width: 260px; max-height: 50vh; overflow-y: auto; background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 16px; box-shadow: 0 16px 40px rgba(2,132,199,.2); display: none; flex-direction: column; z-index: 1000; padding: 6px; }
     .chap-dd-list.open { display: flex !important; }
     .chap-dd-list.up { top: auto; bottom: calc(100% + 12px); }
-    .chap-dd-list a { display: block; padding: 12px 10px; font-size: .85rem; color: var(--text-main); border-bottom: 1px dashed rgba(186,230,253,.4); font-family: 'Newsreader', serif; text-align: center; white-space: normal; line-height: 1.4; border-radius: 8px; }
+    .chap-dd-list a { display: block; padding: 12px 10px; font-size: .85rem; color: var(--text-main); border-bottom: 1px dashed rgba(186,230,253,.4); font-family: 'Newsreader',Ca,serif; text-align: center; white-space: normal; line-height: 1.4; border-radius: 8px; }
     .chap-dd-list a:last-child { border-bottom: none; }
     .chap-dd-list a:hover { background: var(--sky-pale); color: var(--sky-dark); }
     .chap-dd-list a.cur-chap { background: rgba(14,165,233,.1); color: var(--sky-dark); font-weight: 700; }
@@ -315,10 +343,10 @@ if (isNovelPage) {
     [data-theme="dark"] .chap-dd-list { box-shadow: 0 16px 40px rgba(0,0,0,.6); }
     [data-theme="dark"] .chap-dd-list a:hover { background: rgba(126,200,227,.1); }
 
-    .auto-audio-player { max-width: 100%; margin: 0 auto 24px; padding: 14px 16px; background: var(--sky-pale); border: 1px dashed var(--sky-light); border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .auto-audio-player { max-width: 100%; margin: 0 auto 24px; padding: 10px 16px; background: var(--sky-pale); border: 1px dashed var(--sky-light); border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
     [data-theme="dark"] .auto-audio-player { background: rgba(15,35,54,0.6); border-color: rgba(126,200,227,0.3); }
     .aa-top-row { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 10px; }
-    .aa-header { font-family: 'Merriweather', serif; font-size: 0.9rem; font-weight: bold; color: var(--sky-dark); display: flex; align-items: center; gap: 8px; }
+    .aa-header { font-family: 'Merriweather',Ca,serif; font-size: 0.9rem; font-weight: bold; color: var(--sky-dark); display: flex; align-items: center; gap: 8px; }
     [data-theme="dark"] .aa-header { color: #a8daf0; }
     .aa-icon { font-size: 1.2rem; }
     .aa-main-btns { display: flex; gap: 6px; align-items: center; }
@@ -327,11 +355,11 @@ if (isNovelPage) {
     .aa-btn.play:hover { background: var(--sky2); }
     .aa-btn.pause { background: #f59e0b; color: #fff; }
     .aa-btn.stop { background: #ef4444; color: #fff; }
-    .aa-btn-tool { background: #fff; border: 1px solid var(--sky-light); border-radius: 8px; cursor: pointer; padding: 6px 12px; font-family: 'Newsreader', serif; font-size: 0.75rem; font-weight: 600; color: var(--sky-dark); display: inline-flex; align-items: center; gap: 5px; transition: var(--t); box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .aa-btn-tool { background: #fff; border: 1px solid var(--sky-light); border-radius: 8px; cursor: pointer; padding: 6px 12px; font-family: 'Newsreader',Ca,serif; font-size: 0.75rem; font-weight: 600; color: var(--sky-dark); display: inline-flex; align-items: center; gap: 5px; transition: var(--t); box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
     [data-theme="dark"] .aa-btn-tool { background: rgba(15,35,54,0.8); border-color: rgba(126,200,227,0.2); color: #a8daf0; }
     .aa-btn-tool:hover { background: var(--sky-pale); border-color: var(--sky); color: var(--sky); transform: translateY(-1px); }
     .aa-settings-collapse { width: 100%; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; border-top: 0px solid transparent; }
-    .aa-settings-collapse.open { max-height: 200px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--sky-light); }
+    .aa-settings-collapse.open { max-height: 420px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--sky-light); }
     .aa-settings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
     @media(max-width: 600px) { .aa-settings-grid { grid-template-columns: 1fr; } }
     .aa-field { display: flex; align-items: center; gap: 5px; font-size: 0.75rem; color: var(--text-mid); }
@@ -375,8 +403,8 @@ if (isNovelPage) {
     .ic-sidebar-inner { display:flex; flex-direction:column; height:100%; overflow:hidden; padding-top: env(safe-area-inset-top, 10px); }
     .ic-sidebar-header { display:flex; align-items:flex-start; gap:8px; padding:14px 14px 10px; border-bottom:1px solid rgba(186,230,253,.4); flex-shrink:0; background: var(--sky-pale); }
     [data-theme="dark"] .ic-sidebar-header { border-color:rgba(126,200,227,.13); background: rgba(15,35,54,.8); }
-    .ic-para-preview { flex:1; font-size:.68rem; color:var(--text-dim); font-style:italic; line-height:1.5; max-height:3.5em; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-    .ic-sidebar-close { flex-shrink:0; width:24px; height:24px; border-radius:50%; border:1px solid rgba(186,230,253,.5); background:var(--bg-card); cursor:pointer; font-size:.62rem; color:var(--text-dim); display:flex; align-items:center; justify-content:center; transition:var(--t); }
+    .ic-para-preview { flex:1; font-size:.74rem; color:var(--text-dim); font-style:italic; line-height:1.5; max-height:3.5em; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+    .ic-sidebar-close { flex-shrink:0; width:24px; height:24px; border-radius:50%; border:1px solid rgba(186,230,253,.5); background:var(--bg-card); cursor:pointer; font-size:.72rem; color:var(--text-dim); display:flex; align-items:center; justify-content:center; transition:var(--t); }
     .ic-sidebar-close:hover { background:var(--sky-pale); color:var(--sky); }
     [data-theme="dark"] .ic-sidebar-close { border-color:rgba(126,200,227,.18); color:#527a96; background: rgba(10,25,45,.8);}
     
@@ -391,23 +419,23 @@ if (isNovelPage) {
     .ic-item-header { display:flex; align-items:center; gap:6px; margin-bottom:4px; }
     .ic-item-name { font-weight:700; color:var(--sky-dark); font-size:.72rem; }
     [data-theme="dark"] .ic-item-name { color:#a8daf0; }
-    .ic-item-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.52rem; font-weight:700; padding:1px 5px; border-radius:var(--r-pill); margin-left:4px; vertical-align:middle; }
+    .ic-item-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.72rem; font-weight:700; padding:1px 5px; border-radius:var(--r-pill); margin-left:4px; vertical-align:middle; }
     [data-theme="dark"] .ic-item-admin-badge { background:#1565a0; }
-    .ic-item-time { font-size:.6rem; color:var(--text-dim); margin-left:auto; }
+    .ic-item-time { font-size:.72rem; color:var(--text-dim); margin-left:auto; }
     .ic-item-text { font-size:.74rem; color:var(--text-main); line-height:1.5; margin-bottom:6px; word-break:break-word; }
     [data-theme="dark"] .ic-item-text { color:#F3F9FF; }
     
-    .toggle-replies-btn { background: none; border: none; font-size: 0.65rem; color: var(--sky); cursor: pointer; padding: 5px 0; font-weight: bold; display: block; margin-top: 5px; font-family: 'Newsreader', serif; transition: color 0.2s; position: relative; }
+    .toggle-replies-btn { background: none; border: none; font-size: .72rem; color: var(--sky); cursor: pointer; padding: 5px 0; font-weight: bold; display: block; margin-top: 5px; font-family: 'Newsreader',Ca,serif; transition: color 0.2s; position: relative; }
     .toggle-replies-btn::before { content:''; position: absolute; left: 0; bottom: 0; width: 10px; height: 1px; background: var(--sky); transition: width 0.3s;}
     .toggle-replies-btn:hover::before { width: 100%; }
     .toggle-replies-btn:hover { color: var(--sky2); }
     [data-theme="dark"] .toggle-replies-btn { color: #a8daf0; }
     [data-theme="dark"] .toggle-replies-btn::before { background: #a8daf0; }
 
-    .ic-reply-toggle { font-size:.64rem; color:var(--sky); background:none; border:none; cursor:pointer; font-family:'Newsreader',serif; padding:0; transition:color .15s; font-weight: 600;}
+    .ic-reply-toggle { font-size:.72rem; color:var(--sky); background:none; border:none; cursor:pointer; font-family:'Newsreader',Ca,serif; padding:0; transition:color .15s; font-weight: 600;}
     .ic-reply-toggle:hover { color:var(--sky2); text-decoration:underline; }
     [data-theme="dark"] .ic-reply-toggle { color:#a8daf0; }
-    .ic-del-btn { font-size:.62rem; color:var(--text-dim); background:none; border:1px solid rgba(186,230,253,.5); cursor:pointer; padding:2px 6px; border-radius:4px; transition:color .15s; }
+    .ic-del-btn { font-size:.72rem; color:var(--text-dim); background:none; border:1px solid rgba(186,230,253,.5); cursor:pointer; padding:2px 6px; border-radius:4px; transition:color .15s; }
     .ic-del-btn:hover { color:#ef4444; border-color:#fca5a5; background:rgba(239,68,68,0.05); }
 
     /* CSS ĐỆ QUY THREAD (Thụt lề duy nhất 1 lần đầu) */
@@ -422,16 +450,16 @@ if (isNovelPage) {
     .ic-reply-body { flex:1; min-width:0; background: rgba(255,255,255,0.5); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(186,230,253,0.3);}
     [data-theme="dark"] .ic-reply-body { background: rgba(0,0,0,0.2); border-color: rgba(126,200,227,0.1); }
     
-    .ic-reply-name { font-weight:700; font-size:.66rem; color:var(--sky-dark); }
+    .ic-reply-name { font-weight:700; font-size:.74rem; color:var(--sky-dark); }
     [data-theme="dark"] .ic-reply-name { color:#a8daf0; }
-    .ic-reply-text { font-size:.7rem; color:var(--text-main); line-height:1.45; margin-top:2px; word-break:break-word; }
+    .ic-reply-text { font-size:.74rem; color:var(--text-main); line-height:1.45; margin-top:2px; word-break:break-word; }
     [data-theme="dark"] .ic-reply-text { color:#b8d8f0; }
     
-    .ic-reply-at-btn, .reply-at-btn { background: none; border: none; cursor: pointer; font-size: 0.58rem; color: var(--sky); padding: 0; transition: color 0.15s; font-weight: 600; font-family: 'Newsreader', serif;}
+    .ic-reply-at-btn, .reply-at-btn { background: none; border: none; cursor: pointer; font-size: .72rem; color: var(--sky); padding: 0; transition: color 0.15s; font-weight: 600; font-family: 'Newsreader',Ca,serif;}
     .ic-reply-at-btn:hover, .reply-at-btn:hover { color: var(--sky2); text-decoration: underline; }
     [data-theme="dark"] .ic-reply-at-btn, [data-theme="dark"] .reply-at-btn { color: #a8daf0; }
     
-    .ic-del-reply-btn { background:none; border:none; cursor:pointer; font-size:.56rem; color:var(--text-dim); transition:color .15s; padding:0; }
+    .ic-del-reply-btn { background:none; border:none; cursor:pointer; font-size:.72rem; color:var(--text-dim); transition:color .15s; padding:0; }
     .ic-del-reply-btn:hover { color:#ef4444; }
 
     /* FORM CHAT INLINE & CUỐI CHƯƠNG TÍCH HỢP ĐẸP MẮT (ZALO STYLE) */
@@ -458,8 +486,8 @@ if (isNovelPage) {
     .cmt-acts { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-top: 4px; }
     .cmt-form { margin-top: 8px; }
     .cmt-form[hidden] { display: none; }
-    .cmt-cancel { align-self: flex-end; padding: 2px 4px; border: 0; background: none; color: var(--text-dim); font-size: .68rem; cursor: pointer; }
-    .cmt-more { align-self: center; margin: 6px auto; padding: 8px 18px; border: 1px solid var(--sky-light); border-radius: 99px; background: var(--sky-pale); color: var(--sky-dark); font: 600 .78rem 'Newsreader', serif; cursor: pointer; }
+    .cmt-cancel { align-self: flex-end; padding: 2px 4px; border: 0; background: none; color: var(--text-dim); font-size: .74rem; cursor: pointer; }
+    .cmt-more { align-self: center; margin: 6px auto; padding: 8px 18px; border: 1px solid var(--sky-light); border-radius: 99px; background: var(--sky-pale); color: var(--sky-dark); font: 600 .78rem 'Newsreader',Ca,serif; cursor: pointer; }
     [data-theme="dark"] .cmt-more { background: rgba(126,200,227,.08); border-color: rgba(126,200,227,.25); color: #a8daf0; }
 
     .chat-form-modern { background: var(--sky-pale); border: 1px solid rgba(186,230,253,.8); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; gap: 6px; margin-top: 5px; box-shadow: inset 0 2px 4px rgba(2,132,199,0.03); transition: border-color 0.3s;}
@@ -468,13 +496,13 @@ if (isNovelPage) {
     [data-theme="dark"] .chat-form-modern { background: rgba(10,25,45,.95); border-color: rgba(80,150,210,.3); }
     [data-theme="dark"] .chat-form-modern:focus-within { border-color: #7ec8e3; box-shadow: 0 0 0 3px rgba(126,200,227,0.15); }
     
-    .cfm-name { border: none; border-bottom: 1px dashed var(--sky-light); background: transparent; padding: 4px 2px; font-size: 0.7rem; font-family: 'Newsreader', serif; color: var(--text-main); width: 50%; outline: none; transition: var(--t); font-weight: 600;}
+    .cfm-name { border: none; border-bottom: 1px dashed var(--sky-light); background: transparent; padding: 4px 2px; font-size: .74rem; font-family: 'Newsreader',Ca,serif; color: var(--text-main); width: 50%; outline: none; transition: var(--t); font-weight: 600;}
     .cfm-name:focus { border-bottom-color: var(--sky); width: 100%; }
     [data-theme="dark"] .cfm-name { color: #a8daf0; border-bottom-color: rgba(126,200,227,.3); }
     [data-theme="dark"] .cfm-name:focus { border-bottom-color: #7ec8e3; }
     
     .cfm-bottom { display: flex; gap: 8px; align-items: center; width: 100%; }
-    .cfm-text { flex: 1; border: none; background: transparent; resize: none; min-height: 24px; max-height: 100px; padding: 6px 0; outline: none; font-size: 0.76rem; font-family: 'Newsreader', serif; color: var(--text-main); line-height: 1.4;}
+    .cfm-text { flex: 1; border: none; background: transparent; resize: none; min-height: 24px; max-height: 100px; padding: 6px 0; outline: none; font-size: 0.76rem; font-family: 'Newsreader',Ca,serif; color: var(--text-main); line-height: 1.4;}
     [data-theme="dark"] .cfm-text { color: #F3F9FF; }
     
     .cfm-send { width: 34px; height: 34px; border-radius: 50%; background: var(--sky); color: #fff; border: none; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; cursor: pointer; transition: all 0.2s ease; flex-shrink: 0; box-shadow: 0 2px 6px rgba(14,165,233,0.3);}
@@ -492,7 +520,7 @@ if (isNovelPage) {
     [data-theme="dark"] .chap-like-btn.liked { border-color: #f87171; color: #fca5a5; background: rgba(239,68,68,0.1); }
 
     .chap-comment-section { max-width:800px; margin:0 auto; padding:0 12px 60px; }
-    .chap-comment-title { font-family:'Merriweather',serif; font-size:.95rem; color:var(--sky-dark); letter-spacing:1.5px; text-transform:uppercase; margin:36px 0 18px; display:flex; align-items:center; gap:10px; }
+    .chap-comment-title { font-family:'Merriweather',Ca,serif; font-size:.95rem; color:var(--sky-dark); letter-spacing:1.5px; text-transform:uppercase; margin:36px 0 18px; display:flex; align-items:center; gap:10px; }
     .chap-comment-title::after { content:''; flex:1; height:1px; background:linear-gradient(to right,var(--sky-light),transparent); }
     [data-theme="dark"] .chap-comment-title { color:#a8daf0; }
     [data-theme="dark"] .chap-comment-title::after { background:linear-gradient(to right,#1e4a6a,transparent); }
@@ -506,19 +534,19 @@ if (isNovelPage) {
     [data-theme="dark"] .comment-card-avatar { background:rgba(21,101,160,.3); border-color:rgba(126,200,227,.25); color:#a8daf0; }
     .comment-card-name { font-weight:700; color:var(--sky-dark); font-size:.82rem; }
     [data-theme="dark"] .comment-card-name { color:#a8daf0; }
-    .comment-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.52rem; font-weight:700; padding:1px 6px; border-radius:var(--r-pill); margin-left:5px; vertical-align:middle; }
+    .comment-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.72rem; font-weight:700; padding:1px 6px; border-radius:var(--r-pill); margin-left:5px; vertical-align:middle; }
     [data-theme="dark"] .comment-admin-badge { background:#1565a0; border:1px solid rgba(126,200,227,.3); }
-    .comment-card-time { font-size:.68rem; color:var(--text-dim); margin-left:auto; }
+    .comment-card-time { font-size:.74rem; color:var(--text-dim); margin-left:auto; }
     [data-theme="dark"] .comment-card-time { color:#3d6a82; }
     .comment-card-text { font-size:.86rem; color:var(--text-main); line-height:1.65; margin:0 0 10px; word-break:break-word; }
     [data-theme="dark"] .comment-card-text { color:#F3F9FF; }
     
     .comment-card-actions { display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
-    .cmt-reply-btn { display:inline-flex; align-items:center; gap:4px; padding:3px 10px; border-radius:var(--r-pill); border:1px solid rgba(186,230,253,.6); background:none; font-size:.72rem; color:var(--text-dim); cursor:pointer; transition:var(--t); font-family:'Newsreader',serif; font-weight: 600; }
+    .cmt-reply-btn { display:inline-flex; align-items:center; gap:4px; padding:3px 10px; border-radius:var(--r-pill); border:1px solid rgba(186,230,253,.6); background:none; font-size:.72rem; color:var(--text-dim); cursor:pointer; transition:var(--t); font-family:'Newsreader',Ca,serif; font-weight: 600; }
     .cmt-reply-btn:hover { border-color:var(--sky-light); color:var(--sky); background:var(--sky-pale); }
     [data-theme="dark"] .cmt-reply-btn { border-color:rgba(126,200,227,.18); color:#527a96; }
     [data-theme="dark"] .cmt-reply-btn:hover { background:rgba(126,200,227,.08); color:#a8daf0; }
-    .cmt-del-btn { margin-left:auto; padding:3px 9px; border-radius:var(--r-pill); border:1px solid transparent; background:none; font-size:.68rem; color:var(--text-dim); cursor:pointer; transition:var(--t); display:none; }
+    .cmt-del-btn { margin-left:auto; padding:3px 9px; border-radius:var(--r-pill); border:1px solid transparent; background:none; font-size:.74rem; color:var(--text-dim); cursor:pointer; transition:var(--t); display:none; }
     .cmt-del-btn.show { display:inline-flex; align-items:center; gap:3px; }
     .cmt-del-btn:hover { color:#ef4444; border-color:#fca5a5; background:rgba(239,68,68,.06); }
     
@@ -531,7 +559,7 @@ if (isNovelPage) {
     .reply-thread .reply-thread { padding-left: 0 !important; border-left: none !important; margin-top: 5px; }
     
     .reply-item { display:flex; gap:10px; align-items:flex-start; position:relative; }
-    .reply-avatar { width:28px; height:28px; border-radius:50%; flex-shrink:0; background:linear-gradient(135deg,#bae6fd,#7dd3fc); display:flex; align-items:center; justify-content:center; font-size:.7rem; font-weight:700; color:#0369a1; border:1px solid var(--sky-light); }
+    .reply-avatar { width:28px; height:28px; border-radius:50%; flex-shrink:0; background:linear-gradient(135deg,#bae6fd,#7dd3fc); display:flex; align-items:center; justify-content:center; font-size:.74rem; font-weight:700; color:#0369a1; border:1px solid var(--sky-light); }
     [data-theme="dark"] .reply-avatar { background:rgba(21,101,160,.4); color:#a8daf0; border-color:rgba(126,200,227,.25); }
     
     .reply-body { flex:1; min-width:0; background: rgba(240,249,255,0.6); padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(186,230,253,0.3); }
@@ -539,19 +567,19 @@ if (isNovelPage) {
     
     .reply-name { font-weight:700; font-size:.75rem; color:var(--sky-dark); }
     [data-theme="dark"] .reply-name { color:#a8daf0; }
-    .reply-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.46rem; font-weight:700; padding:0 4px; border-radius:var(--r-pill); margin-left:3px; vertical-align:middle; }
+    .reply-admin-badge { display:inline-block; background:var(--sky); color:#fff; font-size:.72rem; font-weight:700; padding:0 4px; border-radius:var(--r-pill); margin-left:3px; vertical-align:middle; }
     [data-theme="dark"] .reply-admin-badge { background:#1565a0; }
-    .reply-time { font-size:.6rem; color:var(--text-dim); font-weight:normal; margin-left:6px; }
+    .reply-time { font-size:.72rem; color:var(--text-dim); font-weight:normal; margin-left:6px; }
     .reply-text { font-size:.82rem; color:var(--text-main); margin:4px 0 0; line-height:1.5; word-break:break-word; }
     [data-theme="dark"] .reply-text { color:#c8e0f0; }
-    .reply-del { background:none; border:none; cursor:pointer; font-size:.56rem; color:var(--text-dim); transition:color .15s; padding:0; }
+    .reply-del { background:none; border:none; cursor:pointer; font-size:.72rem; color:var(--text-dim); transition:color .15s; padding:0; }
     .reply-del:hover { color:#ef4444; }
 
     /* POPUP SETTINGS */
     .rs-popup { position:fixed; bottom:80px; right:74px; z-index:99999; width:280px; background:var(--bg-card); border:1px solid var(--border-card); border-radius:14px; box-shadow:0 10px 30px rgba(2,132,199,.15); padding:16px; opacity:0; pointer-events:none; transform:translateY(10px) scale(.95); transition:opacity .2s ease, transform .2s ease; transform-origin: bottom right; }
     [data-theme="dark"] .rs-popup { border-color:rgba(126,200,227,.2); box-shadow: 0 10px 30px rgba(0,0,0,.5); }
     .rs-popup.open { opacity:1; pointer-events:auto; transform:translateY(0) scale(1); }
-    .rs-title { font-family:'Merriweather',serif; font-size:.75rem; color:var(--sky-dark); text-transform:uppercase; letter-spacing:1px; margin-bottom:16px; text-align:center; font-weight:bold;}
+    .rs-title { font-family:'Merriweather',Ca,serif; font-size:.75rem; color:var(--sky-dark); text-transform:uppercase; letter-spacing:1px; margin-bottom:16px; text-align:center; font-weight:bold;}
     [data-theme="dark"] .rs-title { color:#a8daf0; }
     .rs-row { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
     .rs-label { font-size:.75rem; color:var(--text-dim); }
@@ -567,7 +595,7 @@ if (isNovelPage) {
     [data-theme="dark"] footer { background:#0f2336; border-color:rgba(126,200,227,.1); color:#8fbcd4; }
     .footer-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr auto 1fr; gap:28px; align-items:start; }
     @media(max-width:600px){ .footer-inner{grid-template-columns:1fr;text-align:center;} .ft-social{align-items:center!important;} }
-    .ft-logo { font-family:'Literata',serif; font-size:1.1rem; font-weight:600; color:var(--sky-dark); display:block; margin-bottom:5px; }
+    .ft-logo { font-family:'Literata',Ca,serif; font-size:1.1rem; font-weight:600; color:var(--sky-dark); display:block; margin-bottom:5px; }
     [data-theme="dark"] .ft-logo { color:#a8daf0; }
     .ft-brand p { font-size:.78rem; color:var(--text-dim); font-style:italic; margin:3px 0; }
     [data-theme="dark"] .ft-brand p { color:#527a96; }
@@ -581,15 +609,15 @@ if (isNovelPage) {
     .social-ic { width:34px; height:34px; border-radius:50%; border:1px solid var(--sky-light); display:flex; align-items:center; justify-content:center; font-size:.88rem; color:var(--sky); background:var(--sky-pale); transition:var(--t); }
     .social-ic:hover { background:var(--sky-light); transform:translateY(-2px); }
     [data-theme="dark"] .social-ic { background:rgba(15,35,54,.8); border-color:#1e4a6a; }
-    .ft-bottom { max-width:1100px; margin:26px auto 0; padding-top:16px; border-top:1px solid rgba(186,230,253,.3); text-align:center; font-size:.7rem; color:var(--text-dim); letter-spacing:1px; }
+    .ft-bottom { max-width:1100px; margin:26px auto 0; padding-top:16px; border-top:1px solid rgba(186,230,253,.3); text-align:center; font-size:.74rem; color:var(--text-dim); letter-spacing:1px; }
     [data-theme="dark"] .ft-bottom { color:#3d6a82; }
 
     /* MENU FAB NỔI CẬP NHẬT Z-INDEX TỐI ĐA */
     .tool-fab-wrap { position: fixed; bottom: 24px; right: 22px; z-index: 9999; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
     .tool-fab-menu { display: flex; flex-direction: column; gap: 8px; opacity: 0; pointer-events: none; transform: translateY(20px) scale(0.9); transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); transform-origin: bottom right; }
     .tool-fab-wrap.open .tool-fab-menu { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
-    .fab-btn { width: 40px; height: 40px; border-radius: 50%; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; background: var(--sky); color: #fff; box-shadow: 0 4px 12px rgba(2,132,199,0.3); transition: all 0.2s ease; }
-    .fab-btn:hover { transform: translateY(-2px); background: var(--sky2); }
+    .fab-btn { width: 40px; height: 40px; border-radius: 50%; border: none; cursor: pointer; position: relative; display: flex; align-items: center; justify-content: center; align-self: flex-end; font-size: 1.1rem; background: var(--c, var(--sky)); color: #fff; box-shadow: 0 4px 12px rgba(2,132,199,0.3); transition: all 0.2s ease; }
+    .fab-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
     .tool-fab-toggle { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border-card); background: rgba(255,255,255,0.8); backdrop-filter: blur(8px); color: var(--sky-dark); font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.6; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
     .tool-fab-toggle:hover { opacity: 1; transform: scale(1.05); }
     [data-theme="dark"] .tool-fab-toggle { background: rgba(15,35,54,0.8); border-color: rgba(126,200,227,0.2); color: #a8daf0; }
@@ -600,9 +628,7 @@ if (isNovelPage) {
 
 <div id="read-progress"></div>
 
-<audio id="bgmAudio" loop style="display:none;">
-    <source src="https://cdn.pixabay.com/audio/2021/08/09/audio_1cd6131c96.mp3" type="audio/mpeg">
-</audio>
+{isNovelPage && <audio id="bgmAudio" loop preload="none" src="https://cdn.pixabay.com/audio/2021/08/09/audio_1cd6131c96.mp3"></audio>}
 
 <nav id="navbar">
   <a class="nav-logo" href="/dynamic-duo-web/">dynamic duo 𓆝.°•</a>
@@ -640,10 +666,10 @@ if (isNovelPage) {
     </div>
 
     <div class="nav-item"><a href="/dynamic-duo-web/about/">About</a></div>
-    <button class="nav-theme-btn" id="navThemeBtn">🌙</button>
+    <button class="nav-theme-btn" id="navThemeBtn" aria-label="Đổi giao diện sáng/tối">🌙</button>
   </div>
   <div style="display:flex;align-items:center;gap:10px">
-    <button class="nav-theme-btn" id="navThemeBtnMobile" title="Chuyển giao diện">🌙</button>
+    <button class="nav-theme-btn" id="navThemeBtnMobile" title="Chuyển giao diện" aria-label="Đổi giao diện sáng/tối">🌙</button>
     <button class="nav-hamburger" id="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
@@ -675,6 +701,11 @@ if (isNovelPage) {
     </div>
   )}
 
+{story && (
+    <div class="crumbs" role="navigation" aria-label="Vị trí">
+      <a href="/dynamic-duo-web/">Trang chủ</a><span>›</span><a href={story.url}>{story.title}</a><span>›</span><span>Chương {frontmatter.chuong}/{story.chapCount}</span>
+    </div>
+  )}
 {isNovelPage && (
     <div class="chap-nav-container">
       <div class="chap-nav-dock">
@@ -695,7 +726,7 @@ if (isNovelPage) {
           </div>
         )}
         
-        {nextChap ? <a href={nextChap.url} class="dock-btn">Sau →</a> : <span class="dock-btn disabled">Sau →</span>}
+        {nextChap ? <a href={nextChap.url} class="dock-btn" data-next>Sau →</a> : <span class="dock-btn disabled">Sau →</span>}
       </div>
     </div>  
   )}
@@ -709,19 +740,21 @@ if (isNovelPage) {
             <div class="aa-header"><span class="aa-icon">🎧</span><span>Nghe tự động</span></div>
             <div class="aa-main-btns">
               <button type="button" id="btnPlayTTS" class="aa-btn play">▶ Nghe</button>
-              <button type="button" id="btnPauseTTS" class="aa-btn pause" style="display:none;">⏸ Tạm dừng</button>
-              <button type="button" id="btnStopTTS" class="aa-btn stop" style="display:none;">⏹ Tắt</button>
-              <button type="button" id="btnToggleAudioSet" class="aa-btn-tool">⚙️</button>
+              <button type="button" id="btnPauseTTS" class="aa-btn pause" hidden>⏸ Tạm dừng</button>
+              <button type="button" id="btnStopTTS" class="aa-btn stop" hidden>⏹ Tắt</button>
+              <button type="button" id="btnToggleAudioSet" class="aa-btn-tool" aria-label="Cài đặt nghe" aria-expanded="false">⚙️</button>
             </div>
           </div>
           <div class="aa-settings-collapse" id="aaSettings">
+            <p class="aa-warn" id="aaWarn" hidden>Máy bạn chưa có giọng đọc tiếng Việt nên nghe sẽ rất khó hiểu. Bạn có thể cài thêm trong phần cài đặt giọng nói của máy, hoặc thử bằng trình duyệt Edge.</p>
             <div class="aa-settings-grid">
-              <div class="aa-field"><label>Giọng:</label><select id="aaVoiceSelect"></select></div>
-              <div class="aa-field"><label>Tốc độ:</label><input type="range" id="aaRateRange" min="0.5" max="2" value="1" step="0.1" /></div>
-              <div class="aa-field" style="grid-column: 1 / -1; justify-content: center; gap: 12px; padding-top: 12px; border-top: 1px dashed rgba(186,230,253,0.4); margin-top: 5px;">
-                <button type="button" id="btnPrevSent" class="aa-btn-tool"><span style="font-size: 0.9rem;">⏪</span> Câu trước</button>
-                <button type="button" id="btnNextSent" class="aa-btn-tool">Câu sau <span style="font-size: 0.9rem;">⏩</span></button>
-              </div>         
+              <div class="aa-field"><label for="aaVoiceSelect">Giọng:</label><select id="aaVoiceSelect"></select></div>
+              <div class="aa-field"><label for="aaRateRange">Tốc độ:</label><input type="range" id="aaRateRange" min="0.5" max="2" value="1" step="0.1" /><span id="aaRateValue">1.0x</span></div>
+              <label class="aa-field"><input type="checkbox" id="aaAutoNext" checked /> Hết chương tự sang chương sau</label>
+              <div class="aa-field">
+                <button type="button" id="btnPrevSent" class="aa-btn-tool">⏪ Câu trước</button>
+                <button type="button" id="btnNextSent" class="aa-btn-tool">Câu sau ⏩</button>
+              </div>
             </div>
           </div>
         </div>
@@ -729,7 +762,7 @@ if (isNovelPage) {
 
       <div class="read-time-badge" id="readTimeBadge" style="display:none;"></div>
       
-      <div class="novel-content" id="novelContent">
+      <div class="novel-content" id="novelContent" data-slug={story?.slug} data-story={story?.title} data-title={frontmatter.title} data-num={frontmatter.chuong} data-count={story?.chapCount} data-next-url={nextChap?.url}>
         <slot />
         {frontmatter?.editor_note && (
           <div class="editor-note-box">
@@ -743,7 +776,29 @@ if (isNovelPage) {
         <button class="chap-like-btn" id="btnLikeChapter" title="Click hoặc Nhấn đúp vào màn hình để thả tim!">
           <span class="heart">🤍</span> Thả tim <span class="count" id="chapLikeCount" style="font-weight:bold;margin-left:4px">0</span>
         </button>
+        <button type="button" class="report-btn" data-report="end">🚩 Báo lỗi</button>
       </div>
+
+      {story && !nextChap && (
+        <div class="the-end">
+          <b>{story.state === 'completed' ? 'Bạn đã đọc hết truyện rồi! 🎉' : 'Bạn đã đọc tới chương mới nhất 🌊'}</b>
+          <p>{story.state === 'completed' ? 'Để lại vài dòng cảm nhận cho người đọc sau nhé.' : 'Khi có chương mới, trang chủ sẽ báo ở mục “Tủ của bạn”.'}</p>
+          <div><a href={`${story.url}#danh-gia`}>⭐ Đánh giá truyện</a><a href="/dynamic-duo-web/#tu-truyen">📚 Tìm truyện khác</a></div>
+        </div>
+      )}
+      <dialog class="report" id="reportBox">
+        <form>
+          <h3>🚩 Báo lỗi chương này</h3>
+          <p class="rp-quote" hidden></p>
+          <label>Lỗi gì vậy bạn?
+            <select name="kind"><option>Lỗi chính tả</option><option>Thiếu hoặc sai nội dung</option><option>Hiển thị bị vỡ</option><option>Khác</option></select>
+          </label>
+          <label>Mô tả
+            <textarea name="text" rows="3" maxlength="2000" required placeholder="vd: chữ “ôn hoà” ở đoạn đầu gõ sai…"></textarea>
+          </label>
+          <div class="rp-row"><button type="button" class="rp-cancel">Hủy</button><button type="submit">Gửi</button></div>
+        </form>
+      </dialog>
 
       <aside class="ic-sidebar" id="icSidebar">
         <div class="ic-sidebar-inner">
@@ -793,7 +848,7 @@ if (isNovelPage) {
           </div>
         )}
 
-        {nextChap ? <a href={nextChap.url} class="dock-btn">Sau →</a> : <span class="dock-btn disabled">Sau →</span>}
+        {nextChap ? <a href={nextChap.url} class="dock-btn" data-next>Sau →</a> : <span class="dock-btn disabled">Sau →</span>}
       </div>
     </div>
   )}
@@ -836,7 +891,7 @@ if (isNovelPage) {
       <a href="/dynamic-duo-web/about/">About</a>
     </div>
     <div class="ft-social">
-      <p style="font-size:.68rem;color:var(--text-dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px">Ghé thăm</p>
+      <p style="font-size:.74rem;color:var(--text-dim);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px">Ghé thăm</p>
       <div class="ft-social-row">
         <a href="https://dynamicduoq.wordpress.com" target="_blank" class="social-ic" title="WordPress">🌐</a>
         <a href="https://www.inkitt.com/q_oudcimanyd" target="_blank" class="social-ic" title="Inkitt">📚</a>
@@ -845,20 +900,21 @@ if (isNovelPage) {
   </div>
   <div class="ft-bottom">
     dynamic duo 𓆝.°• · made with 🌊 by Xê &amp; Gờ · 2026 
-    <a href="#" id="footerAdmin" style="opacity:0.3; margin-left:10px; font-size:0.6rem" title="Admin Login">🔑</a>
+    <a href="#" id="footerAdmin" style="opacity:0.3; margin-left:10px; font-size:.72rem" title="Admin Login">🔑</a>
   </div>
 </footer>
 
 <div class="tool-fab-wrap" id="toolFabWrap">
   <div class="tool-fab-menu" id="toolFabMenu">
-    {isNovelPage && <button class="fab-btn" id="fabAudio" title="Nhạc nền thư giãn (Mưa)" style="background:#ec4899">🎵</button>}
-    {isNovelPage && <button class="fab-btn" id="fabAutoScroll" title="Cuộn tự động" style="background:#f59e0b">⏬</button>}
-    {isNovelPage && <button class="fab-btn" id="fabFocus" title="Chế độ tập trung" style="background:#10b981">👁️</button>}
-    {isNovelPage && <button class="fab-btn" id="fabSettings" title="Cài đặt hiển thị" style="background:#8b5cf6">⚙️</button>}
-    <button class="fab-btn" id="fabUp" title="Lên đầu">↑</button>
-    <button class="fab-btn" id="fabDown" title="Xuống cuối">↓</button>
+    {isNovelPage && <button class="fab-btn" id="fabSettings" style="--c:#8b5cf6"><span>Cỡ chữ, nền, font</span>⚙️</button>}
+    {isNovelPage && <button class="fab-btn" id="fabAutoScroll" style="--c:#f59e0b"><span>Cuộn tự động</span>⏬</button>}
+    {isNovelPage && <button class="fab-btn" id="fabFocus" style="--c:#10b981"><span>Chế độ tập trung</span>👁️</button>}
+    {isNovelPage && <button class="fab-btn" id="fabAudio" style="--c:#ec4899"><span>Tiếng mưa</span>🎵</button>}
+    {isNovelPage && <button class="fab-btn" data-report="spot" style="--c:#ef4444"><span>Báo lỗi đoạn này</span>🚩</button>}
+    <button class="fab-btn" id="fabUp"><span>Lên đầu trang</span>↑</button>
+    <button class="fab-btn" id="fabDown"><span>Xuống cuối trang</span>↓</button>
   </div>
-  <button class="tool-fab-toggle" id="toolFabToggle">⋮</button>
+  <button class="tool-fab-toggle" id="toolFabToggle" aria-label="Công cụ">⋮</button>
 </div>
 
 {isNovelPage && (
@@ -890,6 +946,15 @@ if (isNovelPage) {
       </div>
     </div>
     
+    <div class="rs-row">
+      <span class="rs-label">Tốc độ cuộn</span>
+      <div class="rs-btn-group">
+        <button class="rs-btn" data-speed="25">Chậm</button>
+        <button class="rs-btn" data-speed="45">Vừa</button>
+        <button class="rs-btn" data-speed="80">Nhanh</button>
+      </div>
+    </div>
+
     <div class="rs-row" style="margin-top: 15px">
       <span class="rs-label">Nền đọc</span>
     </div>
@@ -952,10 +1017,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const root = document.documentElement;
 
   if(window.location.pathname.includes('/chuong-')) {
-      const chapTitle = document.title.split('|')[0].trim();
-      localStorage.setItem('dd_last_read_url', window.location.pathname);
-      localStorage.setItem('dd_last_read_title', chapTitle);
-      
       const contentEl = document.getElementById('novelContent');
       if (contentEl) {
          const words = contentEl.innerText.trim().split(/\s+/).length;
@@ -1025,115 +1086,15 @@ document.addEventListener('DOMContentLoaded', () => {
     fabFocus.addEventListener('click', () => {
       document.body.classList.toggle('focus-mode');
       if (document.body.classList.contains('focus-mode')) {
-        fabFocus.style.background = '#ef4444';
-        fabFocus.innerText = '✕';
+        fabFocus.style.setProperty('--c', '#ef4444');
+        fabFocus.innerHTML = '<span>Thoát tập trung</span>✕';
       } else {
-        fabFocus.style.background = '#10b981';
-        fabFocus.innerText = '👁️';
+        fabFocus.style.setProperty('--c', '#10b981');
+        fabFocus.innerHTML = '<span>Chế độ tập trung</span>👁️';
       }
     });
   }
 
-  let autoScrollTimer = null;
-  const fabAutoScroll = document.getElementById('fabAutoScroll');
-  if(fabAutoScroll) {
-    fabAutoScroll.addEventListener('click', () => {
-      if (autoScrollTimer) {
-        clearInterval(autoScrollTimer);
-        autoScrollTimer = null;
-        fabAutoScroll.style.boxShadow = '';
-      } else {
-        fabAutoScroll.style.boxShadow = '0 0 0 4px rgba(245, 158, 11, 0.4)';
-        autoScrollTimer = setInterval(() => { window.scrollBy(0, 1); }, 30);
-      }
-    });
-    window.addEventListener('touchstart', () => { if(autoScrollTimer) fabAutoScroll.click(); }, {passive:true});
-    window.addEventListener('wheel', () => { if(autoScrollTimer) fabAutoScroll.click(); }, {passive:true});
-  }
-
-  const btnPlay = document.getElementById('btnPlayTTS'), btnPause = document.getElementById('btnPauseTTS'), btnStop = document.getElementById('btnStopTTS');
-  const btnNext = document.getElementById('btnNextSent'), btnPrev = document.getElementById('btnPrevSent');
-  const voiceSelect = document.getElementById('aaVoiceSelect'), rateRange = document.getElementById('aaRateRange'), rateValue = document.getElementById('aaRateValue');
-  const content = document.getElementById('novelContent'), aaSettings = document.getElementById('aaSettings');
-
-  if(btnPlay && content && 'speechSynthesis' in window) {
-    const synth = window.speechSynthesis;
-    let sentences = [];
-    let currentIdx = 0;
-    let isPaused = false;
-    let voices = []; 
-
-    function loadVoices() {
-      const allVoices = synth.getVoices();
-      if (allVoices.length === 0) return; 
-      let vnVoices = allVoices.filter(v => v.lang.toLowerCase().includes('vi') || v.name.toLowerCase().includes('viet'));
-      if (vnVoices.length === 0) vnVoices = allVoices;
-      voices = vnVoices;
-      voiceSelect.innerHTML = voices.map((v, i) => `<option value="${i}">${v.name} (${v.lang})</option>`).join('');
-    }
-
-    loadVoices();
-    if(synth.onvoiceschanged !== undefined) synth.onvoiceschanged = loadVoices;
-
-    document.getElementById('btnToggleAudioSet')?.addEventListener('click', () => aaSettings?.classList.toggle('open'));
-    if(rateRange) rateRange.oninput = () => { if(rateValue) rateValue.textContent = rateRange.value + 'x'; };
-
-    function resetAudioUI() {
-      synth.cancel();
-      btnPlay.style.display = 'inline-block'; btnPlay.textContent = '▶ Nghe';
-      btnPause.style.display = 'none'; btnStop.style.display = 'none';
-      isPaused = false; currentIdx = 0;
-    }
-
-    function initSentences() {
-      const clone = content.cloneNode(true);
-      clone.querySelectorAll('.ic-trigger, .dd-note, .dd-ref, .editor-note-box, .tags-container, script, style, .auto-audio-player, .chap-nav-row').forEach(el => el.remove());
-      sentences = clone.innerText.split(/[.?!|\n]/).map(s => s.trim()).filter(s => s.length > 1);
-    }
-
-    function speakSentence() {
-      synth.cancel(); 
-      if (currentIdx < 0) currentIdx = 0;
-      if (currentIdx >= sentences.length) { resetAudioUI(); return; }
-      if (isPaused) return;
-
-      const utter = new SpeechSynthesisUtterance(sentences[currentIdx]);
-      utter.rate = parseFloat(rateRange.value || 1);
-      
-      const selectedIdx = voiceSelect.value;
-      if (voices.length > 0 && selectedIdx !== "") {
-        utter.voice = voices[selectedIdx];
-        utter.lang = utter.voice.lang; 
-      } else { utter.lang = 'vi-VN'; }
-
-      utter.onend = () => { if(!isPaused) { currentIdx++; speakSentence(); } };
-      utter.onerror = (e) => { if (e.error !== 'interrupted') resetAudioUI(); };
-      synth.speak(utter);
-    }
-
-    btnPlay.addEventListener('click', () => {
-      if (isPaused) { isPaused = false; } else { initSentences(); if (sentences.length === 0) return alert("Không tìm thấy nội dung"); currentIdx = 0; }
-      speakSentence();
-      btnPlay.style.display = 'none'; btnPause.style.display = 'inline-block'; btnStop.style.display = 'inline-block';
-    });
-
-    btnPause.addEventListener('click', () => {
-      isPaused = true; synth.cancel();
-      btnPlay.style.display = 'inline-block'; btnPlay.textContent = '▶ Tiếp tục'; btnPause.style.display = 'none';
-    });
-    btnStop.addEventListener('click', resetAudioUI);
-
-    btnNext?.addEventListener('click', () => {
-      if (sentences.length === 0) initSentences(); 
-      if (sentences.length > 0) { isPaused = false; currentIdx = Math.min(sentences.length - 1, currentIdx + 1); speakSentence(); btnPlay.style.display = 'none'; btnPause.style.display = 'inline-block'; btnStop.style.display = 'inline-block'; }
-    });
-
-    btnPrev?.addEventListener('click', () => {
-      if (sentences.length === 0) initSentences();
-      if (sentences.length > 0) { isPaused = false; currentIdx = Math.max(0, currentIdx - 1); speakSentence(); btnPlay.style.display = 'none'; btnPause.style.display = 'inline-block'; btnStop.style.display = 'inline-block'; }
-    });
-  }
-  
   const footerAdminBtn = document.getElementById('footerAdmin');
   if (footerAdminBtn) {
     footerAdminBtn.addEventListener('click', (e) => {
@@ -1227,7 +1188,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function setupDD(btnId, listId){
     const btn=document.getElementById(btnId), list=document.getElementById(listId);
     if(!btn || !list) return;
-    btn.onclick = (e) => { e.stopPropagation(); list.classList.toggle('open'); };
+    btn.onclick = (e) => { e.stopPropagation(); if (list.classList.toggle('open')) { const cur = list.querySelector('.cur-chap'); if (cur) list.scrollTop = cur.offsetTop - list.clientHeight / 2; } };
   }
   setupDD('ddBtnTop','ddListTop'); setupDD('ddBotBtn','ddListBot');
 
@@ -1277,9 +1238,17 @@ function setupChapterLike(){
 <script>
   import { convertNotes, openNote } from '../scripts/reader/notes.js';
   import { commentForm, commentList, inlineComments, pageKey, ready } from '../scripts/reader/comments.js';
+  import { autoScroll, hideNavOnScroll, reportError, trackReading } from '../scripts/reader/chapter.js';
+  import { setupTts } from '../scripts/reader/tts.js';
   const content = document.getElementById('novelContent');
   if (content) {
     convertNotes(content);
+    const d = content.dataset, id = (x: string) => document.getElementById(x);
+    if (d.slug) trackReading(content, { slug: d.slug, num: Number(d.num), count: Number(d.count) });
+    hideNavOnScroll();
+    autoScroll(id('fabAutoScroll'), [...document.querySelectorAll('[data-speed]')]);
+    setupTts(content, d.nextUrl);
+    reportError(document.querySelector('[data-report=end]'), id('reportBox'), content, { story: d.story, title: d.title });
     content.addEventListener('click', (e) => {
       const ref = (e.target as Element).closest<HTMLElement>('.dd-ref');
       if (ref) { e.stopPropagation(); openNote(content, ref.dataset.note); }
@@ -1296,7 +1265,9 @@ function setupChapterLike(){
   <script is:inline define:vars={{ prevUrl: prevChap?.url || null, nextUrl: nextChap?.url || null }}>
     document.addEventListener('keydown', (e) => {
       // Bỏ qua nếu đang gõ phím trong ô comment/input để tránh nhảy trang
-      if (e.target && ['TEXTAREA', 'INPUT'].includes(e.target.tagName)) return;
+      if (e.target?.closest?.('textarea,input,select,dialog')) return;
+      // Alt+← là phím Quay lại của trình duyệt, Ctrl/⌘/Shift cũng có việc riêng
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       
       // Mũi tên trái -> Lùi chương
       if (e.key === 'ArrowLeft' && prevUrl) {

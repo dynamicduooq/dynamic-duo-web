@@ -4,6 +4,7 @@ import { DRAFT_DIR, LIVE_DIR, chaptersOf, draftPath, findStory, infoPath, livePa
 import { checkChapters, formatRange, missingNumbers } from './chapters.js';
 import { shrinkImage } from './importers.js';
 import { go, reload, setDirty } from './router.js';
+import { fmtAt } from './schedule.js';
 
 export const STATE = { ongoing: '🌊 Đang tiến hành', completed: '✅ Hoàn thành', upcoming: '🌤️ Sắp đào' };
 const coverSrc = (c) => {
@@ -131,6 +132,7 @@ export function storyForm(el, slug) {
   };
 }
 
+const waits = (c) => c.draft && c.meta.publish_at;
 const view = { q: '', filter: 'all', desc: false };
 export async function chapterList(el, slug) {
   const s = findStory(slug);
@@ -160,7 +162,7 @@ export async function chapterList(el, slug) {
     mount($('.chaps', el), rows.length ? html`<label class="chap all"><input type="checkbox" class="pickall"> Chọn tất cả ${rows.length} chương đang hiện</label>${rows.map((c) => html`
       <div class="chap"><input type="checkbox" class="pick" value="${c.path}" aria-label="Chọn ${c.title}"><b class="num">${c.num}</b>
         <a class="grow" href="#/truyen/${slug}/soan/${c.file}">${c.title}<small>${wordCount(c.body).toLocaleString('vi')} từ${c.meta.date && ` · ${fmtDate(String(c.meta.date))}`}</small></a>
-        ${c.draft ? html`<span class="tag draft">Nháp</span>` : html`<a class="tag live" href="${SITE}/truyen/${slug}/${c.file.replace('.md', '/')}" target="_blank" rel="noopener">Đã đăng ↗</a>`}</div>`)}`
+        ${waits(c) ? html`<span class="tag upcoming">⏰ ${fmtAt(c.meta.publish_at)}</span>` : c.draft ? html`<span class="tag draft">Nháp</span>` : html`<a class="tag live" href="${SITE}/truyen/${slug}/${c.file.replace('.md', '/')}" target="_blank" rel="noopener">Đã đăng ↗</a>`}</div>`)}`
       : html`<p class="empty">${all.length ? 'Không có chương nào khớp.' : 'Chưa có chương nào. Hãy viết chương đầu tiên hoặc nhập từ file nhé.'}</p>`);
     syncBar();
   };

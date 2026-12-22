@@ -4,6 +4,7 @@ import { chaptersOf, draftPath, findStory, livePath, save, store } from './store
 import { buildChapter, chapterFile, fillNumbers, parseChapter, splitChapters, withHeading } from './chapters.js';
 import { ACCEPT, enableRichPaste, fileToMd } from './importers.js';
 import { previewFrame, setPreview } from './view-editor.js';
+import { askSchedule, fmtAt } from './schedule.js';
 import { go, setDirty } from './router.js';
 
 const SHORT = 60; // ít từ hơn mức này thường là mục lục hoặc cắt nhầm
@@ -66,7 +67,7 @@ export function importer(el, preset) {
         <small class="msg"></small><span class="row"><button class="btn sm" data-see>Xem</button>${k > 0 && html`<button class="btn sm" data-merge title="Dùng khi bị cắt nhầm giữa chương">Gộp lên trên</button>`}</span></div>`)}</div>
       ${list.length > 0 && html`<h2><span class="step">3</span> Đăng</h2>
       <div class="row wrap"><label class="check"><input type="checkbox" name="tags" checked> Gắn tag của truyện cho chương mới</label></div>
-      <div class="row end bar"><span class="sum grow"></span><button class="btn" data-go="draft">💾 Lưu tất cả vào nháp</button><button class="btn primary" data-go="live">🚀 Đăng lên web</button></div>`}`);
+      <div class="row end bar"><span class="sum grow"></span><button class="btn" data-go="draft">💾 Lưu tất cả vào nháp</button><button class="btn" data-go="later">⏰ Hẹn giờ đăng dần</button><button class="btn primary" data-go="live">🚀 Đăng lên web</button></div>`}`);
     check();
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -100,23 +101,27 @@ export function importer(el, preset) {
   });
 
   on(box, 'click', '[data-go]', async (_, b) => {
-    const draft = b.dataset.go === 'draft';
+    const later = b.dataset.go === 'later', draft = later || b.dataset.go === 'draft';
     const slug = story.value, s = findStory(slug), chosen = list.filter((c) => c.use);
     const over = chosen.filter((c) => existing.some((x) => x.num === c.num));
     if (over.length && !await confirmBox({ title: `Ghi đè ${over.length} chương đã có?`, body: `Nội dung cũ của các chương ${over.map((c) => c.num).join(', ')} sẽ được thay bằng nội dung mới.${draft ? '\nCác chương này sẽ chuyển về nháp.' : ''}`, ok: 'Ghi đè', danger: true })) return;
+    // Giờ hẹn chia theo số chương, dù trong danh sách chúng nằm lộn xộn.
+    const times = later ? await askSchedule({ count: chosen.length }) : [];
+    if (!times) return;
+    if (later) chosen.sort((x, y) => x.num - y.num);
     busy(b, `Đang lưu ${chosen.length} chương…`, async () => {
       const files = [], expect = {}, tags = $('[name=tags]', box).checked ? s.info.tags || [] : [];
-      for (const c of chosen) {
+      for (const [i, c] of chosen.entries()) {
         const old = existing.find((x) => x.num === c.num);
-        const file = old?.file || chapterFile(c.num), path = (draft ? draftPath : livePath)(slug, file), title = c.title.trim();
-        const meta = old ? { title, draft } : { title, truyen_id: s.info.shortId || slug, chuong: c.num, date: today(), tags, description: '', draft, editor_note: '' };
+        const file = old?.file || chapterFile(c.num), path = (draft ? draftPath : livePath)(slug, file), publish_at = times[i], title = c.title.trim();
+        const meta = old ? { title, draft, publish_at } : { title, truyen_id: s.info.shortId || slug, chuong: c.num, date: today(), tags, description: '', draft, editor_note: '', ...(publish_at && { publish_at }) };
         files.push({ path, text: buildChapter(old?.text, meta, withHeading(title, c.body)) });
         if (old) { expect[old.path] = old.sha; if (old.path !== path) files.push({ path: old.path, remove: true }); }
         if (old?.path !== path) expect[path] = null;
       }
-      await save(`${draft ? '📝 Nhập nháp' : '🚀 Đăng'} ${chosen.length} chương: ${s.title}`, files, expect);
+      await save(`${later ? '⏰ Hẹn giờ' : draft ? '📝 Nhập nháp' : '🚀 Đăng'} ${chosen.length} chương: ${s.title}`, files, expect);
       setDirty(false);
-      toast(draft ? `Đã lưu ${chosen.length} chương nháp.` : `Đã lưu ${chosen.length} chương. Web sẽ cập nhật sau khoảng 1–2 phút.`);
+      toast(later ? `Đã hẹn ${chosen.length} chương, chương đầu lên web lúc ${fmtAt(times[0])}.` : draft ? `Đã lưu ${chosen.length} chương nháp.` : `Đã lưu ${chosen.length} chương. Web sẽ cập nhật sau khoảng 1–2 phút.`);
       go(`/truyen/${slug}`);
     });
   });

@@ -17,11 +17,17 @@ https://dynamicduooq.github.io/dynamic-duo-web/
 
 Mở `/admin/`, đăng nhập bằng GitHub token có quyền **Contents: Read and write** cho repo này. Phần Tương tác cần thêm tài khoản Google của admin.
 
+## Tự động
+
+- **Hẹn giờ đăng:** chương nháp có trường `publish_at` được `.github/workflows/hen-gio.yml` chuyển lên web khi tới giờ (kiểm tra mỗi 30 phút). Đặt giờ bằng nút ⏰ trong trang quản lý.
+- **Nén ảnh:** mỗi lần dựng web, `scripts/images.mjs` tạo bản WebP nhẹ cho mọi ảnh trong `public/images`, nên cứ tải ảnh gốc lên.
+- **RSS:** `/rss.xml` gồm 50 chương mới nhất.
+
 ## Firebase
 
 Quy tắc của Realtime Database nằm ở `firebase/database.rules.json`. GitHub không tự đưa file này lên Firebase: sau khi sửa, hãy dán nội dung vào Firebase Console → Realtime Database → Rules rồi bấm Publish (trang admin có nút sao chép ở mục Cài đặt). Cần bật Authentication → Sign-in method → Anonymous để độc giả tự xóa được bình luận của mình.
 
-Bình luận và chú thích ở trang đọc: `src/scripts/reader/`.
+Bình luận, chú thích, tủ sách, nghe truyện ở trang đọc: `src/scripts/reader/`.
 
 Không ghi mật khẩu hay token vào mã nguồn.
 

@@ -2,7 +2,7 @@
 const { shortId } = Astro.props;
 ---
 <!-- =============== KHU VỰC REVIEW CÔNG KHAI =============== -->
-<div class="public-reviews-widget" data-truyen-id={shortId}>
+<div class="public-reviews-widget" id="danh-gia" data-truyen-id={shortId}>
   <div class="prw-header">
     <h3>⭐ Đánh giá từ độc giả</h3>
     <div class="prw-stats">
@@ -15,7 +15,7 @@ const { shortId } = Astro.props;
   <!-- FORM VIẾT ĐÁNH GIÁ MỚI -->
   <div class="prw-form-box">
     <div class="prw-star-select" id="prwStarSelect">
-      <span data-val="1">★</span><span data-val="2">★</span><span data-val="3">★</span><span data-val="4">★</span><span data-val="5" class="active">★</span>
+      <span data-val="1" class="active">★</span><span data-val="2" class="active">★</span><span data-val="3" class="active">★</span><span data-val="4" class="active">★</span><span data-val="5" class="active">★</span>
     </div>
     <input class="prw-inp" id="prwName" maxlength="80" placeholder="Tên của bạn (Tùy chọn)" autocomplete="off" />
     <textarea class="prw-textarea" id="prwText" maxlength="5000" placeholder="Bộ truyện này thế nào? Chia sẻ cảm nhận của bạn với mọi người nhé..." rows="3"></textarea>
@@ -35,13 +35,13 @@ const { shortId } = Astro.props;
   .public-reviews-widget {
     margin-top: 40px; padding-top: 24px;
     border-top: 2px dashed var(--sky-light);
-    font-family: var(--read-ff, 'Newsreader', serif);
+    font-family: var(--read-ff, 'Newsreader',Ca,serif);
   }
   [data-theme="dark"] .public-reviews-widget { border-color: rgba(126,200,227,0.2); }
   
   /* PHẦN ĐẦU (TIÊU ĐỀ & ĐIỂM SỐ) */
   .prw-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;}
-  .prw-header h3 { margin: 0; font-size: 1.15rem; color: var(--sky-dark); font-family: 'Merriweather', serif; font-weight: bold;}
+  .prw-header h3 { margin: 0; font-size: 1.15rem; color: var(--sky-dark); font-family: 'Merriweather',Ca,serif; font-weight: bold;}
   [data-theme="dark"] .prw-header h3 { color: #a8daf0; }
   .prw-stats { display: flex; align-items: center; gap: 8px; }
   .prw-avg { font-weight: bold; font-size: 1.5rem; color: var(--sky-dark); line-height: 1;}
@@ -81,7 +81,7 @@ const { shortId } = Astro.props;
   .prw-name { font-weight: 600; font-size: 0.9rem; color: var(--sky-dark); font-family: sans-serif; display: flex; align-items: center;}
   [data-theme="dark"] .prw-name { color: #a8daf0; }
   .prw-stars { color: #fbbf24; font-size: 0.85rem; letter-spacing: 2px; }
-  .prw-admin-badge { background: var(--sky); color: #fff; font-size: 0.6rem; padding: 2px 6px; border-radius: 99px; margin-left: 6px; text-transform: uppercase;}
+  .prw-admin-badge { background: var(--sky); color: #fff; font-size: .72rem; padding: 2px 6px; border-radius: 99px; margin-left: 6px; text-transform: uppercase;}
   
   /* NỘI DUNG CHỮ */
   .prw-text { font-size: 0.85rem; color: var(--text-main); line-height: 1.6; margin: 0; word-break: break-word;}
@@ -93,7 +93,7 @@ const { shortId } = Astro.props;
   .prw-time { font-size: 0.75rem; color: var(--text-dim); font-style: italic;}
   
   /* NÚT XÓA (CHỈ CHỦ NHÂN MỚI THẤY NHỜ JS) */
-  .prw-del { font-size: 0.7rem; color: #ef4444; background: rgba(239,68,68,0.1); border: none; cursor: pointer; padding: 4px 10px; border-radius: 6px; transition: all 0.2s; font-family: sans-serif; font-weight: bold;}
+  .prw-del { font-size: .74rem; color: #ef4444; background: rgba(239,68,68,0.1); border: none; cursor: pointer; padding: 4px 10px; border-radius: 6px; transition: all 0.2s; font-family: sans-serif; font-weight: bold;}
   .prw-del:hover { background: #ef4444; color: #fff;}
 </style>
 

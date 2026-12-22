@@ -6,6 +6,7 @@ import { buildChapter, chapterFile, cleanText, parseChapter, withHeading } from 
 import { ACCEPT, enableRichPaste, fileToMd } from './importers.js';
 import { go, setDirty } from './router.js';
 import { fileAt, history } from './github.js';
+import { askSchedule, fmtAt } from './schedule.js';
 import { convertNotes } from '../reader/notes.js';
 
 const PREVIEW_CSS = `body{font:18px/1.9 Georgia,serif;color:#1e3a5f;margin:0;padding:20px 24px;overflow-wrap:anywhere}h1,h2,h3{text-align:center;color:#0369a1;line-height:1.4}p{text-align:justify;margin:0 0 1.1em}
@@ -59,7 +60,7 @@ export async function editor(el, slug, file) {
     tags: (m.tags || (c ? [] : s.info.tags) || []).join(', '), desc: m.description || '', note: m.editor_note || '', body: c?.body || '',
   };
   mount(el, html`<a class="back" href="#/truyen/${slug}">← ${s.title}</a>
-    <header class="head"><div><h1>${c ? `Sửa: ${c.title}` : 'Viết chương mới'}</h1><p>${c ? (c.draft ? '📝 Đang là bản nháp, độc giả chưa thấy' : html`🌐 Đã đăng · <a href="${SITE}/truyen/${slug}/${c.file.replace('.md', '/')}" target="_blank" rel="noopener">xem trên web ↗</a>`) : 'Nội dung được tự lưu trên máy này trong lúc bạn viết.'}</p></div>
+    <header class="head"><div><h1>${c ? `Sửa: ${c.title}` : 'Viết chương mới'}</h1><p>${c ? (c.draft ? (m.publish_at ? `⏰ Sẽ tự lên web lúc ${fmtAt(m.publish_at)}` : '📝 Đang là bản nháp, độc giả chưa thấy') : html`🌐 Đã đăng · <a href="${SITE}/truyen/${slug}/${c.file.replace('.md', '/')}" target="_blank" rel="noopener">xem trên web ↗</a>`) : 'Nội dung được tự lưu trên máy này trong lúc bạn viết.'}</p></div>
       <div class="row">${at > 0 && html`<a class="btn sm" href="#/truyen/${slug}/soan/${all[at - 1].file}">← Trước</a>`}${c && at < all.length - 1 && html`<a class="btn sm" href="#/truyen/${slug}/soan/${all[at + 1].file}">Sau →</a>`}</div></header>
     <div class="restore note" hidden></div>
     <form class="editor">
@@ -87,7 +88,7 @@ export async function editor(el, slug, file) {
         <div class="status"><span class="count"></span><span class="saved"></span></div>
       </div>
       <div class="row end bar">${c && html`<button type="button" class="btn danger ghost" data-del>Xóa chương</button><span class="grow"></span>`}
-        <button type="button" class="btn" data-save="draft">${c && !c.draft ? 'Gỡ xuống, lưu nháp' : '💾 Lưu nháp'}</button><button class="btn primary" data-save="live">${c && !c.draft ? 'Cập nhật chương' : '🚀 Đăng lên web'}</button></div>
+        <button type="button" class="btn" data-save="draft">${c && !c.draft ? 'Gỡ xuống, lưu nháp' : '💾 Lưu nháp'}</button>${(!c || c.draft) && html`<button type="button" class="btn" data-save="later">⏰ ${m.publish_at ? 'Đổi giờ hẹn' : 'Hẹn giờ'}</button>`}<button class="btn primary" data-save="live">${c && !c.draft ? 'Cập nhật chương' : '🚀 Đăng lên web'}</button></div>
     </form>`);
 
   const f = $('form', el), ta = f.elements.body, frame = $('iframe', el);
@@ -166,7 +167,8 @@ export async function editor(el, slug, file) {
     } catch (err) { toast(err.message, 'error'); }
   };
 
-  const submit = (btn, draft) => {
+  // Lưu nháp thường thì giữ nguyên giờ đã hẹn trước đó; đăng ngay thì bỏ hẹn.
+  const submit = (btn, draft, at = draft ? m.publish_at : undefined) => {
     if (!f.reportValidity()) return;
     const v = get(), num = Number(v.num);
     if (!v.body.trim()) return toast('Chương chưa có nội dung.', 'error');
@@ -175,17 +177,23 @@ export async function editor(el, slug, file) {
     busy(btn, 'Đang lưu…', async () => {
       let name = c?.file || chapterFile(num);
       const path = (draft ? draftPath : livePath)(slug, name);
-      const text = buildChapter(c?.text, { title: v.title, truyen_id: m.truyen_id || s.info.shortId || slug, chuong: num, date: v.date || today(), tags: splitTags(v.tags), description: v.desc, draft, editor_note: v.note }, c ? v.body : withHeading(v.title, v.body));
+      const text = buildChapter(c?.text, { title: v.title, truyen_id: m.truyen_id || s.info.shortId || slug, chuong: num, date: v.date || today(), tags: splitTags(v.tags), description: v.desc, draft, editor_note: v.note, publish_at: at || undefined }, c ? v.body : withHeading(v.title, v.body));
       const files = [{ path, text }], expect = {};
       if (c) expect[c.path] = c.sha;
       if (path !== c?.path) { expect[path] = null; if (c) files.push({ path: c.path, remove: true }); }
-      await save(`${draft ? '📝 Nháp' : c && !c.draft ? '✏️ Sửa' : '🚀 Đăng'}: ${s.title} · ${v.title}`, files, expect);
+      await save(`${at ? '⏰ Hẹn giờ' : draft ? '📝 Nháp' : c && !c.draft ? '✏️ Sửa' : '🚀 Đăng'}: ${s.title} · ${v.title}`, files, expect);
       localStorage.removeItem(key); changed = false; setDirty(false);
-      toast(draft ? 'Đã lưu nháp. Độc giả chưa thấy chương này.' : 'Đã lưu. Web sẽ cập nhật sau khoảng 1–2 phút.');
+      toast(at ? `Đã lưu. Chương sẽ tự lên web lúc ${fmtAt(at)}.` : draft ? 'Đã lưu nháp. Độc giả chưa thấy chương này.' : 'Đã lưu. Web sẽ cập nhật sau khoảng 1–2 phút.');
       go(`/truyen/${slug}/soan/${name}`);
     });
   };
   f.onsubmit = (e) => { e.preventDefault(); submit($('[data-save=live]', el), false); };
+  const later = $('[data-save=later]', el);
+  if (later) later.onclick = async () => {
+    if (!f.reportValidity()) return;
+    const at = await askSchedule({ current: m.publish_at });
+    if (at === 'clear') submit(later, true, ''); else if (at) submit(later, true, at[0]);
+  };
   $('[data-save=draft]', el).onclick = async (e) => {
     const btn = e.currentTarget;
     if (c && !c.draft && !await confirmBox({ title: 'Gỡ chương khỏi web?', body: 'Chương sẽ chuyển về nháp và độc giả không đọc được nữa cho tới khi bạn đăng lại.', ok: 'Gỡ xuống' })) return;

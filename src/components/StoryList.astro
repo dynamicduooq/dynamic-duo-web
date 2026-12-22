@@ -1,0 +1,21 @@
+---
+// Trang danh sách truyện theo trạng thái: Cá dưới nước, Cá trên bàn, Cá trên trời.
+import Layout from '../layouts/Layout.astro';
+import StoryCard from './StoryCard.astro';
+import StoryData from './StoryData.astro';
+import { getStories, type Story } from '../lib/stories';
+interface Props { state: Story['state']; emoji: string; title: string; sub: string; empty: string }
+const { state, emoji, title, sub, empty } = Astro.props;
+const list = getStories().filter((s) => s.state === state);
+---
+<Layout frontmatter={{ title, description: sub }}>
+  <StoryData />
+  <div class="page-hero">
+    <span class="page-emoji">{emoji}</span>
+    <h1 class="page-title">{title}</h1>
+    <p class="page-sub">{sub}</p>
+  </div>
+  {list.length === 0 && <p class="page-empty">{empty}</p>}
+  <div class="stories-grid">{list.map((story) => <StoryCard story={story} desc />)}</div>
+</Layout>
+<script>import '../scripts/reader/shelf.js';</script>

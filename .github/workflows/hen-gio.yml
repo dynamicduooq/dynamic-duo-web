@@ -1,0 +1,36 @@
+name: Đăng chương hẹn giờ
+
+# Mỗi 30 phút xem có chương nháp nào tới giờ hẹn không. GitHub có thể chạy trễ vài phút tới vài chục phút khi đông.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: hen-gio
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: due
+        run: node scripts/publish-due.mjs
+      - if: steps.due.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COUNT: ${{ steps.due.outputs.count }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A src
+          git commit -m "⏰ Đăng $COUNT chương hẹn giờ"
+          git push || (git pull --rebase && git push)
+          # Commit do robot tạo không tự kích hoạt việc dựng web, nên gọi thẳng.
+          gh workflow run deploy.yml --ref main

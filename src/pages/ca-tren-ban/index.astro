@@ -1,42 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-const allChaps = Object.values(import.meta.glob('../truyen/**/*.md', { eager: true })) as any[];
+import { getStories } from '../../lib/stories';
 
-const slugs = [...new Set(allChaps.map(p => {
-  const parts = (p.url || "").split('/').filter(Boolean);
-  const idx = parts.indexOf('truyen');
-  return idx !== -1 ? parts[idx + 1] : null;
-}))].filter(Boolean);
-
-const storiesData = slugs.map(slug => {
-  const storyChaps = allChaps.filter(p => p.url?.includes(`/truyen/${slug}/`));
-  const infoFile = storyChaps.find(c => c.frontmatter?.truyen_name) || storyChaps[0];
-  const fm = infoFile?.frontmatter || {};
-  
-  // Đếm chương chuẩn (Bỏ chương 0)
-  const chapCount = storyChaps.filter(c => {
-    const cNum = Number(c.frontmatter?.chuong);
-    return !isNaN(cNum) && cNum > 0;
-  }).length;
-  
-  const tongSoChuong = parseInt(fm.tong_so_chuong) || 0;
-  
-  return { 
-    title: fm.truyen_name || slug.replace(/-/g, ' '),
-    author: fm.author || 'Ẩn danh',
-    cover: fm.cover || `/dynamic-duo-web/images/bia${slug.replace(/-/g, '')}.png`,
-    tags: fm.tags || [],
-    desc: fm.description || '',
-    chapCount,
-    tong_so_chuong: tongSoChuong,
-    // Điều kiện hoàn thành: Có số chương tổng và số chương đã đăng >= số chương tổng
-    isCompleted: tongSoChuong > 0 && chapCount >= tongSoChuong,
-    url: `/dynamic-duo-web/truyen/${slug}/`
-  };
-});
-
-// Lọc: Chỉ lấy những truyện đã hoàn thành
-const caTrenBanList = storiesData.filter(s => s.isCompleted);
+const caTrenBanList = getStories().filter((s) => s.state === 'completed');
 ---
 
 <Layout frontmatter={{ title: 'Cá trên bàn' }}>
@@ -128,14 +94,14 @@ const caTrenBanList = storiesData.filter(s => s.isCompleted);
             <span class="story-badge">🍽️ Đã hoàn thành</span>
             <h2 class="story-title">{s.title}</h2>
             <p class="story-author">Tác giả: {s.author}</p>
-            {s.desc && <p class="story-desc">{s.desc}</p>}
+            {s.description && <p class="story-desc">{s.description}</p>}
             <div class="story-tags">
               {s.tags.map((t: string) => <span class="story-tag"># {t}</span>)}
             </div>
-            <p class="story-progress">📖 Đã edit đủ {s.tong_so_chuong} chương</p>
+            <p class="story-progress">📖 Đã edit đủ {s.chapCount} chương</p>
             <div class="story-btns">
               <a href={s.url} class="btn-outline">Trang truyện</a>
-              <a href={`${s.url}chuong-01/`} class="btn-fill">Đọc từ chương 1 →</a>
+              <a href={s.chapters[0]?.url || s.url} class="btn-fill">Đọc từ chương 1 →</a>
             </div>
           </div>
         </div>

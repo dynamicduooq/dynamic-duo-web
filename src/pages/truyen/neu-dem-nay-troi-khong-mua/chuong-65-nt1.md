@@ -2,7 +2,7 @@
 layout: ../../../layouts/Layout.astro
 title: "Ngoại truyện 1-2"
 truyen_id: "ndntkm"
-chuong: 64
+chuong: 65
 date: "2026-05-02"
 tags:
   - "nếu đêm nay trời không mưa"

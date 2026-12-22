@@ -17,8 +17,8 @@ const { shortId } = Astro.props;
     <div class="prw-star-select" id="prwStarSelect">
       <span data-val="1">★</span><span data-val="2">★</span><span data-val="3">★</span><span data-val="4">★</span><span data-val="5" class="active">★</span>
     </div>
-    <input class="prw-inp" id="prwName" placeholder="Tên của bạn (Tùy chọn)" autocomplete="off" />
-    <textarea class="prw-textarea" id="prwText" placeholder="Bộ truyện này thế nào? Chia sẻ cảm nhận của bạn với mọi người nhé..." rows="3"></textarea>
+    <input class="prw-inp" id="prwName" maxlength="80" placeholder="Tên của bạn (Tùy chọn)" autocomplete="off" />
+    <textarea class="prw-textarea" id="prwText" maxlength="5000" placeholder="Bộ truyện này thế nào? Chia sẻ cảm nhận của bạn với mọi người nhé..." rows="3"></textarea>
     <div style="text-align:right">
       <button class="prw-submit-btn" id="prwSubmit">Gửi đánh giá</button>
     </div>
@@ -104,16 +104,14 @@ const { shortId } = Astro.props;
     if(!widget || !listEl) return;
     const truyenId = widget.dataset.truyenId;
     
-    function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+    function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
     function timeAgo(ts){
       if(!ts) return ''; const d=Date.now()-ts;
       if(d<60000) return 'vừa xong'; if(d<3600000) return Math.floor(d/60000)+' phút trước';
       if(d<86400000) return Math.floor(d/3600000)+' giờ trước'; return Math.floor(d/86400000)+' ngày trước';
     }
-    // Lấy Token máy hiện tại để check quyền
-    function getMyToken(){ let t = localStorage.getItem('dd_token'); if(!t){ t = Math.random().toString(36).slice(2)+Date.now().toString(36); localStorage.setItem('dd_token',t); } return t; }
-    
-    const myToken = getMyToken();
+    // Đánh giá hỏng hoặc bị sửa bậy không được làm vỡ cả danh sách
+    const starsOf = v => Math.min(5, Math.max(1, Math.round(Number(v.rating)) || 5));
 
     // Khôi phục tên đã nhập lần trước
     const savedName = localStorage.getItem('dd_commenter_name');
@@ -134,15 +132,17 @@ const { shortId } = Astro.props;
 
     function initFirebase(fb) {
       // 1. Tải danh sách Review
-      fb.onValue(fb.ref(fb.db, 'novel_reviews/' + truyenId), snap => {
-        const data = snap.val() || {};
+      let data = {}, shown = 20;
+      fb.onValue(fb.ref(fb.db, 'novel_reviews/' + truyenId), snap => { data = snap.val() || {}; draw(); });
+      window.addEventListener('dd-auth-change', draw);
+      function draw() {
         const items = Object.entries(data).map(([id,v]) => ({id, ...v})).sort((a,b) => b.ts - a.ts);
         
         widget.querySelector('.prw-count').textContent = `(${items.length} đánh giá)`;
         
         let avg = 0;
         if(items.length > 0) {
-           const total = items.reduce((sum, item) => sum + (item.rating||5), 0);
+           const total = items.reduce((sum, item) => sum + starsOf(item), 0);
            avg = (total / items.length).toFixed(1);
         }
         widget.querySelector('.prw-avg').textContent = avg > 0 ? avg : '0.0';
@@ -154,12 +154,12 @@ const { shortId } = Astro.props;
         if(items.length === 0) {
            listEl.innerHTML = '<div style="text-align:center; padding: 20px; font-style:italic; color:var(--text-dim); font-size: 0.85rem">Chưa có đánh giá nào. Chờ bạn thả sao đấy! ⭐</div>';
         } else {
-           listEl.innerHTML = items.map(rv => {
-              const stars = '★'.repeat(rv.rating) + '☆'.repeat(5 - rv.rating);
-              const badge = rv.isAdmin ? '<span class="prw-admin-badge">chủ nhà</span>' : '';
+           listEl.innerHTML = items.slice(0, shown).map(rv => {
+              const stars = '★'.repeat(starsOf(rv)) + '☆'.repeat(5 - starsOf(rv));
+              const badge = rv.isAdmin === true ? '<span class="prw-admin-badge">chủ nhà</span>' : '';
               
-              // BẢO MẬT GIAO DIỆN: Chỉ token của người gửi hoặc Admin mới tạo ra HTML nút Xóa
-              const canDel = window.__ddIsAdmin || rv.token === myToken;
+              // Quyền xóa thật do quy tắc Firebase quyết định, ở đây chỉ ẩn/hiện nút
+              const canDel = window.__ddIsAdmin || fb.mine(rv);
 
               // XUẤT HTML THẺ REVIEW CÓ CLASS VỪA ĐỊNH NGHĨA TRONG STYLE
               return `
@@ -175,17 +175,18 @@ const { shortId } = Astro.props;
                   </div>
                 </div>
               `;
-           }).join('');
+           }).join('') + (items.length > shown ? `<button type="button" class="cmt-more">Xem thêm ${items.length - shown} đánh giá ▾</button>` : '');
+           listEl.querySelector('.cmt-more')?.addEventListener('click', () => { shown += 20; draw(); });
 
            // Gắn sự kiện Xóa
            listEl.querySelectorAll('.prw-del').forEach(b => {
               b.addEventListener('click', async () => {
                  if(!confirm('Bạn có chắc chắn muốn xóa đánh giá này?')) return;
-                 await fb.remove(fb.ref(fb.db, `novel_reviews/${truyenId}/${b.dataset.id}`));
+                 try { await fb.remove(fb.ref(fb.db, `novel_reviews/${truyenId}/${b.dataset.id}`)); } catch(e) { alert(fb.explain(e)); }
               });
            });
         }
-      });
+      }
 
       // 2. Logic Nút Gửi Review (Có block để chống bấm gửi 2 lần)
       const submitBtn = document.getElementById('prwSubmit');
@@ -193,27 +194,19 @@ const { shortId } = Astro.props;
         submitBtn.dataset.boundSubmit = "true";
         submitBtn.addEventListener('click', async () => {
           const text = document.getElementById('prwText')?.value.trim();
-          let name = document.getElementById('prwName')?.value.trim() || 'Khách';
+          const name = document.getElementById('prwName')?.value.trim() || 'Khách';
           if(!text) { alert('Vui lòng viết vài lời nhận xét nhé!'); return; }
           
-          if(window.__ddIsAdmin) name = 'dynamic duo 𓆝';
-          else if(name !== 'Khách') localStorage.setItem('dd_commenter_name', name);
+          if(!window.__ddIsAdmin && name !== 'Khách') localStorage.setItem('dd_commenter_name', name);
           
           submitBtn.disabled = true;
           submitBtn.textContent = 'Đang gửi...';
           
           try {
-            await fb.push(fb.ref(fb.db, 'novel_reviews/' + truyenId), {
-              name: name,
-              text: text,
-              rating: selectedStars,
-              ts: Date.now(),
-              token: myToken,
-              isAdmin: !!window.__ddIsAdmin
-            });
+            await fb.post('novel_reviews/' + truyenId, { name, text, rating: selectedStars });
             document.getElementById('prwText').value = '';
           } catch(e) { 
-            alert('Lỗi khi gửi: ' + e.message); 
+            alert(fb.explain(e));
           } finally {
             submitBtn.disabled = false;
             submitBtn.textContent = 'Gửi đánh giá';

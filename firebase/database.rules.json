@@ -1,0 +1,231 @@
+{
+  "rules": {
+    "site_notice": {
+      ".read": true,
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+    },
+    "chat_notice": {
+      ".read": true,
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+    },
+    "comments": {
+      ".read": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$page": {
+        ".read": true,
+        ".validate": "$page.matches(/^[_A-Za-z0-9]{1,130}$/)",
+        "$comment": {
+          ".write": "(!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+          ".validate": "$comment.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length <= 80"
+          },
+          "text": {
+            ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+          },
+          "ts": {
+            ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "isAdmin": {
+            ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "uid": {
+            ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "replies": {
+            "$reply": {
+              ".write": "((!data.exists() && newData.exists()) && data.parent().parent().exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+              ".validate": "$reply.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+              "name": {
+                ".validate": "newData.isString() && newData.val().length <= 80"
+              },
+              "text": {
+                ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+              },
+              "ts": {
+                ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+              },
+              "isAdmin": {
+                ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+              },
+              "uid": {
+                ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+              },
+              "replyTo": {
+                ".validate": "newData.isString() && newData.val().length <= 64"
+              },
+              "$other": {
+                ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+              }
+            }
+          },
+          "$other": {
+            ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+          }
+        }
+      }
+    },
+    "inline_comments": {
+      ".read": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$page": {
+        ".read": true,
+        ".validate": "$page.matches(/^[_A-Za-z0-9]{1,130}$/)",
+        "$paragraph": {
+          ".validate": "$paragraph.matches(/^p[0-9]{1,5}$/)",
+          "$comment": {
+            ".write": "(!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+            ".validate": "$comment.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length <= 80"
+            },
+            "text": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+            },
+            "ts": {
+              ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+            },
+            "isAdmin": {
+              ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+            },
+            "uid": {
+              ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+            },
+            "replies": {
+              "$reply": {
+                ".write": "((!data.exists() && newData.exists()) && data.parent().parent().exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+                ".validate": "$reply.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+                "name": {
+                  ".validate": "newData.isString() && newData.val().length <= 80"
+                },
+                "text": {
+                  ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+                },
+                "ts": {
+                  ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+                },
+                "isAdmin": {
+                  ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+                },
+                "uid": {
+                  ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+                },
+                "replyTo": {
+                  ".validate": "newData.isString() && newData.val().length <= 64"
+                },
+                "$other": {
+                  ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+                }
+              }
+            },
+            "$other": {
+              ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+            }
+          }
+        }
+      }
+    },
+    "private_messages": {
+      ".read": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$box": {
+        ".read": "$box.length >= 32",
+        "$message": {
+          ".write": "$box.length >= 32 && ((!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && data.child('isAdmin').val() !== true))",
+          ".validate": "$message.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length <= 80"
+          },
+          "text": {
+            ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+          },
+          "ts": {
+            ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "isAdmin": {
+            ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "uid": {
+            ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "$other": {
+            ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+          }
+        }
+      }
+    },
+    "public_messages": {
+      ".read": true,
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$message": {
+        ".write": "(!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+        ".validate": "$message.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+        "name": {
+          ".validate": "newData.isString() && newData.val().length <= 80"
+        },
+        "text": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+        },
+        "ts": {
+          ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+        },
+        "isAdmin": {
+          ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+        },
+        "uid": {
+          ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+        },
+        "$other": {
+          ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+        }
+      }
+    },
+    "novel_reviews": {
+      ".read": true,
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$story": {
+        "$review": {
+          ".write": "(!data.exists() && newData.exists()) || (data.exists() && !newData.exists() && auth != null && data.child('uid').val() === auth.uid)",
+          ".validate": "$review.matches(/^[-_A-Za-z0-9]{1,64}$/) && newData.hasChildren(['name', 'text', 'ts'])",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length <= 80"
+          },
+          "text": {
+            ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 5000"
+          },
+          "ts": {
+            ".validate": "newData.isNumber() && (newData.val() <= now || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "isAdmin": {
+            ".validate": "newData.val() === false || (newData.val() === true && (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "uid": {
+            ".validate": "newData.isString() && ((auth != null && newData.val() === auth.uid) || (auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true))"
+          },
+          "rating": {
+            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5"
+          },
+          "$other": {
+            ".validate": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+          }
+        }
+      }
+    },
+    "chapter_likes": {
+      ".read": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      "$page": {
+        ".read": true,
+        ".validate": "$page.matches(/^[_A-Za-z0-9]{1,130}$/)",
+        "$visitor": {
+          ".write": "!data.exists() || !newData.exists()",
+          ".validate": "$visitor.matches(/^[A-Za-z0-9]{1,64}$/) && newData.isNumber()"
+        }
+      }
+    },
+    "page_views": {
+      ".read": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)",
+      ".write": "(auth != null && auth.token.email === 'dynamicduoo.q@gmail.com' && auth.token.email_verified === true)"
+    }
+  }
+}

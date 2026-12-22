@@ -16,6 +16,13 @@ https://dynamicduooq.github.io/dynamic-duo-web/
 ## Trang quản lý
 
 Mở `/admin/`, đăng nhập bằng GitHub token có quyền **Contents: Read and write** cho repo này. Phần Tương tác cần thêm tài khoản Google của admin.
+
+## Firebase
+
+Quy tắc của Realtime Database nằm ở `firebase/database.rules.json`. GitHub không tự đưa file này lên Firebase: sau khi sửa, hãy dán nội dung vào Firebase Console → Realtime Database → Rules rồi bấm Publish (trang admin có nút sao chép ở mục Cài đặt). Cần bật Authentication → Sign-in method → Anonymous để độc giả tự xóa được bình luận của mình.
+
+Bình luận và chú thích ở trang đọc: `src/scripts/reader/`.
+
 Không ghi mật khẩu hay token vào mã nguồn.
 
 Mã của trang quản lý: `src/scripts/admin/` và `src/styles/admin.css`.

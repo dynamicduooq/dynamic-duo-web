@@ -52,12 +52,7 @@ export async function removeAt(path) { await init(); try { await fb.remove(fb.re
 export async function updateAt(path, val) { await init(); try { await fb.update(fb.ref(fb.db, path), val); } catch (e) { throw explain(e); } }
 export async function pushAt(path, val) { await init(); try { await fb.push(fb.ref(fb.db, path), val); } catch (e) { throw explain(e); } }
 
-const myToken = () => {
-  let t = localStorage.getItem('dd_token');
-  if (!t) { t = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('dd_token', t); }
-  return t;
-};
-export const adminMessage = (text, extra = {}) => ({ name: ADMIN_NAME, text, ts: Date.now(), token: myToken(), isAdmin: true, ...extra });
+export const adminMessage = (text) => ({ name: ADMIN_NAME, text, ts: fb.serverTimestamp(), uid: fb.auth.currentUser.uid, isAdmin: true });
 
 // Khóa mà trang đọc dùng để lưu bình luận: suy ra từ địa chỉ trang (xem pageKey trong Layout.astro).
 const keyOf = (url) => url.replace(/[^a-zA-Z0-9]/g, '_').replace(/^_+|_+$/g, '').substring(0, 120);
@@ -73,10 +68,13 @@ function pages() {
 }
 
 // Đọc cả nhánh; nếu quy tắc Firebase chỉ cho đọc từng trang thì đọc lần lượt từng trang.
+// oldRules = true nghĩa là quy tắc mới (firebase/database.rules.json) chưa được dán vào Firebase.
+export let oldRules = false;
 async function readBranch(root, keys) {
   try { return await read(root); }
   catch (e) {
     if (!denied(e) || !keys.length) throw explain(e);
+    oldRules = true;
     const out = {};
     const res = await Promise.allSettled(keys.map(async (k) => { const v = await read(`${root}/${k}`); if (Object.keys(v).length) out[k] = v; }));
     if (res.every((r) => r.status === 'rejected')) throw explain(res[0].reason);
@@ -122,6 +120,37 @@ export async function loadInbox() {
   const data = await readOne('private_messages');
   return Object.entries(data).map(([token, msgs]) => {
     const list = Object.entries(msgs).map(([id, v]) => ({ ...flat(v), path: `private_messages/${token}/${id}`, oldReply: v.adminReply?.text })).sort((a, b) => a.ts - b.ts);
-    return { token, list, last: list.at(-1), name: list.findLast((m) => !m.isAdmin)?.name || 'Khách', waiting: !list.at(-1).isAdmin };
+    // Hộp thư mới có mã dài 40 ký tự. Mã ngắn là thư gửi trước khi đổi, độc giả không còn đọc được nữa.
+    return { token, old: token.length < 32, list, last: list.at(-1), name: list.findLast((m) => !m.isAdmin)?.name || 'Khách', waiting: !list.at(-1).isAdmin };
   }).sort((a, b) => b.last.ts - a.last.ts);
+}
+
+// Lượt tim theo chương, nhiều nhất trước.
+export async function loadLikes() {
+  await init();
+  const known = pages();
+  const data = await readBranch('chapter_likes', [...known.keys()].map((k) => `chap_${k}`));
+  return Object.entries(data).map(([k, v]) => ({ ...known.get(k.replace(/^chap_/, '')), n: Object.keys(v).length })).filter((x) => x.url).sort((a, b) => b.n - a.n);
+}
+
+// Toàn bộ dữ liệu tương tác, giữ nguyên cấu trúc của Firebase để khôi phục được.
+export async function exportAll() {
+  await init();
+  const keys = [...pages().keys()], chap = keys.map((k) => `chap_${k}`);
+  const out = {};
+  const jobs = { comments: chap, inline_comments: keys, chapter_likes: chap, novel_reviews: [], public_messages: [], private_messages: [], site_notice: [], chat_notice: [] };
+  await Promise.all(Object.entries(jobs).map(async ([root, ks]) => { const v = await readBranch(root, ks); if (Object.keys(v).length) out[root] = v; }));
+  return out;
+}
+export const countMessages = (v) => (v && typeof v === 'object' ? (typeof v.text === 'string' ? 1 : 0) + Object.values(v).reduce((n, x) => n + countMessages(x), 0) : 0);
+
+// Những gì có trong bản sao lưu mà Firebase hiện không còn: { đường dẫn: giá trị }. Không đụng tới dữ liệu đang có.
+export function missingFrom(now, old, path = '') {
+  if (now === undefined || now === null) return { [path]: old };
+  if (typeof now !== 'object' || typeof old !== 'object' || typeof now.text === 'string' && !old.replies) return {};
+  return Object.entries(old).reduce((out, [k, v]) => Object.assign(out, missingFrom(now[k], v, path ? `${path}/${k}` : k)), {});
+}
+export async function restore(changes) {
+  const list = Object.entries(changes);
+  for (let i = 0; i < list.length; i += 200) await updateAt('/', Object.fromEntries(list.slice(i, i + 200)));
 }

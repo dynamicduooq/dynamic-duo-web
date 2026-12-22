@@ -117,8 +117,6 @@ Người tôi yêu lại trở thành người chẳng thể yêu, chẳng thể
 
 (\*) Bài “Tiếp theo sẽ ra sao” (接下來如何) - Hello Nico.
 
-[▶ Nghe trên Spotify: 接下來如何 - Hello Nico](https://open.spotify.com/track/1jYrNFdVxk2rOArZxFEBl8)
-
 Tôi nói: “Ồ, bài mới à, trước đây chưa nghe em hát.”
 
 Em lắc đầu, ừm một tiếng, rất tự hào nói: “Đương nhiên, em cũng nghe bài mới, anh đừng lúc nào cũng nghĩ em giống đứa nhà quê.”
